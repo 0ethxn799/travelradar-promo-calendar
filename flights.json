@@ -8,7 +8,11 @@
   "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-01-12&dcitycode=TPE&dairportcode=TPE&acitycode=OKA&aairportcode=OKA&dcityid=617&acityid=207&adate=2027-01-16&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "trend": [
+   5242,
+   5044
+  ]
  },
  {
   "route": "桃園 → 沖繩",
@@ -19,7 +23,10 @@
   "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-02-23&dcitycode=TPE&dairportcode=TPE&acitycode=OKA&aairportcode=OKA&dcityid=617&acityid=207&adate=2027-02-27&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "trend": [
+   5372
+  ]
  },
  {
   "route": "桃園 → 首爾",
@@ -30,7 +37,10 @@
   "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-04-13&dcitycode=TPE&dairportcode=TPE&acitycode=SEL&aairportcode=ICN&dcityid=617&acityid=274&adate=2027-04-17&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "trend": [
+   5805
+  ]
  },
  {
   "route": "桃園 → 首爾",
@@ -41,7 +51,10 @@
   "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-02-23&dcitycode=TPE&dairportcode=TPE&acitycode=SEL&aairportcode=ICN&dcityid=617&acityid=274&adate=2027-02-27&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "trend": [
+   7462
+  ]
  },
  {
   "route": "台中 → 首爾",
@@ -52,7 +65,10 @@
   "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-01-12&dcitycode=RMQ&dairportcode=RMQ&acitycode=SEL&aairportcode=ICN&dcityid=3849&acityid=274&adate=2027-01-16&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "trend": [
+   7506
+  ]
  },
  {
   "route": "高雄 → 釜山",
@@ -63,6 +79,9 @@
   "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-04-13&dcitycode=KHH&dairportcode=KHH&acitycode=PUS&aairportcode=PUS&dcityid=720&acityid=253&adate=2027-04-17&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "trend": [
+   7806
+  ]
  }
 ]
