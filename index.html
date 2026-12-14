@@ -45,7 +45,14 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <div class="next" id="next"></div>
 <main style="padding-bottom:0"><div class="day">✈️ 本週最便宜機票</div><div id="flights"></div>
 <div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main>
-<div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div>
+<main style="padding-top:0;padding-bottom:0"><div class="day">✅ 搶票前 5 分鐘確認清單</div>
+<div style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px 20px;line-height:2">
+<label><input type="checkbox"> 護照效期 6 個月以上</label><br>
+<label><input type="checkbox"> 信用卡海外回饋／活動已登錄</label><br>
+<label><input type="checkbox"> 平台會員已登入</label><br>
+<label><input type="checkbox"> 同行者英文拼音備好</label><br>
+<label><input type="checkbox"> 出發日期與預算上限想好</label></div></main>
+<div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div><div class="filters" id="tfilters" style="padding-top:2px"></div>
 <main id="list">載入中…</main>
 <footer>每天更新 Trip.com / Booking.com / 易遊網 / 各航空公司促銷公告<br>價格與名額以各平台公告為準 · @travelradar_tw</footer>
 <button class="fab" onclick="dlg.showModal()" title="新增">＋</button>
@@ -57,7 +64,7 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
 <button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
 <script>
-let data=[],filter='全部',dfilter='全部目的地',flights=[];
+let data=[],filter='全部',dfilter='全部目的地',tfilter='全部類型',flights=[];
 const plats=['全部','Trip.com','Booking.com','易遊網','航空公司','其他'];
 const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='航空公司'?'air':p=='Trip.com'?'':'other';
 const wk=['日','一','二','三','四','五','六'];
@@ -74,6 +81,8 @@ function ics(d){const dt=d.date.replace(/-/g,'')+'T'+(d.time||'12:00').replace('
 function render(){
  flightsEl=document.getElementById('flights');
  flightsEl.innerHTML=flights.map(f=>`<div class="card"><div class="time">$${f.price.toLocaleString()}<small>${f.note}</small></div><div><div class="title">${f.route}</div><div class="detail">${f.date} · ${f.dest}</div><a href="https://www.threads.com/@travelradar_tw" target="_blank">看機票文 →</a></div></div>`).join('');
+ const types=['全部類型','機票','住宿','折扣碼','只看未開搶'];
+ tfilters.innerHTML=types.map(p=>`<button class="${p==tfilter?'on':''}" onclick="tfilter='${p}';render()">${p}</button>`).join('');
  const dests=['全部目的地','日本','韓國','泰國','其他'];
  dfilters.innerHTML=dests.map(p=>`<button class="${p==dfilter?'on':''}" onclick="dfilter='${p}';render()">${p}</button>`).join('');
  // month calendar current month
@@ -91,7 +100,7 @@ function render(){
  const upcoming=all.find(d=>d.dt>new Date());
  next.innerHTML=upcoming?`<div class="next-card"><div class="when"><span>下一個搶票</span><b>${upcoming.time}</b><span>${upcoming.date.slice(5).replace('-','/')}（${wk[upcoming.dt.getDay()]}）</span></div>
  <div><h2>${upcoming.title}</h2><p>${upcoming.platform} · ${cd(upcoming.dt)}</p></div></div>`:'';
- const rows=all.filter(d=>(filter=='全部'||d.platform==filter)&&(dfilter=='全部目的地'||(d.detail+d.title).includes(dfilter)||dfilter=='其他'));
+ const rows=all.filter(d=>(filter=='全部'||d.platform==filter)&&(dfilter=='全部目的地'||(d.detail+d.title).includes(dfilter)||dfilter=='其他')&&(tfilter=='全部類型'||(tfilter=='只看未開搶'?d.dt>new Date():(d.detail+d.title).includes(tfilter))));
  let html='',last='';const today=new Date().toDateString();
  for(const d of rows){
   if(d.date!=last){const isToday=d.dt.toDateString()==today;
@@ -99,8 +108,8 @@ function render(){
   html+=`<div class="card ${d.dt<new Date()&&cd(d.dt)!='進行中'?'past':''}">
    <div class="time">${d.time||''}<small>${cd(d.dt)}</small></div>
    <div><span class="plat ${cls(d.platform)}">${d.platform}</span>
-   <div class="title">${d.title}</div><div class="detail">${d.detail||''}</div>
-   ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});return false">🔔 加入提醒</a></div></div>`;
+   <div class="title">${d.title} <span class="plat other">${d.dt>new Date()?'即將開搶':'進行中/已結束'}</span></div><div class="detail">${d.detail||''}</div>
+   ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});return false">🔔 加入提醒</a> <a href="#" onclick="navigator.clipboard.writeText('${d.date} ${d.time} ${d.platform} ${d.title} ${d.detail||''} ${d.url||''}');this.textContent='已複製貼文';return false">📋 複製貼文草稿</a></div></div>`;
  }
  list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前沒有活動</p>';
 }
@@ -113,5 +122,5 @@ function exp(){
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
  a.download='promotions.json';a.click();
 }
-load();setInterval(render,60000);
+load();setInterval(render,1000);
 </script></body></html>
