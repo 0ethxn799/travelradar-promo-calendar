@@ -53,7 +53,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <div style="font-size:13px;opacity:.75">便宜機票・旅遊優惠情報，每天幫你掃</div></div></div><h1 style="font-size:20px;margin-top:14px">旅遊促銷行事曆</h1><p>搶票時間一頁看完，不用再到處找</p>
 <div id="introCard" style="max-width:760px;margin:20px auto 4px;background:#fff;border:1px solid #d9ecec;box-shadow:0 8px 24px rgba(29,78,95,.08);border-radius:18px;padding:18px 20px;text-align:left">
 <div style="font-size:18px;font-weight:800">✈️ Travel Radar｜旅遊雷達</div>
-<div style="opacity:.92;font-size:14px;line-height:1.7;margin-top:6px">每天掃便宜機票、住宿、門票交通優惠，發現值得抄的旅行情報就發出來，幫你省錢出國。這個行事曆是我每天盯各大平台促銷公告整理的，搶票前先來看一眼。</div>
+<div style="opacity:.92;font-size:14px;line-height:1.7;margin-top:6px">每天掃便宜機票、住宿、門票交通優惠，發現划算的旅行情報就發出來，幫你省錢出國。這個行事曆是我每天盯各大平台促銷公告整理的，搶票前先來看一眼。</div>
 <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><a href="https://www.threads.com/@travelradar_tw" target="_blank" style="display:inline-flex;align-items:center;gap:7px;background:#111;color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm5.5 8.2c-.3-2.4-2-4-4.3-4.2v1.6c1.4.2 2.5 1.1 2.7 2.6h-2.4V8.6H11.8v1.6H9.4c.2-1.5 1.3-2.4 2.7-2.6V6c-2.3.2-4 1.8-4.3 4.2H6v1.6h1.8c.3 2.4 2 4 4.3 4.2v-1.6c-1.4-.2-2.5-1.1-2.7-2.6h2.4v1.6h1.7v-1.6h2.4c-.2 1.5-1.3 2.4-2.7 2.6V16c2.3-.2 4-1.8 4.3-4.2H19V10.2z"/></svg>Threads</a><a href="https://www.instagram.com/travelradar_tw" target="_blank" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>Instagram</a><a href="https://www.facebook.com/people/%E6%97%85%E9%81%8A%E9%9B%B7%E9%81%94/61593994575225/?locale=zh_TW" target="_blank" style="display:inline-flex;align-items:center;gap:7px;background:#1877f2;color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M14 8h3V4h-3c-2.2 0-4 1.8-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg>Facebook</a><a href="https://docs.google.com/spreadsheets/d/1_GuoV0zkGeNEk1m71wGBaSRtc8Jgg9-Rt1nTBjcXGio/htmlview" target="_blank" style="display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13px">📋折扣碼懶人包</a> <a href="https://news.google.com/search?q=%E6%97%85%E9%81%8A+%E6%A9%9F%E7%A5%A8+%E5%84%AA%E6%83%A0&hl=zh-TW&gl=TW&ceid=TW:zh-Hant" target="_blank" style="display:inline-flex;align-items:center;gap:7px;background:var(--accent2);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:13px">📰 旅遊新聞</a></div>
 </div></div>
 <nav class="tabbar" id="tabbar">
@@ -66,7 +66,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <section data-panel="home"><div class="next" id="next"></div>
 </section><section data-panel="flights" hidden><main style="padding-bottom:0"><div class="day">✈️ 推薦最新便宜機票 <span class="small">Trip.com / Skyscanner / Google Flights 三家比 · 未來1-3個月 · 低於平均區間才推</span></div><div id="flights"></div>
 <div class="day">🔥 本週最熱門排行 <span class="small">大家都在點的排前面</span></div><div id="hot"></div>
-</main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div><div class="filters" id="tfilters" style="padding-top:2px"></div>
+</main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div style="max-width:1180px;margin:auto;padding:0 16px"><div id="favList"></div></div><div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div><div class="filters" id="tfilters" style="padding-top:2px"></div>
 <main id="list">載入中…</main></section><section data-panel="settings" hidden><div class="panel">
 <div class="day">⚙️ 設定</div>
 <div class="card" style="display:block"><div class="title">版面顏色</div><div class="detail">選一個喜歡的配色，會記在這台裝置，下次打開還是這個顏色。</div>
@@ -75,7 +75,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <div class="card" style="display:block"><div class="title">快轉選項</div><div class="detail">上面那排就是快轉：首頁 / 便宜機票 / 月曆 / 促銷活動 / 設定，點了只顯示那一區，不用一頁滑到底。</div></div>
 </div></section>
 
-<footer>每天更新 Trip.com / Booking.com / 易遊網 / 各航空公司促銷公告<br>價格與名額以各平台公告為準 · @travelradar_tw</footer>
+<div id="toast" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1d4e5f;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:50"></div><footer>每天更新 Trip.com / Booking.com / 易遊網 / 各航空公司促銷公告<br>價格與名額以各平台公告為準 · @travelradar_tw<br><span id="lastUpdated"></span></footer>
 <button class="fab" id="fab" style="display:none" onclick="dlg.showModal()" title="新增">＋</button><script>if(location.search.includes("admin=1"))document.getElementById("fab").style.display="block"</script>
 <dialog id="dlg"><h3 style="margin-top:0">新增促銷</h3>
 <label>日期<input type="date" id="f_date"></label><label>時間<input type="time" id="f_time"></label>
@@ -85,13 +85,16 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
 <button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
 <script>
-let data=[],filter='全部',dfilter='全部目的地',tfilter='全部類型',flights=[],selDay=new Date().toISOString().slice(0,10),calY=new Date().getFullYear(),calM=new Date().getMonth();
+let data=[],filter='全部',dfilter='全部目的地',tfilter='全部類型',flights=[],selDay=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})(),calY=new Date().getFullYear(),calM=new Date().getMonth();
 const plats=['全部','Trip.com','Booking.com','易遊網','Agoda','Klook','KKday','雄獅旅遊','東南旅遊','航空公司','其他'];
 const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='Klook'?'klook':p=='KKday'?'kkday':p=='Agoda'?'agoda':p=='Trip.com'?'':'air';
 const wk=['日','一','二','三','四','五','六'];
 async function load(){
  try{data=await Promise.race([fetch('promotions.json').then(r=>r.json()),new Promise((_,rej)=>setTimeout(rej,5000))])}catch(e){data=[];list.innerHTML='目前暫時無法取得最新促銷，請重新整理'}
- data=data.concat(JSON.parse(localStorage.getItem('promo-extra')||'[]'));try{flights=await(await fetch('flights.json')).json()}catch(e){}render();
+ data=data.concat(JSON.parse(localStorage.getItem('promo-extra')||'[]'));
+ // 每週固定活動自動延伸未來4週
+ const extra=[];data.filter(d=>d.periodic).forEach(d=>{for(let w=1;w<=4;w++){const dt=new Date(d.date+'T12:00:00');dt.setDate(dt.getDate()+7*w);extra.push({...d,date:dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0')})}});data=data.concat(extra);
+ const lu=document.getElementById('lastUpdated');if(lu)lu.textContent='資料最後更新：'+LAST_UPDATED;try{flights=await(await fetch('flights.json')).json()}catch(e){}render();
 }
 function cd(dt){const diff=dt-new Date();if(diff<=0)return'進行中';
  const d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60;
@@ -100,30 +103,38 @@ function ics(d){const dt=d.date.replace(/-/g,'')+'T'+(d.time||'12:00').replace('
  const txt='BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:'+dt+'\nSUMMARY:搶票 '+d.title+'\nDESCRIPTION:'+(d.detail||'')+' '+(d.url||'')+'\nEND:VEVENT\nEND:VCALENDAR';
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='promo.ics';a.click();}
 
+
+const LAST_UPDATED='2026-12-15 00:34（台北時間）';
+function toast(msg){const t=document.getElementById('toast');if(!t)return;t.textContent=msg;t.style.opacity=1;t.style.transform='translateX(-50%) translateY(0)';clearTimeout(t._h);t._h=setTimeout(()=>{t.style.opacity=0;t.style.transform='translateX(-50%) translateY(20px)'},2200)}
+function favs(){try{return JSON.parse(localStorage.getItem('fav')||'[]')}catch(e){return[]}}
+function toggleFav(k,el){let f=favs();const on=!f.includes(k);f=on?[...f,k]:f.filter(x=>x!=k);localStorage.setItem('fav',JSON.stringify(f));if(el)el.textContent=on?'⭐ 已收藏':'☆ 收藏';toast(on?'⭐ 已加入收藏':'已取消收藏');renderFavList()}
+function renderFavList(){const el=document.getElementById('favList');if(!el)return;const f=favs();const items=data.filter(d=>f.includes(d.date+d.title));el.innerHTML=items.length?'<div class="day">⭐ 我的收藏（'+items.length+'）</div>'+items.map(d=>'<div class="card" style="margin:8px 0;padding:14px 18px"><div class="time">'+(d.time||'')+'</div><div><span class="plat '+cls(d.platform)+'">'+d.platform+'</span><div class="title">'+d.title+'</div><div class="detail">'+d.date+' '+(d.detail||'')+'</div>'+(d.url?'<a href="'+d.url+'" target="_blank">前往活動 →</a> ':'')+'<a href="#" onclick="toggleFav(\''+d.date+d.title.replace(/'/g,'')+'\',null);render();return false">取消收藏</a></div></div>').join(''):''}
+function statusTag(d){const end=/截止/.test(d.title);if(d.dt>new Date())return end?'⏰ 即將截止':'即將開搶';return end?'已截止':'進行中/已結束'}
+function fmtMoney(s){return String(s||'').replace(/(^|[^A-Z])\$([\d,]+)/g,'$1NT$$$2')}
 function spark(t){if(!t||t.length<2)return '';const w=110,h=32,mn=Math.min(...t),mx=Math.max(...t),rg=(mx-mn)||1;const pts=t.map((v,i)=>`${(i/(t.length-1)*w).toFixed(1)},${(h-3-(v-mn)/rg*(h-6)).toFixed(1)}`).join(' ');const down=t[t.length-1]<=t[0];return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block;margin-top:4px"><polyline points="${pts}" fill="none" stroke="${down?'#2a9d8f':'#e76f51'}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`}
-function trendLabel(f){const t=f.trend||[];if(t.length<2)return `<div class="detail">📊 價格走勢累積中 · 首次查價 $${(t[0]||f.price).toLocaleString()}</div>`;const d=f.price-t[t.length-2];const total=f.price-t[0];const tag=d<0?`📉 比上次便宜 $${Math.abs(d).toLocaleString()}，現在買划算`:d>0?`📈 比上次漲 $${d.toLocaleString()}，可以再等等`:'➡️ 跟上次一樣，價格持平';return `<div class="detail">${tag}${total&&total!=d?`（累計${total<0?'便宜':'漲'} $${Math.abs(total).toLocaleString()}）`:''}</div>${spark(t)}`}
+function trendLabel(f){const t=f.trend||[];if(t.length<2)return `<div class="detail">📊 價格走勢累積中 · 首次查價 NT$${(t[0]||f.price).toLocaleString()}</div>`;const d=f.price-t[t.length-2];const total=f.price-t[0];const tag=d<0?`📉 比上次便宜 NT$${Math.abs(d).toLocaleString()}，現在買划算`:d>0?`📈 比上次漲 NT$${d.toLocaleString()}，可以再等等`:'➡️ 跟上次一樣，價格持平';return `<div class="detail">${tag}${total&&total!=d?`（累計${total<0?'便宜':'漲'} NT$${Math.abs(total).toLocaleString()}）`:''}</div>${spark(t)}`}
 function bump(k){try{let c=JSON.parse(localStorage.getItem('promo-clicks')||'{}');c[k]=(c[k]||0)+1;localStorage.setItem('promo-clicks',JSON.stringify(c))}catch(e){}}
 function render(){
  flightsEl=document.getElementById('flights');
- flightsEl.innerHTML=flights.map((f,i)=>`<div class="card"><div class="time">$${f.price.toLocaleString()}<small>${f.note||''}</small></div><div><div class="title">${i<3?["🥇","🥈","🥉"][i]+" 最推薦 ":""}${f.route}</div><div class="detail">${f.date} · ${f.dest||''} · ${f.tripType||'來回含稅'}${f.airline?' · '+f.airline:''}${f.transfer?' · '+f.transfer:''}</div>${trendLabel(f)}<div class="detail">${f.platform||'Trip.com'}${f.checked?' · '+f.checked+' 查價':''}</div><a href="${f.url||'https://tw.trip.com/'}" target="_blank" onclick="bump('flight:${f.route}${f.date}')">${f.platform||'Trip.com'} 直接購票 →</a></div></div>`).join('');
- const types=['全部類型','機票','住宿','折扣碼','只看未開搶'];
+ flightsEl.innerHTML=flights.map((f,i)=>`<div class="card"><div class="time">NT$${f.price.toLocaleString()}<small>${f.note||''}</small></div><div><div class="title">${i<3?["🥇 最推薦 ","🥈 第二推薦 ","🥉 第三推薦 "][i]:""}${f.route}</div><div class="detail">2027/${f.date} · ${f.dest||''} · ${f.tripType||'來回含稅'}${f.airline?' · '+f.airline:''}${f.time?' · '+f.time:''}${f.baggage?' · '+f.baggage:''}${f.transfer?' · '+f.transfer:''}</div>${trendLabel(f)}<div class="detail">${f.platform||'Trip.com'}${f.checked?' · '+f.checked+' 查價':''}</div><a href="${f.url||'https://tw.trip.com/'}" target="_blank" onclick="bump('flight:${f.route}${f.date}')">${f.platform||'Trip.com'} 直接購票 →</a></div></div>`).join('');
+ const types=['全部類型',...['機票','住宿','折扣碼'].filter(t=>data.some(d=>(d.detail+d.title+(d.category||'')).includes(t))),'只看未開搶'];
  tfilters.innerHTML=types.map(p=>`<button class="${p==tfilter?'on':''}" onclick="tfilter='${p}';render()">${p}</button>`).join('');
- const dests=['全部目的地','日本','韓國','泰國','其他'];
+ const dests=['全部目的地',...['日本','韓國','泰國','香港','越南'].filter(t=>data.some(d=>(d.detail+d.title).includes(t)))];
  dfilters.innerHTML=dests.map(p=>`<button class="${p==dfilter?'on':''}" onclick="dfilter='${p}';render()">${p}</button>`).join('');
  // month calendar current month
  const y=calY,m=calM,first=new Date(y,m,1),days=new Date(y,m+1,0).getDate();
- const has=new Set(data.map(d=>d.date));
- let cal=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><button onclick="calM--;if(calM<0){calM=11;calY--}render()" style="border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer">‹ 上個月</button><b>${y}年${m+1}月</b><button onclick="calM++;if(calM>11){calM=0;calY++}render()" style="border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer">下個月 ›</button></div><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:13px">`;
+ const fdata=data.filter(d=>(filter=='全部'||d.platform==filter)&&(dfilter=='全部目的地'||(d.detail+d.title).includes(dfilter))&&(tfilter=='全部類型'||tfilter=='只看未開搶'||(d.detail+d.title+(d.category||'')).includes(tfilter)));const has=new Set(fdata.map(d=>d.date));
+ let cal=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><button onclick="calM--;if(calM<0){calM=11;calY--}selDay=calY+'-'+String(calM+1).padStart(2,'0')+'-01';render()" style="border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer">‹ 上個月</button><b>${y}年${m+1}月</b><button onclick="calM++;if(calM>11){calM=0;calY++}selDay=calY+'-'+String(calM+1).padStart(2,'0')+'-01';render()" style="border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer">下個月 ›</button></div><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:13px">`;
  cal+='日一二三四五六'.split('').map(w=>`<div style="color:#8aa0b5">${w}</div>`).join('');
  for(let i=0;i<first.getDay();i++)cal+='<div></div>';
  for(let d=1;d<=days;d++){const ds=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
   cal+=`<div onclick="selDay='${ds}';render()" style="padding:8px 0;border-radius:10px;cursor:pointer;${has.has(ds)?'font-weight:800;color:var(--ink)':''};${selDay==ds?'outline:3px solid var(--accent2)':''}" >${d}${has.has(ds)?'<div style="width:6px;height:6px;border-radius:50%;background:var(--accent2);margin:2px auto 0"></div>':''}</div>`;}
- const dayItems=data.filter(d=>d.date==selDay);
+ const dayItems=fdata.filter(d=>d.date==selDay);
  document.getElementById('cal').innerHTML=cal+'</div><div class="small" style="margin-top:8px">橘色小點表示有搶票活動，點日期看當天</div>'
  +'<div style="margin-top:14px;font-weight:800">'+selDay+' 當天促銷（'+dayItems.length+'筆）</div>'
  +(dayItems.length?dayItems.map(d=>'<div class="card" style="margin:8px 0"><div class="time">'+d.time+'</div><div><span class="plat '+cls(d.platform)+'">'+d.platform+'</span><div class="title">'+d.title+'</div><div class="detail">'+(d.detail||'')+'</div>'+(d.url?'<a href="'+d.url+'" target="_blank">前往活動 →</a>':'')+'</div></div>').join(''):'<div class="detail" style="margin-top:8px">這天沒有促銷活動</div>');
 
- filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
+ filters.innerHTML=plats.filter(p=>p=='全部'||data.some(d=>d.platform==p)).map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
  const all=data.map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
  const upcoming=all.find(d=>d.dt>new Date());
  next.innerHTML=upcoming?`<div class="next-card"><div class="when"><span>🔥 下一個搶票</span><b>${upcoming.time}</b><span>${upcoming.date.slice(5).replace('-','/')}（${wk[upcoming.dt.getDay()]}）</span></div>
@@ -138,10 +149,10 @@ function render(){
   html+=`<div class="card ${d.dt<new Date()&&cd(d.dt)!='進行中'?'past':''}">
    <div class="time">${d.time||''}<small>${cd(d.dt)}</small></div>
    <div><span class="plat ${cls(d.platform)}">${d.platform}</span>
-   <div class="title">${d.title} <span class="plat other">${d.dt>new Date()?'即將開搶':'進行中/已結束'}${d.periodic?' · 每週固定':''}</span></div><div class="detail">${d.detail||''}</div>
-   ${d.url?`<a href="${d.url}" target="_blank" onclick="bump('${d.date}${d.title.replace(/'/g,'')}')">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});return false">🔔 加入提醒</a> <a href="#" onclick="navigator.clipboard.writeText('${d.date} ${d.time} ${d.platform} ${d.title} ${d.detail||''} ${d.url||''}');this.textContent='已複製貼文';return false">📋 複製貼文草稿</a> <a href="#" onclick="let f=JSON.parse(localStorage.getItem('fav')||'[]');let k='${d.date}${d.title}';f=f.includes(k)?f.filter(x=>x!=k):[...f,k];localStorage.setItem('fav',JSON.stringify(f));this.textContent=f.includes(k)?'⭐ 已收藏':'☆ 收藏';return false">☆ 收藏</a>${d.promoCode?` <a href="#" onclick="navigator.clipboard.writeText('${d.promoCode}');this.textContent='已複製 ✓';return false">折扣碼 ${d.promoCode}</a>`:''}</div></div>`;
+   <div class="title">${fmtMoney(d.title)} <span class="plat other">${statusTag(d)}${d.periodic?' · 每週固定':''}</span></div><div class="detail">${d.detail||''}</div>
+   ${d.url?`<a href="${d.url}" target="_blank" onclick="bump('${d.date}${d.title.replace(/'/g,'')}')">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});toast('🔔 已下載提醒檔，點開加入行事曆');return false">🔔 加入提醒</a> ${location.search.includes('admin=1')?`<a href="#" onclick="navigator.clipboard.writeText('${d.date} ${d.time} ${d.platform} ${d.title} ${d.detail||''} ${d.url||''}');this.textContent='已複製貼文';toast('📋 已複製');return false">📋 複製貼文草稿</a>`:''} <a href="#" onclick="toggleFav('${d.date}${d.title.replace(/'/g,'')}',this);return false">${favs().includes(d.date+d.title)?'⭐ 已收藏':'☆ 收藏'}</a>${d.promoCode?` <a href="#" onclick="navigator.clipboard.writeText('${d.promoCode}');this.textContent='已複製 ✓';return false">折扣碼 ${d.promoCode}</a>`:''}</div></div>`;
  }
- list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前尚無排程促銷，歡迎先看上方折扣碼懶人包！</p>';
+ renderFavList();list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前尚無排程促銷，歡迎先看上方折扣碼懶人包！</p>';
 }
 function add(){
  const item={date:f_date.value,time:f_time.value,platform:f_brand.value||f_plat.value,title:f_title.value,detail:f_detail.value,url:f_url.value};

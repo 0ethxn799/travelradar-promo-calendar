@@ -2,17 +2,21 @@
  {
   "route": "桃園 → 沖繩",
   "date": "1/12 - 1/16",
-  "price": 5044,
+  "price": 5069,
   "note": "直飛來回",
   "dest": "日本",
   "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-01-12&dcitycode=TPE&dairportcode=TPE&acitycode=OKA&aairportcode=OKA&dcityid=617&acityid=207&adate=2027-01-16&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "trend": [
    5242,
-   5044
-  ]
+   5044,
+   5069
+  ],
+  "airline": "泰國亞洲航空",
+  "time": "去13:30 回16:55",
+  "baggage": "不含託運"
  },
  {
   "route": "桃園 → 沖繩",
