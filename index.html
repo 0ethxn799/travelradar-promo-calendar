@@ -9,7 +9,7 @@
 .hero p{margin:0;opacity:.88;font-size:14px}
 .next{max-width:1180px;margin:-16px auto 0;padding:0 16px}
 .next-card{background:#fff;border-radius:22px;box-shadow:0 16px 40px rgba(11,42,74,.18);padding:20px 22px;display:flex;gap:18px;align-items:center;border:1px solid #e8e2d4}
-.next-card .when{background:#fff3e0;color:#e76f51;border-radius:14px;padding:10px 12px;text-align:center;min-width:86px}
+.next-card{border:2px solid #e76f51!important;animation:pulse 1.6s infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(231,111,81,.35)}50%{box-shadow:0 0 0 10px rgba(231,111,81,0)}}.next-card .when{background:#ffe8e0;color:#d84315;border-radius:14px;padding:10px 12px;text-align:center;min-width:86px}
 .next-card .when b{display:block;font-size:20px}.next-card .when span{font-size:12px}
 .next-card h2{margin:0 0 4px;font-size:18px}.next-card p{margin:0;color:#5b6b7f;font-size:14px}
 .filters{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 6px;max-width:1180px;margin:auto;scrollbar-width:none;position:sticky;top:0;background:#fdfbf7;z-index:5;flex-wrap:nowrap}
@@ -97,7 +97,7 @@ function render(){
  filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
  const all=data.map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
  const upcoming=all.find(d=>d.dt>new Date());
- next.innerHTML=upcoming?`<div class="next-card"><div class="when"><span>下一個搶票</span><b>${upcoming.time}</b><span>${upcoming.date.slice(5).replace('-','/')}（${wk[upcoming.dt.getDay()]}）</span></div>
+ next.innerHTML=upcoming?`<div class="next-card"><div class="when"><span>🔥 下一個搶票</span><b>${upcoming.time}</b><span>${upcoming.date.slice(5).replace('-','/')}（${wk[upcoming.dt.getDay()]}）</span></div>
  <div><h2>${upcoming.title}</h2><p>${upcoming.platform} · ${cd(upcoming.dt)}</p></div></div>`:'';
  const rows=all.filter(d=>(filter=='全部'||d.platform==filter)&&(dfilter=='全部目的地'||(d.detail+d.title).includes(dfilter)||dfilter=='其他')&&(tfilter=='全部類型'||(tfilter=='只看未開搶'?d.dt>new Date():(d.detail+d.title).includes(tfilter))));
  let html='',last='';const today=new Date().toDateString();
