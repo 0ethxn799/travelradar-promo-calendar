@@ -88,9 +88,9 @@ function render(){
  cal+='日一二三四五六'.split('').map(w=>`<div style="color:#8aa0b5">${w}</div>`).join('');
  for(let i=0;i<first.getDay();i++)cal+='<div></div>';
  for(let d=1;d<=days;d++){const ds=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
-  cal+=`<div onclick="selDay='${ds}';render()" style="padding:8px 0;border-radius:10px;cursor:pointer;${has.has(ds)?'background:#2a9d8f;color:#fff;font-weight:800':''};${selDay==ds?'outline:3px solid #e76f51':''}">${d}</div>`;}
+  cal+=`<div onclick="selDay='${ds}';render()" style="padding:8px 0;border-radius:10px;cursor:pointer;${has.has(ds)?'font-weight:800;color:#1d4e5f':''};${selDay==ds?'outline:3px solid #e76f51':''}" >${d}${has.has(ds)?'<div style="width:6px;height:6px;border-radius:50%;background:#e76f51;margin:2px auto 0"></div>':''}</div>`;}
  const dayItems=data.filter(d=>d.date==selDay);
- document.getElementById('cal').innerHTML=cal+'</div><div class="small" style="margin-top:8px">綠色日期有搶票活動，點日期看當天</div>'
+ document.getElementById('cal').innerHTML=cal+'</div><div class="small" style="margin-top:8px">橘色小點表示有搶票活動，點日期看當天</div>'
  +'<div style="margin-top:14px;font-weight:800">'+selDay+' 當天促銷（'+dayItems.length+'筆）</div>'
  +(dayItems.length?dayItems.map(d=>'<div class="card" style="margin:8px 0"><div class="time">'+d.time+'</div><div><span class="plat '+cls(d.platform)+'">'+d.platform+'</span><div class="title">'+d.title+'</div><div class="detail">'+(d.detail||'')+'</div>'+(d.url?'<a href="'+d.url+'" target="_blank">前往活動 →</a>':'')+'</div></div>').join(''):'<div class="detail" style="margin-top:8px">這天沒有促銷活動</div>');
 
