@@ -1,3 +1,10 @@
-self.addEventListener('install',e=>{e.waitUntil(caches.open('promo-v1').then(c=>c.addAll(['./','index.html','logo.png','manifest.json'])));self.skipWaiting()});
-self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
-self.addEventListener('fetch',e=>{e.respondWith(fetch(e.request).then(r=>{const c=r.clone();caches.open('promo-v1').then(x=>x.put(e.request,c));return r}).catch(()=>caches.match(e.request))) });
+const CACHE='promo-v2';
+self.addEventListener('install',e=>{self.skipWaiting()});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!=CACHE).map(k=>caches.delete(k)))).then(()=>clients.claim()))});
+self.addEventListener('fetch',e=>{
+  if(e.request.method!='GET')return;
+  e.respondWith(fetch(e.request).then(r=>{
+    if(r.ok&&new URL(e.request.url).origin==location.origin){const c=r.clone();caches.open(CACHE).then(x=>x.put(e.request,c))}
+    return r;
+  }).catch(()=>caches.match(e.request)));
+});
