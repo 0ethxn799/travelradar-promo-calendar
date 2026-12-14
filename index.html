@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>旅遊促銷行事曆｜Travel Radar</title>
+<style>
+body{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;margin:0;background:#0f1b2d;color:#eef3f8}
+header{padding:20px 16px 8px}h1{margin:0;font-size:24px}.sub{color:#9fb3c8;font-size:13px;margin-top:4px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:12px 16px}
+button{background:#1c2f47;color:#eef3f8;border:1px solid #33506f;border-radius:999px;padding:7px 14px;white-space:nowrap;cursor:pointer}
+button.on{background:#2f7de1;border-color:#2f7de1}
+main{padding:0 16px 90px;max-width:760px;margin:auto}
+.day{margin:18px 0 8px;font-weight:700;color:#8fc1ff}
+.card{background:#16283d;border:1px solid #26425f;border-radius:14px;padding:14px;margin:8px 0}
+.time{font-size:22px;font-weight:800}.plat{display:inline-block;background:#2f7de1;border-radius:6px;padding:2px 8px;font-size:12px;margin-left:8px;vertical-align:3px}
+.title{font-size:17px;font-weight:700;margin:6px 0 2px}.detail{color:#b9c9da;font-size:14px}
+a{color:#8fc1ff}.count{color:#ffd166;font-size:13px;margin-top:6px}
+.fab{position:fixed;right:16px;bottom:16px;background:#2f7de1;border:none;width:56px;height:56px;border-radius:50%;font-size:28px}
+dialog{background:#16283d;color:#eef3f8;border:1px solid #33506f;border-radius:16px;width:min(92vw,420px)}
+input,select{width:100%;box-sizing:border-box;margin:6px 0 12px;padding:10px;border-radius:8px;border:1px solid #33506f;background:#0f1b2d;color:#eef3f8}
+.small{font-size:12px;color:#9fb3c8}
+</style></head><body>
+<header><h1>📡 旅遊促銷行事曆</h1><div class="sub">Trip / Booking / 易遊網 / 航空公司搶票時間，一頁看完</div></header>
+<div class="filters" id="filters"></div>
+<main id="list">載入中…</main>
+<button class="fab" onclick="dlg.showModal()">＋</button>
+<dialog id="dlg"><h3>新增促銷</h3>
+<label>日期<input type="date" id="f_date"></label><label>時間<input type="time" id="f_time"></label>
+<label>平台<select id="f_plat"><option>Trip.com</option><option>Booking.com</option><option>易遊網</option><option>航空公司</option><option>其他</option></select></label>
+<label>標題<input id="f_title"></label><label>說明<input id="f_detail"></label><label>連結<input id="f_url"></label>
+<button onclick="add()">儲存</button> <button onclick="dlg.close()">取消</button>
+<p class="small">手機新增的會存在這台裝置；要同步到 GitHub，請匯出 JSON 後更新 promotions.json。</p>
+<button onclick="exp()">匯出 JSON</button></dialog>
+<script>
+let data=[],filter='全部';
+const plats=['全部','Trip.com','Booking.com','易遊網','航空公司','其他'];
+filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
+async function load(){
+ try{data=await(await fetch('promotions.json')).json()}catch(e){data=[]}
+ const local=JSON.parse(localStorage.getItem('promo-extra')||'[]');data=data.concat(local);render();
+}
+function render(){
+ filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
+ const now=new Date();let rows=data.filter(d=>filter=='全部'||d.platform==filter)
+  .map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
+ let html='',last='';
+ for(const d of rows){
+  if(d.date!=last){html+=`<div class="day">${d.date}</div>`;last=d.date}
+  const diff=d.dt-now;const cd=diff>0?`⏳ 還有 ${Math.floor(diff/864e5)}天 ${Math.floor(diff/36e5)%24}小時`:'已開始/已結束';
+  html+=`<div class="card"><span class="time">${d.time||''}</span><span class="plat">${d.platform}</span>
+  <div class="title">${d.title}</div><div class="detail">${d.detail||''}</div>
+  ${d.url?`<a href="${d.url}" target="_blank">活動連結</a>`:''}<div class="count">${cd}</div></div>`;
+ }
+ list.innerHTML=html||'沒有活動';
+}
+function add(){
+ const item={date:f_date.value,time:f_time.value,platform:f_plat.value,title:f_title.value,detail:f_detail.value,url:f_url.value};
+ const local=JSON.parse(localStorage.getItem('promo-extra')||'[]');local.push(item);
+ localStorage.setItem('promo-extra',JSON.stringify(local));data.push(item);dlg.close();render();
+}
+function exp(){
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='promotions.json';a.click();
+}
+load();
+</script></body></html>
