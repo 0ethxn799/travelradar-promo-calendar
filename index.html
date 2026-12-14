@@ -74,7 +74,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <button data-tab="settings" onclick="showTab('settings')">⚙️ 設定</button>
 </nav>
 <section data-panel="home"><div class="next" id="next" onclick="showTab('promo')" title="看全部促銷活動"></div><main style="padding-bottom:0"><div class="day">👀 現在大家都在關注的 <span class="small">你點過、收藏過的會排前面</span></div><div id="hot"></div><div class="day">📌 今天的促銷</div><div id="todayList"></div></main>
-</section><section data-panel="flights" hidden><main style="padding-bottom:0"><div class="day">✈️ 推薦最新便宜機票 <span class="small">未來1-3個月 · 低於平均區間才推 · 目前以 Trip.com 查價為準</span></div><div id="flights"></div>
+</section><section data-panel="flights" hidden><main style="padding-bottom:0"><div class="day">✈️ 推薦最新便宜機票 <span class="small">Trip.com / Skyscanner / Google Flights 三家比 · 未來1-3個月 · 低於平均區間才推</span></div><div id="flights"></div>
 
 </main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div style="max-width:1180px;margin:auto;padding:0 16px"><div id="favList"></div></div><div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div><div class="filters" id="tfilters" style="padding-top:2px"></div>
 <main id="list">載入中…</main></section><section data-panel="settings" hidden><div class="panel">
@@ -82,7 +82,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <div class="card" style="display:block"><div class="title">版面顏色</div><div class="detail">選一個喜歡的配色，會記在這台裝置，下次打開還是這個顏色。</div>
 <div class="theme-grid" id="themeGrid"></div>
 <div style="margin-top:16px"><a href="#" onclick="setTheme('fresh');return false">↩️ 恢復預設（日系清新）</a></div></div>
-<div class="card" style="display:block"><div class="title">快轉選項</div><div class="detail">上面那排就是快轉：首頁 / 便宜機票 / 月曆 / 促銷活動 / 設定，點了只顯示那一區，不用一頁滑到底。</div></div>
+
 </div></section>
 
 <div id="toast" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#1d4e5f;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:50"></div><footer>每天更新 Trip.com / Booking.com / 易遊網 / 各航空公司促銷公告<br>價格與名額以各平台公告為準 · @travelradar_tw<br><span id="lastUpdated"></span></footer>

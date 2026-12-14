@@ -1,91 +1,111 @@
 [
  {
-  "route": "桃園 → 沖繩",
-  "date": "1/12 - 1/16",
-  "price": 5069,
+  "route": "桃園 → 東京",
+  "date": "2/18 - 2/25",
+  "price": 7529,
   "note": "直飛來回",
   "dest": "日本",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-01-12&dcitycode=TPE&dairportcode=TPE&acitycode=OKA&aairportcode=OKA&dcityid=617&acityid=207&adate=2027-01-16&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/tyoa/270218/270225/?adultsv2=1&cabinclass=economy&childrenv2=&ref=home&rtn=1&outboundaltsenabled=false&inboundaltsenabled=false",
+  "platform": "Skyscanner",
+  "tripType": "來回含稅",
+  "checked": "2026-12-15",
+  "trend": [
+   7529
+  ],
+  "airline": "樂桃航空",
+  "transfer": "直飛",
+  "baggage": "不含託運",
+  "avg": "NT$8,900–19,500，低於下限 NT$1,371"
+ },
+ {
+  "route": "桃園 → 大阪",
+  "date": "2/18 - 2/25",
+  "price": 7988,
+  "note": "直飛來回",
+  "dest": "日本",
+  "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=osa&ddate=2027-02-18&rdate=2027-02-25&dairport=tpe&triptype=rt&class=y&quantity=1&locale=zh-TW&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
   "checked": "2026-12-15",
   "trend": [
-   5242,
-   5044,
-   5069
+   7988
   ],
-  "airline": "泰國亞洲航空",
-  "time": "去13:30 回16:55",
-  "baggage": "不含託運"
+  "airline": "捷星日本",
+  "transfer": "直飛",
+  "baggage": "不含託運",
+  "avg": "NT$8,300–21,500，低於下限 NT$312"
  },
  {
-  "route": "桃園 → 沖繩",
-  "date": "2/23 - 2/27",
-  "price": 5372,
+  "route": "桃園 → 河內",
+  "date": "2/18 - 2/25",
+  "price": 7213,
   "note": "直飛來回",
+  "dest": "越南",
+  "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhooEgoyMDI3LTAyLTE4agwIAhIIL20vMGZ0a3hyDAgDEggvbS8wZm5mZhooEgoyMDI3LTAyLTI1agwIAxIIL20vMGZuZmZyDAgCEggvbS8wZnRreEABSAFwAYIBCwj___________8BmAEB&tfu=EgYIABAAGAA",
+  "platform": "Google Flights",
+  "tripType": "來回含稅",
+  "checked": "2026-12-15",
+  "trend": [
+   7213
+  ],
+  "airline": "越旅航空",
+  "time": "去13:45-15:45",
+  "transfer": "直飛",
+  "baggage": "不含託運",
+  "avg": "NT$6,300–17,500，區間低段"
+ },
+ {
+  "route": "桃園 → 曼谷",
+  "date": "2/18 - 2/25",
+  "price": 6588,
+  "note": "直飛來回",
+  "dest": "泰國",
+  "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhooEgoyMDI3LTAyLTE4agwIAhIIL20vMGZ0a3hyDAgDEggvbS8wZm4yZxooEgoyMDI3LTAyLTI1agwIAxIIL20vMGZuMmdyDAgCEggvbS8wZnRreEABSAFwAYIBCwj___________8BmAEB&tfu=EgYIABAAGAA",
+  "platform": "Google Flights",
+  "tripType": "來回含稅",
+  "checked": "2026-12-15",
+  "trend": [
+   6588
+  ],
+  "airline": "泰國獅子航空",
+  "transfer": "直飛",
+  "baggage": "不含託運",
+  "avg": "NT$5,900–15,000，區間低段"
+ },
+ {
+  "route": "桃園 → 峴港",
+  "date": "2/18 - 2/25",
+  "price": 7891,
+  "note": "直飛來回",
+  "dest": "越南",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dad/270218/270225/?adultsv2=1&cabinclass=economy&childrenv2=&rtn=1&outboundaltsenabled=false&inboundaltsenabled=false",
+  "platform": "Skyscanner",
+  "tripType": "來回含稅",
+  "checked": "2026-12-15",
+  "trend": [
+   7891
+  ],
+  "airline": "台灣虎航",
+  "transfer": "直飛",
+  "baggage": "不含託運",
+  "avg": "NT$7,200–16,500，區間低段"
+ },
+ {
+  "route": "桃園 → 札幌",
+  "date": "3/5 - 3/9",
+  "price": 12675,
+  "note": "轉機1次來回",
   "dest": "日本",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-02-23&dcitycode=TPE&dairportcode=TPE&acitycode=OKA&aairportcode=OKA&dcityid=617&acityid=207&adate=2027-02-27&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
+  "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhopEgoyMDI3LTAzLTA1agwIAhIIL20vMGZ0a3hyDQgDEgkvbS8wZ3A1bDYaKRIKMjAyNy0wMy0wOWoNCAMSCS9tLzBncDVsNnIMCAISCC9tLzBmdGt4QAFIAXABggELCP___________wGYAQE&tfu=EgYIABAAGAA",
+  "platform": "Google Flights",
   "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "trend": [
-   5372
-  ]
- },
- {
-  "route": "桃園 → 首爾",
-  "date": "4/13 - 4/17",
-  "price": 5805,
-  "note": "直飛來回",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-04-13&dcitycode=TPE&dairportcode=TPE&acitycode=SEL&aairportcode=ICN&dcityid=617&acityid=274&adate=2027-04-17&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
-  "tripType": "來回含稅",
-  "checked": "2026-12-14",
-  "trend": [
-   5805
-  ]
- },
- {
-  "route": "桃園 → 首爾",
-  "date": "2/23 - 2/27",
-  "price": 7462,
-  "note": "直飛來回",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-02-23&dcitycode=TPE&dairportcode=TPE&acitycode=SEL&aairportcode=ICN&dcityid=617&acityid=274&adate=2027-02-27&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
-  "tripType": "來回含稅",
-  "checked": "2026-12-14",
-  "trend": [
-   7462
-  ]
- },
- {
-  "route": "台中 → 首爾",
-  "date": "1/12 - 1/16",
-  "price": 7506,
-  "note": "直飛來回",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-01-12&dcitycode=RMQ&dairportcode=RMQ&acitycode=SEL&aairportcode=ICN&dcityid=3849&acityid=274&adate=2027-01-16&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
-  "tripType": "來回含稅",
-  "checked": "2026-12-14",
-  "trend": [
-   7506
-  ]
- },
- {
-  "route": "高雄 → 釜山",
-  "date": "4/13 - 4/17",
-  "price": 7806,
-  "note": "直飛來回 含15kg",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-04-13&dcitycode=KHH&dairportcode=KHH&acitycode=PUS&aairportcode=PUS&dcityid=720&acityid=253&adate=2027-04-17&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
-  "tripType": "來回含稅",
-  "checked": "2026-12-14",
-  "trend": [
-   7806
-  ]
+   12675
+  ],
+  "airline": "真航空",
+  "transfer": "轉機1次 · 經釜山停留7小時40分",
+  "baggage": "不含託運",
+  "avg": "NT$11,000–19,000，區間低段"
  }
 ]
