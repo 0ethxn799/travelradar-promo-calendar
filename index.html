@@ -60,7 +60,7 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
 <button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
 <script>
-let data=[],filter='全部',dfilter='全部目的地',tfilter='全部類型',flights=[];
+let data=[],filter='全部',dfilter='全部目的地',tfilter='全部類型',flights=[],selDay=new Date().toISOString().slice(0,10);
 const plats=['全部','Trip.com','Booking.com','易遊網','航空公司','其他'];
 const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='航空公司'?'air':p=='Trip.com'?'':'other';
 const wk=['日','一','二','三','四','五','六'];
@@ -88,8 +88,11 @@ function render(){
  cal+='日一二三四五六'.split('').map(w=>`<div style="color:#8aa0b5">${w}</div>`).join('');
  for(let i=0;i<first.getDay();i++)cal+='<div></div>';
  for(let d=1;d<=days;d++){const ds=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
-  cal+=`<div style="padding:8px 0;border-radius:10px;${has.has(ds)?'background:#2a9d8f;color:#fff;font-weight:800':''}">${d}</div>`;}
- document.getElementById('cal').innerHTML=cal+'</div><div class="small" style="margin-top:8px">綠色日期有搶票活動</div>';
+  cal+=`<div onclick="selDay='${ds}';render()" style="padding:8px 0;border-radius:10px;cursor:pointer;${has.has(ds)?'background:#2a9d8f;color:#fff;font-weight:800':''};${selDay==ds?'outline:3px solid #e76f51':''}">${d}</div>`;}
+ const dayItems=data.filter(d=>d.date==selDay);
+ document.getElementById('cal').innerHTML=cal+'</div><div class="small" style="margin-top:8px">綠色日期有搶票活動，點日期看當天</div>'
+ +'<div style="margin-top:14px;font-weight:800">'+selDay+' 當天促銷（'+dayItems.length+'筆）</div>'
+ +(dayItems.length?dayItems.map(d=>'<div class="card" style="margin:8px 0"><div class="time">'+d.time+'</div><div><span class="plat '+cls(d.platform)+'">'+d.platform+'</span><div class="title">'+d.title+'</div><div class="detail">'+(d.detail||'')+'</div>'+(d.url?'<a href="'+d.url+'" target="_blank">前往活動 →</a>':'')+'</div></div>').join(''):'<div class="detail" style="margin-top:8px">這天沒有促銷活動</div>');
 
  filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
  const all=data.map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
