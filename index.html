@@ -23,7 +23,7 @@ main{max-width:1180px;margin:auto;padding:10px 24px 40px}#flights{display:grid;g
 .card .time{font-size:22px;font-weight:800;color:#1d4e5f;min-width:64px}
 .card .time small{display:block;font-size:11px;color:#e76f51;font-weight:700;margin-top:2px}
 .plat{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;color:#fff;background:#2a9d8f}
-.plat.booking{background:#1E3A8A}.plat.ez{background:#059669}.plat.air{background:#D97706}.plat.other{background:#78909c}
+.plat.klook{background:#ff5b00}.plat.kkday{background:#00b8a9}.plat.agoda{background:#7c3aed}.plat.booking{background:#1E3A8A}.plat.ez{background:#059669}.plat.air{background:#D97706}.plat.other{background:#78909c}
 .title{font-size:17px;font-weight:700;margin:7px 0 3px}.detail{color:#5b6b7f;font-size:14px;line-height:1.5}
 .card a{color:#2a9d8f;font-size:14px;font-weight:700;text-decoration:none}
 .past{opacity:.45}
@@ -58,17 +58,17 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <dialog id="dlg"><h3 style="margin-top:0">新增促銷</h3>
 <label>日期<input type="date" id="f_date"></label><label>時間<input type="time" id="f_time"></label>
 <label>平台<select id="f_plat"><option>Trip.com</option><option>Booking.com</option><option>易遊網</option><option>Agoda</option><option>Klook</option><option>KKday</option><option>雄獅旅遊</option><option>東南旅遊</option><option>航空公司</option><option>其他</option></select></label>
-<label>標題<input id="f_title"></label><label>說明<input id="f_detail"></label><label>連結<input id="f_url"></label>
+<label>平台/航空名稱（選航空公司或其他時填）<input id="f_brand" placeholder="例：台灣虎航、星宇航空"></label><label>標題<input id="f_title"></label><label>說明<input id="f_detail"></label><label>連結<input id="f_url"></label>
 <button onclick="add()">儲存</button> <button class="ghost" onclick="dlg.close()">取消</button>
 <p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
 <button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
 <script>
 let data=[],filter='全部',dfilter='全部目的地',tfilter='全部類型',flights=[],selDay=new Date().toISOString().slice(0,10);
 const plats=['全部','Trip.com','Booking.com','易遊網','Agoda','Klook','KKday','雄獅旅遊','東南旅遊','航空公司','其他'];
-const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='航空公司'?'air':p=='Trip.com'?'':'other';
+const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='Klook'?'klook':p=='KKday'?'kkday':p=='Agoda'?'agoda':p=='Trip.com'?'':'air';
 const wk=['日','一','二','三','四','五','六'];
 async function load(){
- try{data=await(await fetch('promotions.json')).json()}catch(e){data=[]}
+ try{data=await Promise.race([fetch('promotions.json').then(r=>r.json()),new Promise((_,rej)=>setTimeout(rej,5000))])}catch(e){data=[];list.innerHTML='目前暫時無法取得最新促銷，請重新整理'}
  data=data.concat(JSON.parse(localStorage.getItem('promo-extra')||'[]'));try{flights=await(await fetch('flights.json')).json()}catch(e){}render();
 }
 function cd(dt){const diff=dt-new Date();if(diff<=0)return'進行中';
@@ -116,7 +116,7 @@ function render(){
  list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前沒有活動</p>';
 }
 function add(){
- const item={date:f_date.value,time:f_time.value,platform:f_plat.value,title:f_title.value,detail:f_detail.value,url:f_url.value};
+ const item={date:f_date.value,time:f_time.value,platform:f_brand.value||f_plat.value,title:f_title.value,detail:f_detail.value,url:f_url.value};
  const local=JSON.parse(localStorage.getItem('promo-extra')||'[]');local.push(item);
  localStorage.setItem('promo-extra',JSON.stringify(local));data.push(item);dlg.close();render();
 }
