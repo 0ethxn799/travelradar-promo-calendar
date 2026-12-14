@@ -54,8 +54,8 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <button class="fab" id="fab" style="display:none" onclick="dlg.showModal()" title="新增">＋</button><script>if(location.search.includes("admin=1"))document.getElementById("fab").style.display="block"</script>
 <dialog id="dlg"><h3 style="margin-top:0">新增促銷</h3>
 <label>日期<input type="date" id="f_date"></label><label>時間<input type="time" id="f_time"></label>
-<label>平台<select id="f_plat"><option>Trip.com</option><option>Booking.com</option><option>易遊網</option><option>Agoda</option><option>Klook</option><option>KKday</option><option>雄獅旅遊</option><option>東南旅遊</option><option>航空公司</option><option>其他</option></select></label>
-<label>平台/航空名稱（選航空公司或其他時填）<input id="f_brand" placeholder="例：台灣虎航、星宇航空"></label><label>標題<input id="f_title"></label><label>說明<input id="f_detail"></label><label>連結<input id="f_url"></label>
+<label>平台<select id="f_plat" onchange="brandWrap.style.display=(this.value=='航空公司'||this.value=='其他')?'block':'none';if(brandWrap.style.display=='none')f_brand.value=''"><option>Trip.com</option><option>Booking.com</option><option>易遊網</option><option>Agoda</option><option>Klook</option><option>KKday</option><option>雄獅旅遊</option><option>東南旅遊</option><option>航空公司</option><option>其他</option></select></label>
+<label id="brandWrap" style="display:none">平台/航空名稱<input id="f_brand" placeholder="例：台灣虎航、星宇航空"></label><label>標題<input id="f_title"></label><label>說明<input id="f_detail"></label><label>連結<input id="f_url"></label>
 <button onclick="add()">儲存</button> <button class="ghost" onclick="dlg.close()">取消</button>
 <p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
 <button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
@@ -110,7 +110,7 @@ function render(){
    <div class="title">${d.title} <span class="plat other">${d.dt>new Date()?'即將開搶':'進行中/已結束'}</span></div><div class="detail">${d.detail||''}</div>
    ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});return false">🔔 加入提醒</a> <a href="#" onclick="navigator.clipboard.writeText('${d.date} ${d.time} ${d.platform} ${d.title} ${d.detail||''} ${d.url||''}');this.textContent='已複製貼文';return false">📋 複製貼文草稿</a></div></div>`;
  }
- list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前沒有活動</p>';
+ list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前尚無排程促銷，歡迎先看上方折扣碼懶人包！</p>';
 }
 function add(){
  const item={date:f_date.value,time:f_time.value,platform:f_brand.value||f_plat.value,title:f_title.value,detail:f_detail.value,url:f_url.value};
