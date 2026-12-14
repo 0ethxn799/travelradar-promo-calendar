@@ -107,8 +107,8 @@ function render(){
   html+=`<div class="card ${d.dt<new Date()&&cd(d.dt)!='進行中'?'past':''}">
    <div class="time">${d.time||''}<small>${cd(d.dt)}</small></div>
    <div><span class="plat ${cls(d.platform)}">${d.platform}</span>
-   <div class="title">${d.title} <span class="plat other">${d.dt>new Date()?'即將開搶':'進行中/已結束'}</span></div><div class="detail">${d.detail||''}</div>
-   ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});return false">🔔 加入提醒</a> <a href="#" onclick="navigator.clipboard.writeText('${d.date} ${d.time} ${d.platform} ${d.title} ${d.detail||''} ${d.url||''}');this.textContent='已複製貼文';return false">📋 複製貼文草稿</a></div></div>`;
+   <div class="title">${d.title} <span class="plat other">${d.dt>new Date()?'即將開搶':'進行中/已結束'}${d.periodic?' · 每週固定':''}</span></div><div class="detail">${d.detail||''}</div>
+   ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});return false">🔔 加入提醒</a> <a href="#" onclick="navigator.clipboard.writeText('${d.date} ${d.time} ${d.platform} ${d.title} ${d.detail||''} ${d.url||''}');this.textContent='已複製貼文';return false">📋 複製貼文草稿</a>${d.promoCode?` <a href="#" onclick="navigator.clipboard.writeText('${d.promoCode}');this.textContent='已複製 ✓';return false">折扣碼 ${d.promoCode}</a>`:''}</div></div>`;
  }
  list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前尚無排程促銷，歡迎先看上方折扣碼懶人包！</p>';
 }
