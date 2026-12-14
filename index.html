@@ -54,14 +54,14 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <button class="fab" id="fab" style="display:none" onclick="dlg.showModal()" title="新增">＋</button><script>if(location.search.includes("admin=1"))document.getElementById("fab").style.display="block"</script>
 <dialog id="dlg"><h3 style="margin-top:0">新增促銷</h3>
 <label>日期<input type="date" id="f_date"></label><label>時間<input type="time" id="f_time"></label>
-<label>平台<select id="f_plat"><option>Trip.com</option><option>Booking.com</option><option>易遊網</option><option>航空公司</option><option>其他</option></select></label>
+<label>平台<select id="f_plat"><option>Trip.com</option><option>Booking.com</option><option>易遊網</option><option>Agoda</option><option>Klook</option><option>KKday</option><option>雄獅旅遊</option><option>東南旅遊</option><option>航空公司</option><option>其他</option></select></label>
 <label>標題<input id="f_title"></label><label>說明<input id="f_detail"></label><label>連結<input id="f_url"></label>
 <button onclick="add()">儲存</button> <button class="ghost" onclick="dlg.close()">取消</button>
 <p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
 <button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
 <script>
 let data=[],filter='全部',dfilter='全部目的地',tfilter='全部類型',flights=[],selDay=new Date().toISOString().slice(0,10);
-const plats=['全部','Trip.com','Booking.com','易遊網','航空公司','其他'];
+const plats=['全部','Trip.com','Booking.com','易遊網','Agoda','Klook','KKday','雄獅旅遊','東南旅遊','航空公司','其他'];
 const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='航空公司'?'air':p=='Trip.com'?'':'other';
 const wk=['日','一','二','三','四','五','六'];
 async function load(){
