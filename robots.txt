@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://0ethxn799.github.io/travelradar-promo-calendar/sitemap.xml
