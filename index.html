@@ -63,9 +63,9 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <button data-tab="promo" onclick="showTab('promo')">🔥 促銷活動</button>
 <button data-tab="settings" onclick="showTab('settings')">⚙️ 設定</button>
 </nav>
-<section data-panel="home"><div class="next" id="next"></div>
+<section data-panel="home"><div class="next" id="next"></div><main style="padding-bottom:0"><div class="day">👀 現在大家都在關注的 <span class="small">本週最熱門 · 大家都在點的排前面</span></div><div id="hot"></div><div class="day">📌 今天的促銷</div><div id="todayList"></div></main>
 </section><section data-panel="flights" hidden><main style="padding-bottom:0"><div class="day">✈️ 推薦最新便宜機票 <span class="small">Trip.com / Skyscanner / Google Flights 三家比 · 未來1-3個月 · 低於平均區間才推</span></div><div id="flights"></div>
-<div class="day">🔥 本週最熱門排行 <span class="small">大家都在點的排前面</span></div><div id="hot"></div>
+
 </main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div style="max-width:1180px;margin:auto;padding:0 16px"><div id="favList"></div></div><div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div><div class="filters" id="tfilters" style="padding-top:2px"></div>
 <main id="list">載入中…</main></section><section data-panel="settings" hidden><div class="panel">
 <div class="day">⚙️ 設定</div>
@@ -152,7 +152,9 @@ function render(){
    <div class="title">${fmtMoney(d.title)} <span class="plat other">${statusTag(d)}${d.periodic?' · 每週固定':''}</span></div><div class="detail">${d.detail||''}</div>
    ${d.url?`<a href="${d.url}" target="_blank" onclick="bump('${d.date}${d.title.replace(/'/g,'')}')">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});toast('🔔 已下載提醒檔，點開加入行事曆');return false">🔔 加入提醒</a> ${location.search.includes('admin=1')?`<a href="#" onclick="navigator.clipboard.writeText('${d.date} ${d.time} ${d.platform} ${d.title} ${d.detail||''} ${d.url||''}');this.textContent='已複製貼文';toast('📋 已複製');return false">📋 複製貼文草稿</a>`:''} <a href="#" onclick="toggleFav('${d.date}${d.title.replace(/'/g,'')}',this);return false">${favs().includes(d.date+d.title)?'⭐ 已收藏':'☆ 收藏'}</a>${d.promoCode?` <a href="#" onclick="navigator.clipboard.writeText('${d.promoCode}');this.textContent='已複製 ✓';return false">折扣碼 ${d.promoCode}</a>`:''}</div></div>`;
  }
- renderFavList();list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前尚無排程促銷，歡迎先看上方折扣碼懶人包！</p>';
+ 
+ try{const td=new Date();const tds=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');const ti=all.filter(d=>d.date==tds);const tel=document.getElementById('todayList');if(tel)tel.innerHTML=ti.length?ti.map(d=>'<div class="card" style="margin:8px 0;padding:14px 18px"><div class="time">'+(d.time||'')+'<small>'+cd(d.dt)+'</small></div><div><span class="plat '+cls(d.platform)+'">'+d.platform+'</span><div class="title">'+fmtMoney(d.title)+'</div><div class="detail">'+(d.detail||'')+'</div>'+(d.url?'<a href="'+d.url+'" target="_blank" onclick="bump(\''+d.date+d.title.replace(/'/g,'')+'\')">前往活動 →</a>':'')+'</div></div>').join(''):'<div class="detail">今天沒有促銷活動，去月曆看看接下來幾天</div>'}catch(e){}
+renderFavList();list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前尚無排程促銷，歡迎先看上方折扣碼懶人包！</p>';
 }
 function add(){
  const item={date:f_date.value,time:f_time.value,platform:f_brand.value||f_plat.value,title:f_title.value,detail:f_detail.value,url:f_url.value};
