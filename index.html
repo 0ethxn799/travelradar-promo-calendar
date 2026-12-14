@@ -76,7 +76,7 @@ function ics(d){const dt=d.date.replace(/-/g,'')+'T'+(d.time||'12:00').replace('
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='promo.ics';a.click();}
 function render(){
  flightsEl=document.getElementById('flights');
- flightsEl.innerHTML=flights.map(f=>`<div class="card"><div class="time">$${f.price.toLocaleString()}<small>${f.note}</small></div><div><div class="title">${f.route}</div><div class="detail">${f.date} · ${f.dest}</div><a href="${f.url||'https://tw.trip.com/'}" target="_blank">Trip.com 直接購票 →</a></div></div>`).join('');
+ flightsEl.innerHTML=flights.map((f,i)=>`<div class="card"><div class="time">$${f.price.toLocaleString()}<small>${f.note}</small></div><div><div class="title">${i<3?["🥇","🥈","🥉"][i]+" 最推薦 ":""}${f.route}</div><div class="detail">${f.date} · ${f.dest}</div><a href="${f.url||'https://tw.trip.com/'}" target="_blank">Trip.com 直接購票 →</a></div></div>`).join('');
  const types=['全部類型','機票','住宿','折扣碼','只看未開搶'];
  tfilters.innerHTML=types.map(p=>`<button class="${p==tfilter?'on':''}" onclick="tfilter='${p}';render()">${p}</button>`).join('');
  const dests=['全部目的地','日本','韓國','泰國','其他'];
