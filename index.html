@@ -69,7 +69,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <button data-tab="promo" onclick="showTab('promo')">🔥 促銷活動</button>
 <button data-tab="settings" onclick="showTab('settings')">⚙️ 設定</button>
 </nav>
-<section data-panel="home"><div class="next" id="next"></div><main style="padding-bottom:0"><div id="todayTop"></div><div id="favListHome"></div>
+<section data-panel="home"><div class="next" id="next"></div><main style="padding-bottom:0"><div id="todayTop"></div><div id="favListHome"></div><div class="day">🔥 本週最熱門排行 <span class="small">大家都在點的排前面</span></div><div id="hot"></div>
 <div class="card" style="display:block"><div class="title">🔔 訂閱通知</div>
 <div class="detail">開搶前 10 分鐘提醒你。先開瀏覽器通知（頁面開著時會跳提醒）；LINE／Telegram／Email 推播需要後端，之後接上。</div>
 <div class="share-row"><button class="pillbtn" onclick="enableNotify()">🔔 開啟開搶前10分鐘通知</button>
@@ -80,7 +80,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <select id="fDest" onchange="render()"><option value="">全部目的地</option></select>
 <select id="fMonth" onchange="render()"><option value="">全部月份</option></select>
 </div><div id="flights"></div>
-<div class="day">🏖️ 2027 連假請假攻略 <span class="small">配便宜機票提早卡位</span></div><div id="holidays"></div><div class="day">🔥 本週最熱門排行 <span class="small">大家都在點的排前面</span></div><div id="hot"></div>
+<div class="day">🏖️ 2027 連假請假攻略 <span class="small">配便宜機票提早卡位</span></div><div id="holidays"></div>
 </main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div class="searchbar">
 <input id="searchBox" type="search" placeholder="🔍 搜尋平台或目的地，例：易遊網、東京、釜山" oninput="render()">
 <button class="pillbtn" onclick="favOnly=!favOnly;this.classList.toggle('on',favOnly);render()">⭐ 只看收藏</button>
