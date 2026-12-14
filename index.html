@@ -72,11 +72,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <button data-tab="settings" onclick="showTab('settings')">⚙️ 設定</button>
 </nav>
 <section data-panel="home"><div class="next" id="next"></div><main style="padding-bottom:0"><div id="todayTop"></div><div id="favListHome"></div><div class="day">🔥 本週最熱門排行 <span class="small">大家都在點的排前面</span></div><div id="hot"></div>
-<div class="card" style="display:block"><div class="title">🔔 訂閱通知</div>
-<div class="detail">開搶前 10 分鐘提醒你。先開瀏覽器通知（頁面開著時會跳提醒）；LINE／Telegram／Email 推播需要後端，之後接上。</div>
-<div class="share-row"><button class="pillbtn" onclick="enableNotify()">🔔 開啟開搶前10分鐘通知</button>
-<button class="pillbtn" onclick="showTab('promo')">📅 用加入提醒存到行事曆</button></div>
-<div class="detail" id="notifyState" style="margin-top:8px"></div></div></main>
+</main>
 </section><section data-panel="flights" hidden><main style="padding-bottom:0"><div class="day">✈️ 推薦最新便宜機票 <span class="small">Trip.com / Skyscanner / Google Flights 三家比 · 未來1-3個月 · 低於平均區間才推</span></div><div class="searchbar">
 <select id="fFrom" onchange="render()"><option value="">全部出發地</option></select>
 <select id="fDest" onchange="render()"><option value="">全部目的地</option></select>
@@ -92,7 +88,11 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <div class="day">⚙️ 設定</div>
 <div class="card" style="display:block"><div class="title">版面顏色</div><div class="detail">選一個喜歡的配色，會記在這台裝置，下次打開還是這個顏色。</div>
 <div class="theme-grid" id="themeGrid"></div>
-<div style="margin-top:16px"><a href="#" onclick="setTheme('fresh');return false">↩️ 恢復預設（日系清新）</a></div></div>
+<div style="margin-top:16px"><a href="#" onclick="setTheme('fresh');return false">↩️ 恢復預設（日系清新）</a></div></div><div class="card" style="display:block"><div class="title">🔔 訂閱通知</div>
+<div class="detail">開搶前 10 分鐘提醒你。先開瀏覽器通知（頁面開著時會跳提醒）；LINE／Telegram／Email 推播需要後端，之後接上。</div>
+<div class="share-row"><button class="pillbtn" onclick="enableNotify()">🔔 開啟開搶前10分鐘通知</button>
+<button class="pillbtn" onclick="showTab('promo')">📅 用加入提醒存到行事曆</button></div>
+<div class="detail" id="notifyState" style="margin-top:8px"></div></div>
 
 </div></section>
 
