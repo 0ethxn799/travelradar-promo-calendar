@@ -43,7 +43,9 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <a href="https://www.threads.com/@travelradar_tw" target="_blank" style="display:inline-block;margin-top:12px;background:#2a9d8f;color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:10px 20px">追蹤 @travelradar_tw →</a>
 </div></div>
 <div class="next" id="next"></div>
-<div class="filters" id="filters"></div>
+<main style="padding-bottom:0"><div class="day">✈️ 本週最便宜機票</div><div id="flights"></div>
+<div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main>
+<div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div>
 <main id="list">載入中…</main>
 <footer>每天更新 Trip.com / Booking.com / 易遊網 / 各航空公司促銷公告<br>價格與名額以各平台公告為準 · @travelradar_tw</footer>
 <button class="fab" onclick="dlg.showModal()" title="新增">＋</button>
@@ -55,24 +57,41 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 <p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
 <button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
 <script>
-let data=[],filter='全部';
+let data=[],filter='全部',dfilter='全部目的地',flights=[];
 const plats=['全部','Trip.com','Booking.com','易遊網','航空公司','其他'];
 const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='航空公司'?'air':p=='Trip.com'?'':'other';
 const wk=['日','一','二','三','四','五','六'];
 async function load(){
  try{data=await(await fetch('promotions.json')).json()}catch(e){data=[]}
- data=data.concat(JSON.parse(localStorage.getItem('promo-extra')||'[]'));render();
+ data=data.concat(JSON.parse(localStorage.getItem('promo-extra')||'[]'));try{flights=await(await fetch('flights.json')).json()}catch(e){}render();
 }
 function cd(dt){const diff=dt-new Date();if(diff<=0)return'進行中';
  const d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60;
  return d>0?`還有 ${d} 天 ${h} 小時`:h>0?`還有 ${h} 小時 ${m} 分`:`還有 ${m} 分鐘`;}
+function ics(d){const dt=d.date.replace(/-/g,'')+'T'+(d.time||'12:00').replace(':','')+'00';
+ const txt='BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:'+dt+'\nSUMMARY:搶票 '+d.title+'\nDESCRIPTION:'+(d.detail||'')+' '+(d.url||'')+'\nEND:VEVENT\nEND:VCALENDAR';
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='promo.ics';a.click();}
 function render(){
+ flightsEl=document.getElementById('flights');
+ flightsEl.innerHTML=flights.map(f=>`<div class="card"><div class="time">$${f.price.toLocaleString()}<small>${f.note}</small></div><div><div class="title">${f.route}</div><div class="detail">${f.date} · ${f.dest}</div><a href="https://www.threads.com/@travelradar_tw" target="_blank">看機票文 →</a></div></div>`).join('');
+ const dests=['全部目的地','日本','韓國','泰國','其他'];
+ dfilters.innerHTML=dests.map(p=>`<button class="${p==dfilter?'on':''}" onclick="dfilter='${p}';render()">${p}</button>`).join('');
+ // month calendar current month
+ const now=new Date(),y=now.getFullYear(),m=now.getMonth(),first=new Date(y,m,1),days=new Date(y,m+1,0).getDate();
+ const has=new Set(data.map(d=>d.date));
+ let cal=`<div style="font-weight:800;margin-bottom:10px">${y}年${m+1}月</div><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:13px">`;
+ cal+='日一二三四五六'.split('').map(w=>`<div style="color:#8aa0b5">${w}</div>`).join('');
+ for(let i=0;i<first.getDay();i++)cal+='<div></div>';
+ for(let d=1;d<=days;d++){const ds=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+  cal+=`<div style="padding:8px 0;border-radius:10px;${has.has(ds)?'background:#2a9d8f;color:#fff;font-weight:800':''}">${d}</div>`;}
+ document.getElementById('cal').innerHTML=cal+'</div><div class="small" style="margin-top:8px">綠色日期有搶票活動</div>';
+
  filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
  const all=data.map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
  const upcoming=all.find(d=>d.dt>new Date());
  next.innerHTML=upcoming?`<div class="next-card"><div class="when"><span>下一個搶票</span><b>${upcoming.time}</b><span>${upcoming.date.slice(5).replace('-','/')}（${wk[upcoming.dt.getDay()]}）</span></div>
  <div><h2>${upcoming.title}</h2><p>${upcoming.platform} · ${cd(upcoming.dt)}</p></div></div>`:'';
- const rows=all.filter(d=>filter=='全部'||d.platform==filter);
+ const rows=all.filter(d=>(filter=='全部'||d.platform==filter)&&(dfilter=='全部目的地'||(d.detail+d.title).includes(dfilter)||dfilter=='其他'));
  let html='',last='';const today=new Date().toDateString();
  for(const d of rows){
   if(d.date!=last){const isToday=d.dt.toDateString()==today;
@@ -81,7 +100,7 @@ function render(){
    <div class="time">${d.time||''}<small>${cd(d.dt)}</small></div>
    <div><span class="plat ${cls(d.platform)}">${d.platform}</span>
    <div class="title">${d.title}</div><div class="detail">${d.detail||''}</div>
-   ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''}</div></div>`;
+   ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''} <a href="#" onclick="ics({date:'${d.date}',time:'${d.time}',title:'${d.title}',detail:'${d.detail||''}',url:'${d.url||''}'});return false">🔔 加入提醒</a></div></div>`;
  }
  list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前沒有活動</p>';
 }
