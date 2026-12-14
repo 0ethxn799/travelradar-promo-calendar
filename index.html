@@ -1,55 +1,84 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>旅遊促銷行事曆｜Travel Radar</title>
+<title>旅遊促銷行事曆｜Travel Radar 旅遊雷達</title>
+<meta name="description" content="Trip.com、Booking.com、易遊網、各航空公司搶票時間一頁看完。">
 <style>
-body{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;margin:0;background:#0f1b2d;color:#eef3f8}
-header{padding:20px 16px 8px}h1{margin:0;font-size:24px}.sub{color:#9fb3c8;font-size:13px;margin-top:4px}
-.filters{display:flex;gap:8px;overflow-x:auto;padding:12px 16px}
-button{background:#1c2f47;color:#eef3f8;border:1px solid #33506f;border-radius:999px;padding:7px 14px;white-space:nowrap;cursor:pointer}
-button.on{background:#2f7de1;border-color:#2f7de1}
-main{padding:0 16px 90px;max-width:760px;margin:auto}
-.day{margin:18px 0 8px;font-weight:700;color:#8fc1ff}
-.card{background:#16283d;border:1px solid #26425f;border-radius:14px;padding:14px;margin:8px 0}
-.time{font-size:22px;font-weight:800}.plat{display:inline-block;background:#2f7de1;border-radius:6px;padding:2px 8px;font-size:12px;margin-left:8px;vertical-align:3px}
-.title{font-size:17px;font-weight:700;margin:6px 0 2px}.detail{color:#b9c9da;font-size:14px}
-a{color:#8fc1ff}.count{color:#ffd166;font-size:13px;margin-top:6px}
-.fab{position:fixed;right:16px;bottom:16px;background:#2f7de1;border:none;width:56px;height:56px;border-radius:50%;font-size:28px}
-dialog{background:#16283d;color:#eef3f8;border:1px solid #33506f;border-radius:16px;width:min(92vw,420px)}
-input,select{width:100%;box-sizing:border-box;margin:6px 0 12px;padding:10px;border-radius:8px;border:1px solid #33506f;background:#0f1b2d;color:#eef3f8}
-.small{font-size:12px;color:#9fb3c8}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#f4f7fb;color:#14243a}
+.hero{background:linear-gradient(135deg,#0b2a4a,#1266c5 60%,#18a3b8);color:#fff;padding:34px 20px 26px;text-align:center}
+.hero .logo{font-size:40px}.hero h1{margin:8px 0 4px;font-size:28px;letter-spacing:.5px}
+.hero p{margin:0;opacity:.88;font-size:14px}
+.next{max-width:680px;margin:-16px auto 0;padding:0 16px}
+.next-card{background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(11,42,74,.16);padding:18px 20px;display:flex;gap:16px;align-items:center}
+.next-card .when{background:#fff3e0;color:#e65100;border-radius:14px;padding:10px 12px;text-align:center;min-width:86px}
+.next-card .when b{display:block;font-size:20px}.next-card .when span{font-size:12px}
+.next-card h2{margin:0 0 4px;font-size:18px}.next-card p{margin:0;color:#5b6b7f;font-size:14px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:20px 16px 6px;max-width:680px;margin:auto;scrollbar-width:none}
+.filters button{border:1.5px solid #cfdce9;background:#fff;color:#35506e;border-radius:999px;padding:8px 16px;font-size:14px;white-space:nowrap;cursor:pointer}
+.filters button.on{background:#1266c5;border-color:#1266c5;color:#fff;font-weight:700}
+main{max-width:680px;margin:auto;padding:10px 16px 40px}
+.day{display:flex;align-items:center;gap:10px;margin:26px 0 10px;font-weight:800;font-size:16px}
+.day::after{content:"";flex:1;height:1px;background:#d7e2ee}
+.day .tag{background:#1266c5;color:#fff;font-size:12px;border-radius:6px;padding:2px 8px}
+.card{background:#fff;border-radius:16px;padding:16px 18px;margin:10px 0;box-shadow:0 2px 10px rgba(11,42,74,.06);border-left:5px solid #1266c5;display:flex;gap:16px}
+.card .time{font-size:22px;font-weight:800;color:#0b2a4a;min-width:64px}
+.card .time small{display:block;font-size:11px;color:#e65100;font-weight:700;margin-top:2px}
+.plat{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;color:#fff;background:#1266c5}
+.plat.booking{background:#003580}.plat.ez{background:#e91e63}.plat.air{background:#00897b}.plat.other{background:#78909c}
+.title{font-size:17px;font-weight:700;margin:7px 0 3px}.detail{color:#5b6b7f;font-size:14px;line-height:1.5}
+.card a{color:#1266c5;font-size:14px;font-weight:700;text-decoration:none}
+.past{opacity:.45}
+footer{text-align:center;color:#8aa0b5;font-size:13px;padding:10px 16px 36px}
+.fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border:none;border-radius:50%;background:#1266c5;color:#fff;font-size:28px;box-shadow:0 8px 20px rgba(18,102,197,.4);cursor:pointer}
+dialog{border:none;border-radius:18px;width:min(92vw,420px);padding:22px;color:#14243a}
+dialog::backdrop{background:rgba(11,42,74,.45)}
+label{font-size:13px;color:#5b6b7f}input,select{width:100%;margin:5px 0 12px;padding:11px;border:1.5px solid #cfdce9;border-radius:10px;font-size:15px}
+dialog button{background:#1266c5;color:#fff;border:none;border-radius:10px;padding:11px 18px;font-size:15px;cursor:pointer}
+dialog button.ghost{background:#eef3f8;color:#35506e}
+.small{font-size:12px;color:#8aa0b5}
 </style></head><body>
-<header><h1>📡 旅遊促銷行事曆</h1><div class="sub">Trip / Booking / 易遊網 / 航空公司搶票時間，一頁看完</div></header>
+<div class="hero"><div class="logo">📡</div><h1>旅遊促銷行事曆</h1><p>Travel Radar 旅遊雷達｜搶票時間一頁看完，不用再到處找</p></div>
+<div class="next" id="next"></div>
 <div class="filters" id="filters"></div>
 <main id="list">載入中…</main>
-<button class="fab" onclick="dlg.showModal()">＋</button>
-<dialog id="dlg"><h3>新增促銷</h3>
+<footer>每天更新 Trip.com / Booking.com / 易遊網 / 各航空公司促銷公告<br>價格與名額以各平台公告為準 · @travelradar_tw</footer>
+<button class="fab" onclick="dlg.showModal()" title="新增">＋</button>
+<dialog id="dlg"><h3 style="margin-top:0">新增促銷</h3>
 <label>日期<input type="date" id="f_date"></label><label>時間<input type="time" id="f_time"></label>
 <label>平台<select id="f_plat"><option>Trip.com</option><option>Booking.com</option><option>易遊網</option><option>航空公司</option><option>其他</option></select></label>
 <label>標題<input id="f_title"></label><label>說明<input id="f_detail"></label><label>連結<input id="f_url"></label>
-<button onclick="add()">儲存</button> <button onclick="dlg.close()">取消</button>
-<p class="small">手機新增的會存在這台裝置；要同步到 GitHub，請匯出 JSON 後更新 promotions.json。</p>
-<button onclick="exp()">匯出 JSON</button></dialog>
+<button onclick="add()">儲存</button> <button class="ghost" onclick="dlg.close()">取消</button>
+<p class="small">手機新增的存在這台裝置；匯出 JSON 可更新回 GitHub。</p>
+<button class="ghost" onclick="exp()">匯出 JSON</button></dialog>
 <script>
 let data=[],filter='全部';
 const plats=['全部','Trip.com','Booking.com','易遊網','航空公司','其他'];
-filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
+const cls=p=>p=='Booking.com'?'booking':p=='易遊網'?'ez':p=='航空公司'?'air':p=='Trip.com'?'':'other';
+const wk=['日','一','二','三','四','五','六'];
 async function load(){
  try{data=await(await fetch('promotions.json')).json()}catch(e){data=[]}
- const local=JSON.parse(localStorage.getItem('promo-extra')||'[]');data=data.concat(local);render();
+ data=data.concat(JSON.parse(localStorage.getItem('promo-extra')||'[]'));render();
 }
+function cd(dt){const diff=dt-new Date();if(diff<=0)return'進行中';
+ const d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60;
+ return d>0?`還有 ${d} 天 ${h} 小時`:h>0?`還有 ${h} 小時 ${m} 分`:`還有 ${m} 分鐘`;}
 function render(){
  filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
- const now=new Date();let rows=data.filter(d=>filter=='全部'||d.platform==filter)
-  .map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
- let html='',last='';
+ const all=data.map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
+ const upcoming=all.find(d=>d.dt>new Date());
+ next.innerHTML=upcoming?`<div class="next-card"><div class="when"><span>下一個搶票</span><b>${upcoming.time}</b><span>${upcoming.date.slice(5).replace('-','/')}（${wk[upcoming.dt.getDay()]}）</span></div>
+ <div><h2>${upcoming.title}</h2><p>${upcoming.platform} · ${cd(upcoming.dt)}</p></div></div>`:'';
+ const rows=all.filter(d=>filter=='全部'||d.platform==filter);
+ let html='',last='';const today=new Date().toDateString();
  for(const d of rows){
-  if(d.date!=last){html+=`<div class="day">${d.date}</div>`;last=d.date}
-  const diff=d.dt-now;const cd=diff>0?`⏳ 還有 ${Math.floor(diff/864e5)}天 ${Math.floor(diff/36e5)%24}小時`:'已開始/已結束';
-  html+=`<div class="card"><span class="time">${d.time||''}</span><span class="plat">${d.platform}</span>
-  <div class="title">${d.title}</div><div class="detail">${d.detail||''}</div>
-  ${d.url?`<a href="${d.url}" target="_blank">活動連結</a>`:''}<div class="count">${cd}</div></div>`;
+  if(d.date!=last){const isToday=d.dt.toDateString()==today;
+   html+=`<div class="day">${d.date.slice(5).replace('-','/')}（${wk[d.dt.getDay()]}）${isToday?'<span class="tag">今天</span>':''}</div>`;last=d.date}
+  html+=`<div class="card ${d.dt<new Date()&&cd(d.dt)!='進行中'?'past':''}">
+   <div class="time">${d.time||''}<small>${cd(d.dt)}</small></div>
+   <div><span class="plat ${cls(d.platform)}">${d.platform}</span>
+   <div class="title">${d.title}</div><div class="detail">${d.detail||''}</div>
+   ${d.url?`<a href="${d.url}" target="_blank">前往活動 →</a>`:''}</div></div>`;
  }
- list.innerHTML=html||'沒有活動';
+ list.innerHTML=html||'<p style="text-align:center;color:#8aa0b5">目前沒有活動</p>';
 }
 function add(){
  const item={date:f_date.value,time:f_time.value,platform:f_plat.value,title:f_title.value,detail:f_detail.value,url:f_url.value};
@@ -57,8 +86,8 @@ function add(){
  localStorage.setItem('promo-extra',JSON.stringify(local));data.push(item);dlg.close();render();
 }
 function exp(){
- const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
- const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='promotions.json';a.click();
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+ a.download='promotions.json';a.click();
 }
-load();
+load();setInterval(render,60000);
 </script></body></html>
