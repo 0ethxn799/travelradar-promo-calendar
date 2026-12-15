@@ -1,87 +1,136 @@
 [
  {
-  "route": "桃園 → 沖繩",
-  "date": "1/12 - 1/16",
-  "price": 5044,
-  "note": "直飛來回",
+  "route": "桃園 → 東京成田",
+  "date": "2/18 - 2/25",
+  "price": 7525,
+  "note": "2027 直飛來回",
   "dest": "日本",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-01-12&dcitycode=TPE&dairportcode=TPE&acitycode=OKA&aairportcode=OKA&dcityid=617&acityid=207&adate=2027-01-16&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/nrt/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "airline": "樂桃航空 17:15-21:30 / 22:05-01:25+1",
+  "transfer": "直飛",
+  "checked": "2026-12-15 08:26",
   "trend": [
-   5242,
-   5044
+   7529,
+   7525
   ]
  },
  {
-  "route": "桃園 → 沖繩",
-  "date": "2/23 - 2/27",
-  "price": 5372,
-  "note": "直飛來回",
+  "route": "桃園 → 曼谷廊曼",
+  "date": "2/18 - 2/25",
+  "price": 6543,
+  "note": "2027 直飛來回",
+  "dest": "泰國",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dmk/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
+  "tripType": "來回含稅",
+  "airline": "泰國獅航 21:20-00:15+1 / 06:20-11:10",
+  "transfer": "直飛",
+  "checked": "2026-12-15 08:26",
+  "trend": [
+   6588,
+   6543
+  ]
+ },
+ {
+  "route": "桃園 → 香港",
+  "date": "2/18 - 2/25",
+  "price": 4508,
+  "note": "2027 直飛來回",
+  "dest": "香港",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/hkg/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
+  "tripType": "來回含稅",
+  "airline": "香港快運 13:55-16:00 / 12:10-13:55",
+  "transfer": "直飛",
+  "checked": "2026-12-15 08:26",
+  "trend": [
+   4508
+  ]
+ },
+ {
+  "route": "桃園 → 大阪關西",
+  "date": "2/18 - 2/25",
+  "price": 7960,
+  "note": "2027 直飛來回",
   "dest": "日本",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-02-23&dcitycode=TPE&dairportcode=TPE&acitycode=OKA&aairportcode=OKA&dcityid=617&acityid=207&adate=2027-02-27&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/kix/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "airline": "日本捷星/樂桃 18:15-21:45 / 15:25-17:55",
+  "transfer": "直飛",
+  "checked": "2026-12-15 08:26",
   "trend": [
-   5372
+   7988,
+   7960
   ]
  },
  {
-  "route": "桃園 → 首爾",
-  "date": "4/13 - 4/17",
-  "price": 5805,
-  "note": "直飛來回",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-04-13&dcitycode=TPE&dairportcode=TPE&acitycode=SEL&aairportcode=ICN&dcityid=617&acityid=274&adate=2027-04-17&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
-  "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "route": "桃園 → 河內",
+  "date": "2/18 - 2/25",
+  "price": 7217,
+  "note": "2027 去直飛/回轉機",
+  "dest": "越南",
+  "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE4agcIARIDVFBFcgcIARIDSEFOGh4SCjIwMjctMDItMjVqBwgBEgNIQU5yBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD",
+  "platform": "Google Flights",
+  "tripType": "來回含稅 分段購票",
+  "airline": "越捷/香港快運 13:45-15:45 / 09:35-16:45",
+  "transfer": "回程香港轉機2小時25分",
+  "checked": "2026-12-15 08:26",
   "trend": [
-   5805
+   7213,
+   7217
   ]
  },
  {
-  "route": "桃園 → 首爾",
-  "date": "2/23 - 2/27",
-  "price": 7462,
-  "note": "直飛來回",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-02-23&dcitycode=TPE&dairportcode=TPE&acitycode=SEL&aairportcode=ICN&dcityid=617&acityid=274&adate=2027-02-27&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
+  "route": "桃園 → 峴港",
+  "date": "2/18 - 2/25",
+  "price": 7966,
+  "note": "2027 去轉機/回直飛",
+  "dest": "越南",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dad/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "airline": "越捷/台灣虎航 19:00-01:15+1 / 19:50-23:15",
+  "transfer": "去程胡志明市轉機1次",
+  "checked": "2026-12-15 08:26",
   "trend": [
-   7462
+   7891,
+   7966
   ]
  },
  {
-  "route": "台中 → 首爾",
-  "date": "1/12 - 1/16",
-  "price": 7506,
-  "note": "直飛來回",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-01-12&dcitycode=RMQ&dairportcode=RMQ&acitycode=SEL&aairportcode=ICN&dcityid=3849&acityid=274&adate=2027-01-16&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
+  "route": "桃園 → 福岡",
+  "date": "2/18 - 2/25",
+  "price": 8954,
+  "note": "2027 直飛來回",
+  "dest": "日本",
+  "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=fuk&ddate=2027-02-18&rdate=2027-02-25&dairport=tpe&aairport=fuk&triptype=rt&class=y&quantity=1&locale=zh-TW&curr=TWD",
   "platform": "Trip.com",
   "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "airline": "台灣虎航/亞洲航空 06:45-10:00 / 16:05-17:55",
+  "transfer": "直飛",
+  "checked": "2026-12-15 08:26",
   "trend": [
-   7506
+   8954
   ]
  },
  {
-  "route": "高雄 → 釜山",
-  "date": "4/13 - 4/17",
-  "price": 7806,
-  "note": "直飛來回 含15kg",
-  "dest": "韓國",
-  "url": "https://tw.trip.com/m/flights/flightfirst/?ddate=2027-04-13&dcitycode=KHH&dairportcode=KHH&acitycode=PUS&aairportcode=PUS&dcityid=720&acityid=253&adate=2027-04-17&triptype=1&classtype=0&adult=1&stoptype=1&locale=zh-tw&curr=TWD",
-  "platform": "Trip.com",
-  "tripType": "來回含稅",
-  "checked": "2026-12-14",
+  "route": "桃園 → 札幌",
+  "date": "3/5 - 3/9",
+  "price": 12679,
+  "note": "2027 轉機來回",
+  "dest": "日本",
+  "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDVFBFcgcIARIDQ1RTGh4SCjIwMjctMDMtMDlqBwgBEgNDVFNyBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD",
+  "platform": "Google Flights",
+  "tripType": "來回含稅 分段購票",
+  "airline": "真航空/日本捷星 02:40-16:10 / 16:35-01:30+1",
+  "transfer": "去釜山轉機7小時40分、回大阪轉機4小時05分",
+  "checked": "2026-12-15 08:26",
   "trend": [
-   7806
+   12675,
+   12679
   ]
  }
 ]

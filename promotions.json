@@ -39,6 +39,19 @@
   "periodic": false
  },
  {
+  "date": "2026-12-15",
+  "time": "21:00",
+  "platform": "Trip.com",
+  "title": "東京迪士尼品牌週：指定樂園商品9折券開領",
+  "detail": "活動條款12/10-12/25，21:00開領",
+  "url": "https://tw.trip.com/blog/tw-promo-code",
+  "category": "折扣碼",
+  "promoCode": "",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
   "date": "2026-12-16",
   "detail": "日韓泰機票飯店15% off，活動頁領碼",
   "platform": "Trip.com",
@@ -53,6 +66,19 @@
  },
  {
   "date": "2026-12-16",
+  "time": "10:00",
+  "platform": "航空公司",
+  "title": "華航67週年慶每日驚喜航線：大阪關西來回未稅9,767",
+  "detail": "會員限定，10:00-23:59開賣",
+  "url": "https://party67.china-airlines.com",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "9,767未稅",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-16",
   "detail": "來回含稅，限量開搶",
   "platform": "易遊網",
   "time": "12:00",
@@ -63,6 +89,19 @@
   "highlightPrice": "",
   "travelWindow": "",
   "periodic": false
+ },
+ {
+  "date": "2026-12-17",
+  "time": "00:00",
+  "platform": "Trip.com",
+  "title": "快樂星期五：新一期優惠凌晨更新",
+  "detail": "每週四凌晨更新，活動頁查看",
+  "url": "https://tw.trip.com/blog/tw-promo-code",
+  "category": "折扣碼",
+  "promoCode": "",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": true
  },
  {
   "date": "2026-12-17",
@@ -127,6 +166,45 @@
   "promoCode": "",
   "highlightPrice": "",
   "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-18",
+  "time": "23:59",
+  "platform": "航空公司",
+  "title": "星宇航空飛越歲末截止：精選航線88折起",
+  "detail": "台灣出發，購票至12/18",
+  "url": "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/2026_promotion",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "KKday",
+  "title": "12月折扣碼截止：機票AFTEE現折1,000等",
+  "detail": "AFTEEFLYDEC機票現折1,000；日本行程93折26AWJPTOUR，至12/31",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
+  "category": "折扣碼",
+  "promoCode": "AFTEEFLYDEC",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Agoda",
+  "title": "國泰CUBE卡截止：日本住宿9%折扣、日本機票2.5%",
+  "detail": "刷CUBE卡切換秋日遊，住宿單筆上限折900",
+  "url": "https://www.agoda.com/zh-tw/cube_card",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "",
+  "travelWindow": "入住至2027/3/31",
   "periodic": false
  },
  {
