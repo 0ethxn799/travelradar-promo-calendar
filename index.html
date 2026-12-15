@@ -169,7 +169,7 @@ function render(){
  const dayItems=data.filter(d=>d.date==selDay);
  document.getElementById('cal').innerHTML=cal+'</div><div class="small" style="margin-top:8px">橘色小點表示有搶票活動，點日期看當天</div>'
  +'<div style="margin-top:14px;font-weight:800">'+selDay+' 當天促銷（'+dayItems.length+'筆）</div>'
- +(dayItems.length?dayItems.map(d=>'<div class="card" style="margin:8px 0"><div class="time">'+d.time+'</div><div><span class="plat '+cls(d.platform)+'">'+d.platform+'</span><div class="title">'+d.title+'</div><div class="detail">'+(d.detail||'')+'</div>'+(d.url?'<a href="'+d.url+'" target="_blank">前往活動 →</a>':'')+'</div></div>').join(''):'<div class="detail" style="margin-top:8px">這天沒有促銷活動</div>');
+ +(dayItems.length?dayItems.map(d=>{const ended=new Date(d.date+'T'+(d.time||'00:00'))<new Date();return '<div class="card" style="margin:8px 0'+(ended?';opacity:.55':'')+'"><div class="time">'+d.time+'</div><div><span class="plat '+cls(d.platform)+'">'+d.platform+'</span>'+(ended?' <span class="plat other">已結束</span>':'')<div class="title">'+d.title+'</div><div class="detail">'+(d.detail||'')+'</div>'+(d.url?'<a href="'+d.url+'" target="_blank">前往活動 →</a>':'')+'</div></div>'}).join(''):'<div class="detail" style="margin-top:8px">這天沒有促銷活動</div>');
 
  filters.innerHTML=plats.map(p=>`<button class="${p==filter?'on':''}" onclick="filter='${p}';render()">${p}</button>`).join('');
  const all=data.map(d=>({...d,dt:new Date(d.date+'T'+(d.time||'00:00'))})).sort((a,b)=>a.dt-b.dt);
