@@ -6,7 +6,7 @@
 <title>旅遊促銷行事曆｜Travel Radar 旅遊雷達</title>
 <meta name="description" content="Trip.com、Booking.com、易遊網、各航空公司搶票時間一頁看完。">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:#2b3a42}
+*{box-sizing:border-box}html,body{overflow-x:hidden}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:#2b3a42}
 .hero{background:linear-gradient(180deg,var(--hero),var(--bg));color:var(--ink);padding:28px 20px 20px;text-align:center}
 .hero .logo{font-size:40px}.hero h1{margin:8px 0 4px;font-size:28px;letter-spacing:.5px}
 .hero p{margin:0;opacity:.88;font-size:14px}
@@ -15,7 +15,7 @@
 .next-card{border:2px solid var(--accent2)!important;animation:pulse 1.6s infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(231,111,81,.35)}50%{box-shadow:0 0 0 10px rgba(231,111,81,0)}}.next-card .when{background:#ffe8e0;color:#d84315;border-radius:14px;padding:10px 12px;text-align:center;min-width:86px}
 .next-card .when b{display:block;font-size:20px}.next-card .when span{font-size:12px}
 .next-card h2{margin:0 0 4px;font-size:18px}.next-card p{margin:0;color:#5b6b7f;font-size:14px}
-.filters{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 6px;max-width:1180px;margin:auto;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:5;flex-wrap:nowrap}
+.filters{display:flex;gap:8px;overflow-x:visible;padding:10px 16px 6px;max-width:1180px;margin:auto;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:5;flex-wrap:wrap}
 .filters button{border:1.5px solid #cfdce9;background:#fff;color:#35506e;border-radius:999px;padding:6px 12px;font-size:13px;white-space:nowrap;cursor:pointer;flex:none}
 .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
 main{max-width:1180px;margin:auto;padding:10px 24px 40px}#flights{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}#flights .card{margin:0}#flights .time{min-width:96px;flex:0 0 96px;font-size:20px;white-space:nowrap}#flights .time small{white-space:normal;line-height:1.5}#flights .card>div:last-child{min-width:0}#list .card .time{flex:0 0 78px;min-width:78px;font-size:20px}#list .card>div:last-child{min-width:0}#list .card a{white-space:nowrap;display:inline-block;margin:2px 10px 2px 0}
