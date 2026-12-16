@@ -1,143 +1,166 @@
 [
   {
-    "route": "桃園 → 東京成田",
+    "route": "桃園 → 福岡",
     "date": "2/18 - 2/25",
-    "price": 7556,
+    "price": 7996,
     "note": "2027 直飛來回",
     "dest": "日本",
-    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/nrt/270218/270225/config/17006-2702181720--32157-0-16683-2702182130|16683-2702252205--32157-0-17006-2702260125?adultsv2=1&cabinclass=economy&currency=TWD",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=fuk&ddate=2027-02-18&rdate=2027-02-25&triptype=rt&class=y&quantity=1&locale=zh-TW&curr=TWD",
+    "platform": "Trip.com",
+    "tripType": "來回含稅",
+    "airline": "台灣虎航 06:45-10:00 / 10:55-12:40",
+    "transfer": "直飛",
+    "checked": "2026-12-16 12:38",
+    "trend": [
+      8954,
+      8977,
+      8228,
+      8179,
+      7996
+    ]
+  },
+  {
+    "route": "桃園 → 東京成田",
+    "date": "2/18 - 2/25",
+    "price": 8026,
+    "note": "2027 直飛來回",
+    "dest": "日本",
+    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/nrt/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW",
     "platform": "Skyscanner",
     "tripType": "來回含稅",
     "airline": "樂桃航空 17:15-21:30 / 22:05-01:25+1",
     "transfer": "直飛",
-    "checked": "2026-12-15 12:18",
+    "checked": "2026-12-16 12:38",
     "trend": [
       7529,
       7525,
-      7556
+      7556,
+      7607,
+      8025,
+      8026
     ]
   },
   {
     "route": "桃園 → 曼谷廊曼",
     "date": "2/18 - 2/25",
-    "price": 6558,
+    "price": 6569,
     "note": "2027 直飛來回",
     "dest": "泰國",
-    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dmk/270218/270225/config/17006-2702182120--32341-0-11426-2702190015|11426-2702250620--32341-0-17006-2702251110?adultsv2=1&cabinclass=economy&currency=TWD",
-    "platform": "Skyscanner",
+    "url": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20DMK%20on%202027-02-18%20through%202027-02-25&curr=TWD&hl=zh-TW",
+    "platform": "Google Flights",
     "tripType": "來回含稅",
     "airline": "泰國獅航 21:20-00:15+1 / 06:20-11:10",
     "transfer": "直飛",
-    "checked": "2026-12-15 12:18",
+    "checked": "2026-12-16 12:38",
     "trend": [
       6588,
       6543,
-      6558
-    ]
-  },
-  {
-    "route": "桃園 → 香港",
-    "date": "2/18 - 2/25",
-    "price": 4479,
-    "note": "2027 直飛來回",
-    "dest": "香港",
-    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/hkg/270218/270225/config/17006-2702181355--32152-0-12136-2702181600|12136-2702251210--32152-0-17006-2702251355?adultsv2=1&cabinclass=economy&currency=TWD",
-    "platform": "Skyscanner",
-    "tripType": "來回含稅",
-    "airline": "香港快運 13:55-16:00 / 12:10-13:55",
-    "transfer": "直飛",
-    "checked": "2026-12-15 12:18",
-    "trend": [
-      4508,
-      4479
-    ]
-  },
-  {
-    "route": "桃園 → 大阪關西",
-    "date": "2/18 - 2/25",
-    "price": 7909,
-    "note": "2027 直飛來回",
-    "dest": "日本",
-    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/kix/270218/270225/config/17006-2702181815--32157-0-13554-2702182145|13554-2702251525--32157-0-17006-2702251755?adultsv2=1&cabinclass=economy&currency=TWD",
-    "platform": "Skyscanner",
-    "tripType": "來回含稅",
-    "airline": "日本捷星/樂桃 18:15-21:45 / 15:25-17:55",
-    "transfer": "直飛",
-    "checked": "2026-12-15 12:18",
-    "trend": [
-      7988,
-      7960,
-      7909
-    ]
-  },
-  {
-    "route": "桃園 → 河內",
-    "date": "2/18 - 2/25",
-    "price": 7239,
-    "note": "2027 去直飛/回轉機",
-    "dest": "越南",
-    "url": "https://www.google.com/travel/flights/search?tfs=CBwQAho_EgoyMDI3LTAyLTE4Ih8KA1RQRRIKMjAyNy0wMi0xOBoDSEFOKgJWVTIDNjIxagcIARIDVFBFcgcIARIDSEFOGh4SCjIwMjctMDItMjVqBwgBEgNIQU5yBwgBEgNUUEVAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD",
-    "platform": "Google Flights",
-    "tripType": "來回含稅 分段購票",
-    "airline": "Vietravel/香港快運 13:45-15:45 / 09:35-16:45",
-    "transfer": "回程香港轉機2小時25分",
-    "checked": "2026-12-15 12:18",
-    "trend": [
-      7213,
-      7217,
-      7239
-    ]
-  },
-  {
-    "route": "桃園 → 峴港",
-    "date": "2/18 - 2/25",
-    "price": 7966,
-    "note": "2027 去轉機/回直飛",
-    "dest": "越南",
-    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dad/270218/270225/config/17006-2702181900--32738,-32738-0-13948-2702190115|13948-2702251950--32323-0-17006-2702252315?adultsv2=1&cabinclass=economy&currency=TWD",
-    "platform": "Skyscanner",
-    "tripType": "來回含稅",
-    "airline": "越捷/台灣虎航 19:00-01:15+1 / 19:50-23:15",
-    "transfer": "去程胡志明市轉機1次",
-    "checked": "2026-12-15 12:18",
-    "trend": [
-      7891,
-      7966
-    ]
-  },
-  {
-    "route": "桃園 → 福岡",
-    "date": "2/18 - 2/25",
-    "price": 8977,
-    "note": "2027 直飛來回",
-    "dest": "日本",
-    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=fuk&ddate=2027-02-18&rdate=2027-02-25&triptype=rt&class=y&quantity=1&searchboxarg=t&nonstoponly=off&locale=zh-TW&curr=TWD",
-    "platform": "Trip.com",
-    "tripType": "來回含稅",
-    "airline": "台灣虎航/亞洲航空 06:45-10:00 / 16:05-17:55",
-    "transfer": "直飛",
-    "checked": "2026-12-15 12:18",
-    "trend": [
-      8954,
-      8977
+      6558,
+      6569,
+      6569,
+      6569
     ]
   },
   {
     "route": "桃園 → 札幌",
     "date": "3/5 - 3/9",
-    "price": 12689,
+    "price": 12684,
     "note": "2027 轉機來回",
     "dest": "日本",
-    "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhppEgoyMDI3LTAzLTA1Ih8KA1RQRRIKMjAyNy0wMy0wNRoDUFVTKgJMSjIDNTc4Ih8KA1BVUxIKMjAyNy0wMy0wNRoDQ1RTKgJMSjIDNTI3ahAIAxIML2cvMXE1YmxkbHNqcgcIARIDQ1RTGicSCjIwMjctMDMtMDlqBwgBEgNDVFNyEAgDEgwvZy8xcTVibGRsc2pAAUgBcAGCAQsI____________AZgBAQ&hl=zh-TW&curr=TWD",
+    "url": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20CTS%20on%202027-03-05%20through%202027-03-09&curr=TWD&hl=zh-TW",
     "platform": "Google Flights",
     "tripType": "來回含稅 分段購票",
-    "airline": "真航空/日本捷星 02:40-16:10 / 16:35-01:30+1",
-    "transfer": "去釜山轉機7小時40分、回大阪轉機4小時05分",
-    "checked": "2026-12-15 12:18",
+    "airline": "真航空 02:40-16:10",
+    "transfer": "去程釜山轉機7小時40分",
+    "checked": "2026-12-16 12:38",
     "trend": [
       12675,
       12679,
-      12689
+      12689,
+      12908,
+      12690,
+      12684
+    ]
+  },
+  {
+    "route": "桃園 → 河內",
+    "date": "2/18 - 2/25",
+    "price": 7230,
+    "note": "2027 來回",
+    "dest": "越南",
+    "url": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20HAN%20on%202027-02-18%20through%202027-02-25&curr=TWD&hl=zh-TW",
+    "platform": "Google Flights",
+    "tripType": "來回含稅 分段購票",
+    "airline": "Vietravel 13:45-15:45",
+    "transfer": "去程直飛",
+    "checked": "2026-12-16 12:38",
+    "trend": [
+      7213,
+      7217,
+      7239,
+      7225,
+      7227,
+      7230
+    ]
+  },
+  {
+    "route": "桃園 → 大阪關西",
+    "date": "2/18 - 2/25",
+    "price": 7377,
+    "note": "2027 直飛來回",
+    "dest": "日本",
+    "url": "https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=kix&ddate=2027-02-18&rdate=2027-02-25&triptype=rt&class=y&quantity=1&locale=zh-TW&curr=TWD",
+    "platform": "Trip.com",
+    "tripType": "來回含稅",
+    "airline": "捷星日本 18:15-21:45",
+    "transfer": "直飛",
+    "checked": "2026-12-16 12:38",
+    "trend": [
+      7988,
+      7960,
+      7909,
+      7530,
+      7535,
+      7377
+    ]
+  },
+  {
+    "route": "桃園 → 香港",
+    "date": "2/18 - 2/25",
+    "price": 4478,
+    "note": "2027 直飛來回",
+    "dest": "香港",
+    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/hkg/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW",
+    "platform": "Skyscanner",
+    "tripType": "來回含稅",
+    "airline": "香港快運 13:55-16:00 / 12:10-13:55",
+    "transfer": "直飛",
+    "checked": "2026-12-16 12:38",
+    "trend": [
+      4508,
+      4479,
+      4490,
+      4478
+    ]
+  },
+  {
+    "route": "桃園 → 峴港",
+    "date": "2/18 - 2/25",
+    "price": 7999,
+    "note": "2027 去直飛/回轉機",
+    "dest": "越南",
+    "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dad/270218/270225/?adultsv2=1&cabinclass=economy&currency=TWD&locale=zh-TW",
+    "platform": "Skyscanner",
+    "tripType": "來回含稅",
+    "airline": "台灣虎航/香港快運 16:50-18:25 / 09:10-16:45",
+    "transfer": "回程香港轉機",
+    "checked": "2026-12-16 12:38",
+    "trend": [
+      7891,
+      7966,
+      8197,
+      7999,
+      7999
     ]
   }
 ]
