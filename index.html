@@ -83,7 +83,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <nav class="tabbar" id="tabbar">
 <button data-tab="home" class="on" onclick="showTab('home')">🏠 首頁</button>
 <button data-tab="flights" onclick="showTab('flights')">✈️ 便宜機票</button>
-<button data-tab="cal" onclick="showTab('cal')">🗓️ 月曆</button>
+<button data-tab="lcc" onclick="showTab('lcc')">🛫 廉航比價</button><button data-tab="cal" onclick="showTab('cal')">🗓️ 月曆</button>
 <button data-tab="promo" onclick="showTab('promo')">🔥 促銷活動</button>
 <button data-tab="settings" onclick="showTab('settings')">⚙️ 設定</button>
 </nav>
@@ -95,7 +95,7 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <select id="fMonth" onchange="render()"><option value="">全部月份</option></select>
 </div><div id="flights"></div>
 <div class="day">🏖️ 2027 連假請假攻略 <span class="small">配便宜機票提早卡位</span></div><div id="holidays"></div>
-</main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div class="searchbar">
+</main></section><section data-panel="lcc" hidden><main style="padding-bottom:0"><div class="day">🛫 廉航官網比價 <span class="small">官網常有獨家促銷，訂前跟比價站對一下</span></div><div id="lccList"></div><p class="small" style="margin:12px 4px">小提醒：廉航最低價通常不含託運，官網促銷多半限日期／限量，看到好價先下手。</p></main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div class="searchbar">
 <input id="searchBox" type="search" placeholder="🔍 搜尋平台或目的地，例：易遊網、東京、釜山" oninput="render()">
 <button class="pillbtn" onclick="favOnly=!favOnly;this.classList.toggle('on',favOnly);render()">⭐ 只看收藏</button>
 <button class="pillbtn on" onclick="hidePast=!hidePast;this.classList.toggle('on',hidePast);render()">只看未來的</button>
@@ -236,4 +236,7 @@ function showTab(k){document.querySelectorAll('[data-panel]').forEach(s=>s.hidde
 setTheme(localStorage.getItem('promo-theme')||'fresh');
 showTab(localStorage.getItem('promo-tab')||'home');
 load();setInterval(render,30000);
+</script><script>
+const LCC=[['台灣虎航','日韓東南亞航線最多','https://www.tigerairtw.com'],['樂桃航空 Peach','日本線常有特賣','https://www.flypeach.com'],['AirAsia','東南亞／沖繩便宜','https://www.airasia.com'],['越捷航空 VietJet','越南／泰國低價','https://www.vietjetair.com'],['濟州航空 Jeju Air','韓國線促銷多','https://www.jejuair.net'],['真航空 Jin Air','台中／桃園飛韓國','https://www.jinair.com'],['德威航空 T\'way','高雄飛韓國','https://www.twayair.com'],['易斯達航空 Eastar Jet','韓國線','https://www.eastarjet.com'],['酷航 Scoot','新加坡／日本','https://www.flyscoot.com'],['春秋航空 Spring','日本／中國','https://www.springairlines.com']];
+document.getElementById('lccList').innerHTML=LCC.map(a=>'<div class="card" style="margin:8px 0"><div style="flex:1"><div class="title">'+a[0]+'</div><div class="detail">'+a[1]+'</div></div><a href="'+a[2]+'" target="_blank" rel="noopener" style="white-space:nowrap">官網比價 →</a></div>').join('');
 </script></body></html>
