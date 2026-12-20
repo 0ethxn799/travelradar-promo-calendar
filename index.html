@@ -10,15 +10,15 @@
 .hero{background:linear-gradient(180deg,var(--hero),var(--bg));color:var(--ink);padding:28px 20px 20px;text-align:center}
 .hero .logo{font-size:40px}.hero h1{margin:8px 0 4px;font-size:28px;letter-spacing:.5px}
 .hero p{margin:0;opacity:.88;font-size:14px}
-.next{max-width:1180px;margin:20px auto 0;padding:0 24px;position:relative;z-index:1}
+.next{max-width:100%;margin:20px auto 0;padding:0 24px;position:relative;z-index:1}
 .next-card{background:#fff;border-radius:22px;box-shadow:0 16px 40px rgba(11,42,74,.18);padding:20px 22px;display:flex;gap:18px;align-items:center;border:1px solid #e8e2d4}
 .next-card{border:2px solid var(--accent2)!important;animation:pulse 1.6s infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(231,111,81,.35)}50%{box-shadow:0 0 0 10px rgba(231,111,81,0)}}.next-card .when{background:#ffe8e0;color:#d84315;border-radius:14px;padding:10px 12px;text-align:center;min-width:86px}
 .next-card .when b{display:block;font-size:20px}.next-card .when span{font-size:12px}
 .next-card h2{margin:0 0 4px;font-size:18px}.next-card p{margin:0;color:#5b6b7f;font-size:14px}
-.filters{display:flex;gap:8px;overflow-x:visible;padding:10px 16px 6px;max-width:1180px;margin:auto;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:5;flex-wrap:wrap}
+.filters{display:flex;gap:8px;overflow-x:visible;padding:10px 16px 6px;max-width:100%;margin:auto;scrollbar-width:none;position:sticky;top:0;background:var(--bg);z-index:5;flex-wrap:wrap}
 .filters button{border:1.5px solid #cfdce9;background:#fff;color:#35506e;border-radius:999px;padding:6px 12px;font-size:13px;white-space:nowrap;cursor:pointer;flex:none}
 .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
-main{max-width:1180px;margin:auto;padding:10px 24px 40px}#flights{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}#flights .card{margin:0}#flights .time{min-width:96px;flex:0 0 96px;font-size:20px;white-space:nowrap}#flights .time small{white-space:normal;line-height:1.5}#flights .card>div:last-child{min-width:0}#list .card .time{flex:0 0 78px;min-width:78px;font-size:20px}#list .card>div:last-child{min-width:0}#list .card a{white-space:nowrap;display:inline-block;margin:2px 10px 2px 0}
+main{max-width:100%;margin:auto;padding:10px 24px 40px}#flights{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}#flights .card{margin:0}#flights .time{min-width:96px;flex:0 0 96px;font-size:20px;white-space:nowrap}#flights .time small{white-space:normal;line-height:1.5}#flights .card>div:last-child{min-width:0}#list .card .time{flex:0 0 78px;min-width:78px;font-size:20px}#list .card>div:last-child{min-width:0}#list .card a{white-space:nowrap;display:inline-block;margin:2px 10px 2px 0}
 .day{display:flex;align-items:center;gap:10px;flex-wrap:wrap;white-space:nowrap;margin:26px 0 10px;font-weight:800;font-size:16px}
 .day::after{content:"";flex:1;order:2;height:1px;background:#d7e2ee}
 .day .tag{background:var(--accent);color:#fff;font-size:12px;border-radius:6px;padding:2px 8px}
@@ -43,14 +43,14 @@ dialog button.ghost{background:#eef3f8;color:#35506e}
 .tabbar{position:static;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px 16px;background:var(--bg);border-bottom:1px solid #e8e2d4}
 .tabbar button{border:1.5px solid #d9ecec;background:#fff;color:var(--ink);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:700;cursor:pointer}
 .tabbar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.panel{max-width:1180px;margin:auto;padding:6px 24px 40px}
+.panel{max-width:100%;margin:auto;padding:6px 24px 40px}
 .theme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:16px}
 .theme-btn{background:#fff;border:2px solid #e8e2d4;border-radius:18px;padding:16px;cursor:pointer;text-align:left;font-size:15px;font-weight:800;color:var(--ink)}
 .theme-btn.on{border-color:var(--accent2);outline:2px solid var(--accent2)}
 .swatches{display:flex;gap:6px;margin-top:10px}.swatches i{width:26px;height:26px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.08)}
 main{padding-bottom:20px}.card{margin:16px 0}
 
-.searchbar{display:flex;gap:8px;flex-wrap:wrap;max-width:1180px;margin:auto;padding:10px 16px 0}
+.searchbar{display:flex;gap:8px;flex-wrap:wrap;max-width:100%;margin:auto;padding:10px 16px 0}
 .searchbar input,.searchbar select{flex:1;min-width:140px;margin:0}
 .pillbtn{border:1.5px solid #d9ecec;background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
 .pillbtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
@@ -95,11 +95,11 @@ main{padding-bottom:20px}.card{margin:16px 0}
 <select id="fMonth" onchange="render()"><option value="">全部月份</option></select>
 </div><div id="flights"></div>
 <div class="day">🏖️ 2027 連假請假攻略 <span class="small">配便宜機票提早卡位</span></div><div id="holidays"></div>
-</main></section><section data-panel="lcc" hidden><main style="padding-bottom:0"><iframe src="lcc.html" title="廉航官網比價" style="width:100%;height:1100px;border:0;border-radius:16px;background:#fff"></iframe></main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:1180px;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div class="searchbar">
+</main></section><section data-panel="lcc" hidden><main style="padding-bottom:0"><iframe src="lcc.html" title="廉航官網比價" style="width:100%;height:1100px;border:0;border-radius:16px;background:#fff"></iframe></main></section><section data-panel="cal" hidden><main style="padding-bottom:0"><div class="day">🗓️ 月曆檢視</div><div id="cal" style="background:#fff;border:1px solid #e8e2d4;border-radius:20px;padding:16px"></div></main></section><section data-panel="promo" hidden><div style="max-width:100%;margin:auto;padding:8px 16px;display:flex;gap:8px"><button id="installBtn" style="display:none;border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer">📱 加到主畫面</button></div><div class="searchbar">
 <input id="searchBox" type="search" placeholder="🔍 搜尋平台或目的地，例：易遊網、東京、釜山" oninput="render()">
 <button class="pillbtn" onclick="favOnly=!favOnly;this.classList.toggle('on',favOnly);render()">⭐ 只看收藏</button>
 <button class="pillbtn on" onclick="hidePast=!hidePast;this.classList.toggle('on',hidePast);render()">只看未來的</button>
-</div><div style="max-width:1180px;margin:auto;padding:0 16px"><div id="favList"></div></div><div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div><div class="filters" id="tfilters" style="padding-top:2px"></div>
+</div><div style="max-width:100%;margin:auto;padding:0 16px"><div id="favList"></div></div><div class="filters" id="filters"></div><div class="filters" id="dfilters" style="padding-top:2px"></div><div class="filters" id="tfilters" style="padding-top:2px"></div>
 <main id="list">載入中…</main></section><section data-panel="settings" hidden><div class="panel">
 <div class="day">⚙️ 設定</div>
 <div class="card" style="display:block"><div class="title">版面顏色</div><div class="detail">選一個喜歡的配色，會記在這台裝置，下次打開還是這個顏色。</div>
