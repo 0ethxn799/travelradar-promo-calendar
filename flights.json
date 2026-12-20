@@ -2,17 +2,16 @@
  {
   "route": "桃園 → 福岡",
   "date": "1/13 - 1/20",
-  "price": 7302,
+  "price": 7582,
   "note": "2027 轉機來回",
   "dest": "2027 轉機來回",
-  "url": "https://tw.trip.com/flights/taipei-to-fukuoka/tickets-tpe-fuk/?dcity=tpe&acity=fuk&ddate=2027-01-13&rdate=2027-01-20&triptype=rt&class=y&quantity=1&searchboxarg=t",
-  "platform": "Trip.com",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/fuk/270113/270120/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
   "tripType": "來回含稅",
   "airline": "泰國越捷+樂桃 14:45-21:30",
   "transfer": "去程沖繩那霸轉機1次",
-  "checked": "2026-12-20 12:17",
+  "checked": "2026-12-21 00:17",
   "trend": [
-   8145,
    8259,
    8259,
    9292,
@@ -21,48 +20,23 @@
    7339,
    7292,
    7302,
-   7302
-  ]
- },
- {
-  "route": "桃園 → 曼谷廊曼",
-  "date": "2/18 - 2/25",
-  "price": 6526,
-  "note": "2027 直飛來回",
-  "dest": "2027 直飛來回",
-  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dmk/270218/270225/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
-  "platform": "Skyscanner",
-  "tripType": "來回含稅",
-  "airline": "泰國獅子航空 21:20-00:15+1",
-  "transfer": "直飛",
-  "checked": "2026-12-20 12:17",
-  "trend": [
-   6669,
-   6585,
-   6614,
-   6582,
-   6582,
-   6549,
-   6541,
-   6574,
-   6588,
-   6526
+   7302,
+   7582
   ]
  },
  {
   "route": "桃園 → 河內",
   "date": "2/18 - 2/25",
-  "price": 7088,
+  "price": 7018,
   "note": "2027 轉機來回",
   "dest": "2027 轉機來回",
   "url": "https://www.skyscanner.com.tw/transport/flights/tpe/han/270218/270225/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
   "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "airline": "越旅航空 13:45-15:45",
+  "airline": "越旅航空 13:45-16:05",
   "transfer": "去程直飛、回程香港轉機1次",
-  "checked": "2026-12-20 12:17",
+  "checked": "2026-12-21 00:17",
   "trend": [
-   7296,
    7165,
    7271,
    7271,
@@ -71,23 +45,23 @@
    7053,
    6898,
    7043,
-   7088
+   7088,
+   7018
   ]
  },
  {
   "route": "桃園 → 香港",
   "date": "2/18 - 2/25",
-  "price": 4159,
+  "price": 4169,
   "note": "2027 直飛來回",
   "dest": "2027 直飛來回",
   "url": "https://www.skyscanner.com.tw/transport/flights/tpe/hkg/270218/270225/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
   "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "airline": "香港快運 14:50-16:55",
+  "airline": "香港快運 14:50-16:50",
   "transfer": "直飛",
-  "checked": "2026-12-20 12:17",
+  "checked": "2026-12-21 00:17",
   "trend": [
-   4506,
    4197,
    4176,
    4174,
@@ -96,23 +70,23 @@
    4151,
    4111,
    4159,
-   4159
+   4159,
+   4169
   ]
  },
  {
   "route": "桃園 → 東京成田",
   "date": "2/18 - 2/25",
-  "price": 8229,
+  "price": 8186,
   "note": "2027 直飛來回",
   "dest": "2027 直飛來回",
   "url": "https://www.skyscanner.com.tw/transport/flights/tpe/nrt/270218/270225/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
   "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "airline": "捷星日本 02:30-06:35 / 回程樂桃",
+  "airline": "樂桃航空 17:15-21:25",
   "transfer": "直飛",
-  "checked": "2026-12-20 12:17",
+  "checked": "2026-12-21 00:17",
   "trend": [
-   7912,
    7921,
    8209,
    8289,
@@ -121,48 +95,48 @@
    8248,
    8047,
    8249,
-   8229
+   8229,
+   8186
   ]
  },
  {
-  "route": "桃園 → 札幌",
-  "date": "3/5 - 3/9",
-  "price": 13078,
+  "route": "桃園 → 曼谷廊曼",
+  "date": "2/18 - 2/25",
+  "price": 6727,
   "note": "2027 直飛來回",
   "dest": "2027 直飛來回",
-  "url": "https://tw.trip.com/flights/taipei-to-sapporo/tickets-tpe-cts/?dcity=tpe&acity=cts&ddate=2027-03-05&rdate=2027-03-09&triptype=rt&class=y&quantity=1&searchboxarg=t",
-  "platform": "Trip.com",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dmk/270218/270225/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "airline": "泰國亞洲航空 05:55-10:40",
-  "transfer": "去程直飛",
-  "checked": "2026-12-20 12:17",
+  "airline": "泰國獅子航空 21:20-00:10+1",
+  "transfer": "直飛",
+  "checked": "2026-12-21 00:17",
   "trend": [
-   13237,
-   13237,
-   13268,
-   13252,
-   13224,
-   13187,
-   13168,
-   12749,
-   13078,
-   13078
+   6585,
+   6614,
+   6582,
+   6582,
+   6549,
+   6541,
+   6574,
+   6588,
+   6526,
+   6727
   ]
  },
  {
   "route": "桃園 → 大阪關西",
   "date": "2/18 - 2/25",
-  "price": 7624,
+  "price": 7604,
   "note": "2027 直飛來回",
   "dest": "2027 直飛來回",
   "url": "https://www.skyscanner.com.tw/transport/flights/tpe/kix/270218/270225/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
   "platform": "Skyscanner",
   "tripType": "來回含稅",
-  "airline": "捷星日本 18:15-21:45 / 回程樂桃",
+  "airline": "捷星日本+樂桃 18:15-21:40",
   "transfer": "直飛",
-  "checked": "2026-12-20 12:17",
+  "checked": "2026-12-21 00:17",
   "trend": [
-   7604,
    7594,
    7583,
    7627,
@@ -171,13 +145,39 @@
    7642,
    7625,
    7754,
-   7624
+   7624,
+   7604
+  ]
+ },
+ {
+  "route": "桃園 → 札幌",
+  "date": "3/5 - 3/9",
+  "price": 13171,
+  "note": "2027 轉機來回",
+  "dest": "2027 轉機來回",
+  "url": "https://www.skyscanner.com.tw/transport/flights/tpe/cts/270305/270309/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
+  "platform": "Skyscanner",
+  "tripType": "來回含稅",
+  "airline": "真航空+捷星日本 02:40-12:05",
+  "transfer": "去程釜山轉機1次、回程大阪關西轉機1次",
+  "checked": "2026-12-21 00:17",
+  "trend": [
+   13237,
+   13268,
+   13252,
+   13224,
+   13187,
+   13168,
+   12749,
+   13078,
+   13078,
+   13171
   ]
  },
  {
   "route": "桃園 → 峴港",
   "date": "2/23 - 3/2",
-  "price": 8297,
+  "price": 8369,
   "note": "2027 轉機來回",
   "dest": "2027 轉機來回",
   "url": "https://www.skyscanner.com.tw/transport/flights/tpe/dad/270223/270302/?adultsv2=1&cabinclass=economy&rtn=1&currency=TWD&locale=zh-TW&market=TW",
@@ -185,9 +185,8 @@
   "tripType": "來回含稅",
   "airline": "台灣虎航 16:50-18:25",
   "transfer": "去程直飛、回程新加坡轉機1次",
-  "checked": "2026-12-20 12:17",
+  "checked": "2026-12-21 00:17",
   "trend": [
-   8065,
    8252,
    7659,
    7644,
@@ -196,7 +195,8 @@
    7747,
    7862,
    8560,
-   8297
+   8297,
+   8369
   ]
  }
 ]

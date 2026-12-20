@@ -1432,6 +1432,19 @@
  {
   "date": "2026-12-25",
   "time": "23:59",
+  "platform": "易遊網",
+  "title": "香港維港跨年煙火VIP席自由行3天：玉山卡最高折3,000截止",
+  "detail": "全台限量20席尖沙咀VIP看台，含國泰來回機票+港島酒店2晚+VIP席次，每人含稅32,500起；12/25前領限量折扣碼並以玉山信用卡全額支付，每人最高再折3,000；另有三款香港米其林自由行同享折3,000",
+  "url": "https://vacation.eztravel.com.tw/activity/overseas/?p=overseas4#subTag1",
+  "category": "行程",
+  "promoCode": "",
+  "highlightPrice": "32,500起/最高折3,000",
+  "travelWindow": "2026跨年檔",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-25",
+  "time": "23:59",
   "platform": "航空公司",
   "title": "星宇航空飛越歲末截止：精選航線88折起（延長至12/25）",
   "detail": "台灣出發精選航線88折起，購票至12/25（原訂12/18已延長），出發多至2027/6/30依航線",
@@ -2082,6 +2095,19 @@
  {
   "date": "2026-12-31",
   "time": "23:59",
+  "platform": "Agoda",
+  "title": "聖誕節大特賣截止：精選住宿額外85折",
+  "detail": "12/18-12/31預訂，亞洲主要城市等精選住宿額外85折，免輸碼、房量有限",
+  "url": "https://www.agoda.com/ChristmasSale",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "額外85折",
+  "travelWindow": "入住至2027-03-30",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
   "platform": "Booking.com",
   "title": "台新卡專屬頁截止：最高10% Wallet點數回饋",
   "detail": "須從台新專屬頁訂房，單筆上限等值200歐元，入住至2028/3/31",
@@ -2375,6 +2401,32 @@
   "category": "折扣碼",
   "promoCode": "ESUNTU26912",
   "highlightPrice": "75折起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "國泰世華卡全站商品95折截止",
+  "detail": "刷國泰世華信用卡全額付款，全站商品95折、最高折120，每月限1,500名、每帳號限用1次，不得與第三方平台回饋並用",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "折扣碼",
+  "promoCode": "CUBALL269512",
+  "highlightPrice": "95折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "國泰世華卡海外商品95折截止",
+  "detail": "刷國泰世華信用卡全額付款，海外商品95折、最高折1,000，每月限100名、每帳號限用1次；JR Pass、日本環球影城、東京迪士尼等不適用",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "折扣碼",
+  "promoCode": "CUBE269512",
+  "highlightPrice": "95折",
   "travelWindow": "",
   "periodic": false
  },
