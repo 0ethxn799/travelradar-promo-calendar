@@ -269,6 +269,19 @@
     .cal-day{height:42px}
   }
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+
+.mod-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:760px){.mod-grid{grid-template-columns:1fr}}
+.mod-card{padding:16px}.mod-card h2{margin:0 0 6px;font-size:17px}
+.mod-btns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.mod-btns button,.mod-btns a{border:1.5px solid #d9ecec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;font-weight:700;text-decoration:none;color:inherit}
+.mod-btns button[aria-pressed=true]{background:#2a9d8f;color:#fff;border-color:#2a9d8f}
+.dealbar{height:12px;background:#eee;border-radius:99px;position:relative;margin:10px 0}
+.dealbar i{position:absolute;top:-3px;width:4px;height:18px;background:#e76f51;border-radius:2px}
+.badge-deal{display:inline-block;padding:3px 10px;border-radius:99px;font-weight:900;background:#e6f4f1;color:#1d7a6e}
+.badge-deal.fake{background:#fdecea;color:#b3402a}
+body.only-normal .frow.fatigue{display:none}
+.tag.notrans{background:#fff3cd;color:#8a6d00}
 </style>
 </head>
 <body>
@@ -348,7 +361,17 @@
 
   <div class="alerts" id="alerts" aria-live="polite"></div>
 
-  <div class="layout">
+  
+<section class="mod-grid" aria-label="進階比價工具">
+ <div class="card mod-card"><h2>🧮 落地價試算器</h2><p class="chart-sub">裸票價＋行李＋選位／手續費估算（選位約 NT$250／段、手續費約 NT$120／段，皆為估算，範例價格）</p>
+  <div class="mod-btns" id="landedBtns"><button data-mode="carry" aria-pressed="true">手提 7kg</button><button data-mode="bag" aria-pressed="false">20kg 托運</button><button data-mode="duo" aria-pressed="false">雙人同行＋托運</button></div>
+  <div id="landedOut"></div></div>
+ <div class="card mod-card"><h2>🏷️ 真特價徽章 Deal Meter</h2><p class="chart-sub">近30/90天最低、中位數、目前價（範例歷史資料）</p><div id="dealOut"></div></div>
+ <div class="card mod-card"><h2>🛬 同城替代航點</h2><p class="chart-sub">同城市不同機場價差提示（範例價）</p><div id="nearbyOut"></div></div>
+ <div class="card mod-card"><h2>🔀 去回拆票／開口票組合器</h2><p class="chart-sub">進 A 出 B 常更便宜；只連樂桃／虎航／酷航官網，不用比價網站</p><div id="openjawOut"></div>
+  <div class="mod-btns"><button id="normalToggle" aria-pressed="false">🌙 只看正常時段（藏紅眼／無接駁）</button></div></div>
+</section>
+<div class="layout">
     <div class="main-col">
       <section class="card ftable" id="outTable" aria-label="去程航班"></section>
       <section class="card ftable" id="inTable" aria-label="回程航班"></section>
@@ -1051,6 +1074,56 @@ Array.prototype.forEach.call($("alertOpts").children,function(btn){
 
 renderAll();
 document.getElementById('depSeg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;document.querySelectorAll('#depSeg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});var p=b.dataset.dep.split('|');document.getElementById('depCode').textContent=p[0];document.getElementById('depCity').textContent=p[1];});
+
+/* ===== MODs: 落地價/DealMeter/同城/開口票/疲勞標籤 ===== */
+var NEARBY={KIX:[["UKB","神戶",-420],["ITM","大阪伊丹",180]],NRT:[["HND","東京羽田",650]],ICN:[["GMP","首爾金浦",-380]],FUK:[["NGO","名古屋",300]],NGO:[["KIX","大阪關西",-260]],CTS:[["HKD","函館",-500]],OKA:[["ISG","石垣島",900]],PUS:[["TAE","大邱",-300]],SIN:[["KUL","吉隆坡",-700]]};
+var OPENJAW={KIX:"NGO",NGO:"KIX",NRT:"KIX",ICN:"PUS",PUS:"ICN",FUK:"KIX",OKA:"FUK",CTS:"NRT",SIN:"KUL"};
+function modCtx(){var o=buildFlights(state.dest,"out",state.outDate),i=buildFlights(state.dest,"in",state.inDate);return analyse(o.list,i.list);}
+function renderMods(){
+ var ctx=modCtx(), cur=ctx.splitTotal;
+ var seatFee=250*2*state.pax, svcFee=120*2*state.pax, landed=cur*state.pax+seatFee+svcFee;
+ $("landedOut").innerHTML="<p>目前最省來回 <b>"+fmtMoney(cur)+"</b>／人 × "+state.pax+" 人"+(state.bag?"（含20kg托運）":"（手提7kg）")+"</p><p>＋選位估算 "+fmtMoney(seatFee)+"＋手續費估算 "+fmtMoney(svcFee)+"</p><p style='font-size:20px'>估算落地價 <b>"+fmtMoney(landed)+"</b></p><p class='chart-sub'>比裸票價多 "+fmtMoney(seatFee+svcFee)+"，比價差距就是這裡，訂前看官網結帳頁為準。</p>";
+ var series=historySeries(ctx.bestOut.air,cur), prices=series.map(function(x){return x.price}).sort(function(a,b){return a-b});
+ var low30=prices[0], low90=Math.round(low30*0.94/10)*10, med=prices[Math.floor(prices.length/2)];
+ var pct=Math.max(0,Math.min(100,(cur-low90)/Math.max(1,med-low90)*100));
+ var badge=cur<=low90*1.05?'<span class="badge-deal">🔥 史低附近 · 真特價</span>':(cur>med*0.95?'<span class="badge-deal fake">⚠️ 假特價：只比中位數低不到5%</span>':'<span class="badge-deal">低於中位數，可考慮</span>');
+ $("dealOut").innerHTML=badge+'<div class="dealbar"><i style="left:'+pct+'%"></i></div><p>90天最低 '+fmtMoney(low90)+' · 30天最低 '+fmtMoney(low30)+' · 中位數 '+fmtMoney(med)+' · 目前 <b>'+fmtMoney(cur)+'</b></p>';
+ var nb=NEARBY[state.dest.code]||[];
+ $("nearbyOut").innerHTML=nb.length?nb.map(function(n){return "<p>"+state.dest.city+" "+state.dest.code+" ↔ "+n[1]+" "+n[0]+"：範例價差 <b>"+(n[2]<0?"省 "+fmtMoney(-n[2]):"貴 "+fmtMoney(n[2]))+"</b>／人</p>"}).join(""):"<p>此目的地無同城替代機場提示。</p>";
+ var oj=OPENJAW[state.dest.code], ojDest=DESTS.filter(function(d){return d.code===oj})[0];
+ var links=AIR_ORDER.map(function(k){return '<a href="'+AIRLINES[k].url+'" target="_blank" rel="noopener">'+AIRLINES[k].name+'官網 ↗</a>'}).join("");
+ $("openjawOut").innerHTML="<p>建議組合：去程進 <b>"+state.dest.city+" "+state.dest.code+"</b>、回程從 <b>"+(ojDest?ojDest.city+" "+oj:oj)+"</b> 出（開口票），或去回分開兩家買"+(ctx.splitWins?"，目前分開買省 "+fmtMoney(ctx.save)+"／人":"")+"。</p><div class='mod-btns'>"+links+"</div>";
+ tagFatigue();
+}
+function tagFatigue(){
+ document.querySelectorAll(".frow").forEach(function(row){
+   var t=row.querySelector(".tt"); if(!t) return;
+   var dep=mins(t.textContent.trim());
+   var fatigue=dep<330||dep>=1380;
+   row.classList.toggle("fatigue",fatigue);
+   if(fatigue&&!row.querySelector(".notrans")){
+     var tags=row.querySelector(".tags"); if(tags){var sp=document.createElement("span");sp.className="tag notrans";sp.textContent="無大眾運輸接駁時段";tags.appendChild(sp);}
+   }
+ });
+}
+$("landedBtns").addEventListener("click",function(e){
+ var b=e.target.closest("button"); if(!b) return;
+ document.querySelectorAll("#landedBtns button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+ var mode=b.dataset.mode;
+ state.bag=mode!=="carry"; $("bagSwitch").setAttribute("aria-checked",state.bag);
+ state.pax=mode==="duo"?2:1; $("paxVal").textContent=state.pax+" 人";
+ renderAll(false); renderMods();
+});
+$("normalToggle").addEventListener("click",function(){
+ var on=this.getAttribute("aria-pressed")!=="true";
+ this.setAttribute("aria-pressed",on); document.body.classList.toggle("only-normal",on); tagFatigue();
+});
+var modSig="";
+setInterval(function(){
+ var sig=state.dest.code+iso(state.outDate)+iso(state.inDate)+state.bag+state.pax+state.selOut+state.selIn;
+ if(sig!==modSig){modSig=sig; renderMods();}
+},700);
+renderMods();
 </script>
 </body>
 </html>
