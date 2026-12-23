@@ -1147,6 +1147,19 @@
   "date": "2026-12-23",
   "time": "00:00",
   "platform": "Trip.com",
+  "title": "Go日本指定飯店限時快閃",
+  "detail": "12/23精選日本飯店快閃優惠，實際房型及價格依活動頁，開搶時刻未公布",
+  "url": "https://tw.trip.com/sale/w/37676/gojapan.html",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "快閃價",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-23",
+  "time": "00:00",
+  "platform": "Trip.com",
   "title": "日本深度旅遊：全線門票體驗5折快閃",
   "detail": "官方活動頁列12/2、12/9、12/16、12/23全線門票體驗5折，另有主題樂園買一送一；推廣至2027/12/31",
   "url": "https://tw.trip.com/sale/w/37676/gojapan.html",
@@ -1181,6 +1194,58 @@
   "highlightPrice": "8折起",
   "travelWindow": "",
   "periodic": true
+ },
+ {
+  "date": "2026-12-23",
+  "time": "00:00",
+  "platform": "易遊網",
+  "title": "全球當地參團開跑：中國指定商品滿30,000折1,000",
+  "detail": "12/22新服務上線，限量折扣碼，指定當地參團中國地區商品，訂單取消不返還",
+  "url": "https://localtour.eztravel.com.tw/activity/china/",
+  "category": "行程",
+  "promoCode": "cn01localtour",
+  "highlightPrice": "折1,000",
+  "travelWindow": "出發至2027/3/31",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-23",
+  "time": "00:00",
+  "platform": "易遊網",
+  "title": "全球當地參團開跑：指定商品滿15,000折500",
+  "detail": "12/22新服務上線，限量折扣碼，全球當地參團指定商品，訂單取消不返還",
+  "url": "https://localtour.eztravel.com.tw/activity/global/",
+  "category": "行程",
+  "promoCode": "27localtour500",
+  "highlightPrice": "折500",
+  "travelWindow": "出發至2027/12/31",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-23",
+  "time": "00:00",
+  "platform": "易遊網",
+  "title": "全球當地參團開跑：指定商品滿40,000折2,000",
+  "detail": "12/22新服務上線，限量折扣碼，全球當地參團指定商品，訂單取消不返還",
+  "url": "https://localtour.eztravel.com.tw/activity/global/",
+  "category": "行程",
+  "promoCode": "27localtour2000",
+  "highlightPrice": "折2,000",
+  "travelWindow": "出發至2027/12/31",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-23",
+  "time": "00:00",
+  "platform": "航空公司",
+  "title": "長榮航空新年迎好哩：購買哩程最高65折",
+  "detail": "12/22-2027/1/8購買/加值無限萬哩遊哩程，買50,000哩以上65折，每曆年上限150,000哩",
+  "url": "https://www.evaair.com/en-jp/infinity-mileagelands/member-special-offers/special-mileage-promotion/",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "65折",
+  "travelWindow": "",
+  "periodic": false
  },
  {
   "date": "2026-12-23",
@@ -1223,6 +1288,32 @@
  },
  {
   "date": "2026-12-23",
+  "time": "14:00",
+  "platform": "Agoda",
+  "title": "午夜＆午間瘋狂特賣：午間75折、午夜7折起",
+  "detail": "每日00:00-03:00午夜訂房最低7折、14:00-18:00午間訂房最低75折（住宿當地時間）",
+  "url": "https://www.agoda.com/zh-tw/coupons",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "最低7折",
+  "travelWindow": "",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-23",
+  "time": "20:00",
+  "platform": "Agoda",
+  "title": "夜貓子大特賣：每晚20點指定住宿最高8折",
+  "detail": "每晚20:00至24:00，全球指定住宿最高20%優惠",
+  "url": "https://www.agoda.com/zh-tw/coupons",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "最高8折",
+  "travelWindow": "",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-23",
   "time": "22:00",
   "platform": "Klook",
   "title": "137週三5折開搶",
@@ -1235,6 +1326,19 @@
   "periodic": true
  },
  {
+  "date": "2026-12-23",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "LINE Pay「找體驗」日韓冬季行程15%回饋截止：最高750點",
+  "detail": "2026/12/21-12/23透過LINE Pay App進入「找體驗」，單筆購買Klook活動頁曝光之「日韓冬季精選行程」指定商品並完成結帳，享15% LINE POINTS回饋、最高750點；每帳號限得一次、數量有限",
+  "url": "https://www.klook.com/zh-TW/tetris/promo/klook137/",
+  "category": "折扣碼",
+  "promoCode": "",
+  "highlightPrice": "15%回饋最高750點",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
   "date": "2026-12-24",
   "time": "00:00",
   "platform": "KKday",
@@ -1245,6 +1349,19 @@
   "promoCode": "JPDAY",
   "highlightPrice": "",
   "travelWindow": "",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-24",
+  "time": "00:00",
+  "platform": "雄獅旅遊",
+  "title": "週四自由行日：國外個人自由行滿20,000折400",
+  "detail": "每週四限定，雄獅網頁訂購不限目的地個人自由行，團體自由行不適用，限量送完為止",
+  "url": "https://event.liontravel.com/zh-tw/campaign/hotsale/index?fr=cg451T1001C0101M02#thurailway",
+  "category": "折扣碼",
+  "promoCode": "FITPKG",
+  "highlightPrice": "折400",
+  "travelWindow": "出發2026/12/24-2027/11/30",
   "periodic": true
  },
  {
@@ -1441,6 +1558,19 @@
   "highlightPrice": "額外85折",
   "travelWindow": "",
   "periodic": true
+ },
+ {
+  "date": "2026-12-25",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "韓國冬季行程體驗最高折1,000截止",
+  "detail": "指定韓國行程體驗輸入KRWIN1218最高折NT$1,000，至2026/12/25",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "行程",
+  "promoCode": "KRWIN1218",
+  "highlightPrice": "最高折1,000",
+  "travelWindow": "",
+  "periodic": false
  },
  {
   "date": "2026-12-25",
@@ -1712,6 +1842,19 @@
   "category": "票券",
   "promoCode": "TWFOOD1000",
   "highlightPrice": "折50",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-27",
+  "time": "23:59",
+  "platform": "Trip.com",
+  "title": "日本環球影城門票買1送1截止",
+  "detail": "12/21-12/27指定門票天天買1送1，數量有限、以活動頁與結帳顯示為準",
+  "url": "https://tw.trip.com/blog/tw-promo-code",
+  "category": "票券",
+  "promoCode": "",
+  "highlightPrice": "買1送1",
   "travelWindow": "",
   "periodic": false
  },
@@ -2070,6 +2213,19 @@
   "date": "2026-12-31",
   "time": "00:00",
   "platform": "雄獅旅遊",
+  "title": "週四自由行日：國外個人自由行滿20,000折400",
+  "detail": "每週四限定，雄獅網頁訂購不限目的地個人自由行，團體自由行不適用，限量送完為止",
+  "url": "https://event.liontravel.com/zh-tw/campaign/hotsale/index?fr=cg451T1001C0101M02#thurailway",
+  "category": "折扣碼",
+  "promoCode": "FITPKG",
+  "highlightPrice": "折400",
+  "travelWindow": "出發至2027/11/30",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-31",
+  "time": "00:00",
+  "platform": "雄獅旅遊",
   "title": "週四鐵道日：日本鐵道最高折7,000",
   "detail": "每週四，台灣鐵道單筆最高折2,500、日本鐵道最高折7,000；同頁週四自由行折400，折扣碼活動頁領取",
   "url": "https://event.liontravel.com/zh-tw/campaign/hotsale/index?fr=cg451T1001C0101M02#thurailway",
@@ -2141,6 +2297,19 @@
   "category": "住宿",
   "promoCode": "",
   "highlightPrice": "最高13%",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Agoda",
+  "title": "台灣熱門住宿額外9折截止",
+  "detail": "台灣指定住宿享額外9折，期限至2026/12/31",
+  "url": "https://www.agoda.com/zh-tw/coupons",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "額外9折",
   "travelWindow": "",
   "periodic": false
  },
@@ -2233,6 +2402,19 @@
   "promoCode": "",
   "highlightPrice": "額外85折",
   "travelWindow": "入住至2027-03-30",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Agoda",
+  "title": "馬來西亞熱門住宿額外85折截止",
+  "detail": "馬來西亞指定住宿享額外85折，期限至2026/12/31",
+  "url": "https://www.agoda.com/zh-tw/coupons",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "額外85折",
+  "travelWindow": "",
   "periodic": false
  },
  {
@@ -2421,6 +2603,19 @@
   "date": "2026-12-31",
   "time": "23:59",
   "platform": "KKday",
+  "title": "富邦J卡行程體驗滿4,400折480截止",
+  "detail": "KKday官方12月優惠整理，需刷台北富邦J卡，每週/每月限量",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
+  "category": "票券",
+  "promoCode": "JCARD26DEC",
+  "highlightPrice": "折480",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "KKday",
   "title": "日本冬季行程滿10,000折1,200截止",
   "detail": "輸入JPDEC261，限指定日本冬季行程",
   "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
@@ -2466,6 +2661,19 @@
   "category": "票券",
   "promoCode": "JPNEWTRAIN",
   "highlightPrice": "93折起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "KKday",
+  "title": "星展饗樂生活卡截止：全站不限金額8折",
+  "detail": "刷星展饗樂生活卡，全站不限金額8折，每次最高折150、活動期間最多折抵4次（累計上限600）；折扣碼為卡號前8碼+DBS26，使用期限至2026/12/31",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
+  "category": "折扣碼",
+  "promoCode": "卡號前8碼+DBS26",
+  "highlightPrice": "8折",
   "travelWindow": "",
   "periodic": false
  },
@@ -2655,6 +2863,19 @@
   "date": "2026-12-31",
   "time": "23:59",
   "platform": "KKday",
+  "title": "首爾韓劇行程85折截止",
+  "detail": "KKday官方12月優惠整理，輸入折扣碼即可使用",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
+  "category": "票券",
+  "promoCode": "26KDRAMA15",
+  "highlightPrice": "85折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "KKday",
   "title": "高鐵優惠碼截止",
   "detail": "THSRHL8000高鐵假期滿8,000折600；THSR26OF5國旅聯票滿2,200享95折，至12/31",
   "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
@@ -2798,6 +3019,45 @@
   "date": "2026-12-31",
   "time": "23:59",
   "platform": "Klook",
+  "title": "年終景點門票95折碼截止：日港澳新泰",
+  "detail": "YEARENDJPATT5日本指定景點、YEARENDHKMOATT5港澳、YEARENDSGATT5新加坡、YEARENDTHATT5泰國、OAP5OFFYEAREND大阪周遊卡，指定商品95折（有限額/上限），至12/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "折扣碼",
+  "promoCode": "YEARENDJPATT5",
+  "highlightPrice": "95折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "新加坡指定商品8折截止",
+  "detail": "新加坡指定商品8折、最高折NT$300，輸入SGFORFUN，至2026/12/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "票券",
+  "promoCode": "SGFORFUN",
+  "highlightPrice": "8折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "新濠影滙滿紛樂園買1送1截止",
+  "detail": "澳門新濠影滙滿紛樂園門票買一送一，輸入B1G1MELCOSC2，至2026/12/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "票券",
+  "promoCode": "B1G1MELCOSC2",
+  "highlightPrice": "買1送1",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Klook",
   "title": "日本/卡友碼截止：CUBE日本88折、玉山樂園88折",
   "detail": "CUBEJP268812全日本88折上限150、ESUNAT26912樂園88折上限1,000、ESUNSKS2688新幹線88折、JPRAILYESALE鐵路97折，至12/31",
   "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
@@ -2817,6 +3077,19 @@
   "category": "票券",
   "promoCode": "JRWDELIVERY",
   "highlightPrice": "折¥6,000",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "日本新幹線與鐵路車票97折截止",
+  "detail": "日本新幹線與鐵路車票3%折扣，輸入JPRAILYESALE，至2026/12/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "票券",
+  "promoCode": "JPRAILYESALE",
+  "highlightPrice": "97折",
   "travelWindow": "",
   "periodic": false
  },
@@ -2863,6 +3136,19 @@
   "date": "2026-12-31",
   "time": "23:59",
   "platform": "Klook",
+  "title": "橫濱活動滿3,770折377截止",
+  "detail": "橫濱特色活動、飯店、交通滿NT$3,770折NT$377，限用一次，輸入YOKOHAMA2026TW，至2026/12/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "折扣碼",
+  "promoCode": "YOKOHAMA2026TW",
+  "highlightPrice": "折377",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Klook",
   "title": "第一銀行卡截止：全球飯店85折、全站96折",
   "detail": "刷第一銀行信用卡全額付款：全球飯店85折、最高折400（每月限150組，碼為FCBHOT2685加每月更新尾碼）；海外商品95折最高折1,000（每月限100組，碼為FCB2695加每月更新尾碼）；全站96折最高折100、限量500組（FCB2696Q4）",
   "url": "https://www.klook.com/zh-TW/tetris/promo/fcb/?aid=50045",
@@ -2888,6 +3174,19 @@
  {
   "date": "2026-12-31",
   "time": "23:59",
+  "platform": "Klook",
+  "title": "韓國火車票9折截止",
+  "detail": "韓國火車票9折、最高折抵NT$165、每人限用一次，輸入DECKORAIL10，至2026/12/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "票券",
+  "promoCode": "DECKORAIL10",
+  "highlightPrice": "9折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
   "platform": "Trip.com",
   "title": "Visa卡友釜山機票999截止",
   "detail": "限Visa卡友，至12/31",
@@ -2895,6 +3194,19 @@
   "category": "機票",
   "promoCode": "",
   "highlightPrice": "999起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Trip.com",
+  "title": "台南逸點亦旅一泊二食獨家專案截止",
+  "detail": "台南逸點亦旅渡假村限時一泊二食專案，12/15-12/31限時預訂，適用活動頁指定方案",
+  "url": "https://tw.trip.com/blog/tw-promo-code",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "一泊二食",
   "travelWindow": "",
   "periodic": false
  },
@@ -2915,6 +3227,19 @@
   "date": "2026-12-31",
   "time": "23:59",
   "platform": "Trip.com",
+  "title": "台灣寒舍集團指定飯店5折起截止",
+  "detail": "寒舍集團指定飯店房型5折起，活動至12/31",
+  "url": "https://tw.trip.com/blog/tw-promo-code",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "5折起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Trip.com",
   "title": "台灣景點票券95折（送完為止）",
   "detail": "輸入TWHOT5，送完為止",
   "url": "https://tw.trip.com/blog/tw-promo-code",
@@ -2922,6 +3247,19 @@
   "promoCode": "TWHOT5",
   "highlightPrice": "95折",
   "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Trip.com",
+  "title": "台灣聖誕、跨年連假指定飯店5折起截止",
+  "detail": "聖誕、跨年連假指定台灣飯店5折起，限活動頁指定房型及入住日，活動至12/31",
+  "url": "https://tw.trip.com/blog/tw-promo-code",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "5折起",
+  "travelWindow": "聖誕、跨年連假入住",
   "periodic": false
  },
  {
@@ -3169,6 +3507,19 @@
   "promoCode": "",
   "highlightPrice": "第2人省1,212",
   "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "歐洲當地跟團第2人半價截止：7日以上指定行程",
+  "detail": "12/31前下單並完成付款，僅適用團費，冰島6天行程亦適用，小費/進城費/旅遊稅另付",
+  "url": "https://vacation.eztravel.com.tw/pkgfrn/p/VDR0000016138/R2B5-PAR-MUC-MO",
+  "category": "行程",
+  "promoCode": "",
+  "highlightPrice": "第2人半價",
+  "travelWindow": "出發2026/12/1-2027/6/30",
   "periodic": false
  },
  {
@@ -3718,6 +4069,19 @@
   "periodic": false
  },
  {
+  "date": "2027-01-08",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "酷航豪經艙折扣碼截止：未稅滿3,000折666",
+  "detail": "購買酷航台灣出發東京/札幌/首爾/新加坡/雪梨/墨爾本/伯斯航點豪華經濟艙，未稅票價滿3,000折666（聯營航班、海外供應商不適用）；折扣碼限2026/12/23-2027/1/8領取，限2027/06/30前出發，數量有限用完為止",
+  "url": "https://flight.eztravel.com.tw/activity/flightpromotion/?p=flightpromotion3#subTag1",
+  "category": "機票",
+  "promoCode": "2026tr666",
+  "highlightPrice": "折666",
+  "travelWindow": "2027/06/30前出發",
+  "periodic": false
+ },
+ {
   "date": "2027-01-10",
   "time": "00:00",
   "platform": "KKday",
@@ -3729,6 +4093,19 @@
   "highlightPrice": "",
   "travelWindow": "",
   "periodic": true
+ },
+ {
+  "date": "2027-01-10",
+  "time": "23:59",
+  "platform": "Trip.com",
+  "title": "Go泰國指定飯店最高減55%截止",
+  "detail": "指定泰國飯店最高減55%，即日起至2027/1/10",
+  "url": "https://tw.trip.com/blog/tw-promo-code",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "最高減55%",
+  "travelWindow": "",
+  "periodic": false
  },
  {
   "date": "2027-01-11",
@@ -3805,6 +4182,19 @@
   "category": "行程",
   "promoCode": "",
   "highlightPrice": "點數加倍",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-24",
+  "time": "23:59",
+  "platform": "Agoda",
+  "title": "Explore Wonderful Indonesia印尼住宿優惠截止",
+  "detail": "印尼指定住宿提供活動優惠價，期限至2027/1/24",
+  "url": "https://www.agoda.com/zh-tw/coupons",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "活動優惠價",
   "travelWindow": "",
   "periodic": false
  },
@@ -3955,6 +4345,19 @@
   "date": "2027-02-28",
   "time": "23:59",
   "platform": "Klook",
+  "title": "JR全九州／南九州周遊券8折截止",
+  "detail": "JR全九州／南九州周遊券8折、最高折USD30、限量，輸入JRKYUSHU20OFF，至2027/2/28",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "票券",
+  "promoCode": "JRKYUSHU20OFF",
+  "highlightPrice": "8折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-02-28",
+  "time": "23:59",
+  "platform": "Klook",
   "title": "日本指定飯店住3晚以上最高5折截止",
   "detail": "不用碼，入住至2027/3/31，僅部分飯店與日期",
   "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
@@ -3987,6 +4390,19 @@
   "category": "住宿",
   "promoCode": "",
   "highlightPrice": "最高折3,000",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-02-28",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "鹹味浪潮雲嘉南滿189折188截止",
+  "detail": "雲嘉南指定住宿與行程滿NT$189折NT$188，輸入SWCOAST188，至2027/2/28",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "折扣碼",
+  "promoCode": "SWCOAST188",
+  "highlightPrice": "折188",
   "travelWindow": "",
   "periodic": false
  },
@@ -4105,6 +4521,19 @@
   "promoCode": "TSNEW26",
   "highlightPrice": "折300",
   "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-03-31",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "Transferz指定機場接送9折截止",
+  "detail": "紐澳、歐洲、美國指定機場與4-5人座車型9折，每人限用一次，輸入10OFFTRANSFERZ，至2027/3/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "票券",
+  "promoCode": "10OFFTRANSFERZ",
+  "highlightPrice": "9折",
+  "travelWindow": "2026/12/1起預訂及出發",
   "periodic": false
  },
  {
@@ -4274,6 +4703,19 @@
   "promoCode": "",
   "highlightPrice": "滿3,000折100",
   "travelWindow": "2026/12/01-2027/06/30",
+  "periodic": false
+ },
+ {
+  "date": "2027-06-30",
+  "time": "23:59",
+  "platform": "東南旅遊",
+  "title": "台新Richart卡海外團體5%截止：最高折1,000",
+  "detail": "刷台新Richart卡，海外指定團體行程折5%、最高折1,000，每會員每筆訂單限用一次，至2027/6/30",
+  "url": "https://www.settour.com.tw/act/mkt/taishin/",
+  "category": "折扣碼",
+  "promoCode": "27TSB01",
+  "highlightPrice": "5%最高折1,000",
+  "travelWindow": "",
   "periodic": false
  },
  {
