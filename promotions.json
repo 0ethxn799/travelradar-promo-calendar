@@ -1354,6 +1354,58 @@
  {
   "date": "2026-12-24",
   "time": "00:00",
+  "platform": "Trip.com",
+  "title": "年末加碼領最高800優惠代碼開跑中",
+  "detail": "12/22開搶，機票75折起、最高折800（FLIGHT800等碼需至活動頁領取）",
+  "url": "https://tw.trip.com/sale/w/4823/flight-deals.html?locale=zh-TW&transparentBar=1&wkp=1",
+  "category": "機票",
+  "promoCode": "FLIGHT800",
+  "highlightPrice": "最高折800",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-24",
+  "time": "00:00",
+  "platform": "易遊網",
+  "title": "2027羊年春節旅遊特惠：下單抽限量聯名桌曆",
+  "detail": "喜氣羊羊去旅行，春節/寒假特惠，下單抽限量聯名桌曆",
+  "url": "https://www.eztravel.com.tw/activity/lunarnewyear/",
+  "category": "行程",
+  "promoCode": "",
+  "highlightPrice": "抽桌曆",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-24",
+  "time": "00:00",
+  "platform": "航空公司",
+  "title": "長榮航空限時促銷Happy Hours",
+  "detail": "長榮官網限時促銷航線即時查詢，價格與期間以官網頁面為準",
+  "url": "https://booking.evaair.com/flyeva/eva/b2c/booking-happyhour.aspx?lang=zh-tw",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-24",
+  "time": "00:00",
+  "platform": "雄獅旅遊",
+  "title": "2027大阪環球影城限量買一送一",
+  "detail": "大阪環球影城門票/快速通關2027適用、限量，詳情見活動頁",
+  "url": "https://event.liontravel.com/zh-tw/amusementpark/usj/index?fr=cg451T0301C0101M01",
+  "category": "票券",
+  "promoCode": "",
+  "highlightPrice": "買一送一",
+  "travelWindow": "2027適用",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-24",
+  "time": "00:00",
   "platform": "雄獅旅遊",
   "title": "週四自由行日：國外個人自由行滿20,000折400",
   "detail": "每週四限定，雄獅網頁訂購不限目的地個人自由行，團體自由行不適用，限量送完為止",
@@ -1392,6 +1444,32 @@
  },
  {
   "date": "2026-12-24",
+  "time": "14:00",
+  "platform": "Agoda",
+  "title": "午夜＆午間瘋狂特賣：午間75折、午夜7折起",
+  "detail": "每日00:00-03:00午夜訂房最低7折、14:00-18:00午間訂房最低75折（住宿當地時間）",
+  "url": "https://www.agoda.com/zh-tw/coupons",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "最低7折",
+  "travelWindow": "",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-24",
+  "time": "20:00",
+  "platform": "Agoda",
+  "title": "夜貓子大特賣：每晚20點指定住宿最高8折",
+  "detail": "每晚20:00至24:00，全球指定住宿最高20%優惠",
+  "url": "https://www.agoda.com/zh-tw/coupons",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "最高8折",
+  "travelWindow": "",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-24",
   "time": "23:59",
   "platform": "Klook",
   "title": "上海迪士尼8折截止",
@@ -1400,6 +1478,19 @@
   "category": "票券",
   "promoCode": "",
   "highlightPrice": "8折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-25",
+  "time": "00:00",
+  "platform": "KKday",
+  "title": "台新Richart週五全球商品滿3,000折240",
+  "detail": "輸入TS261225，全球商品滿NT$3,000折NT$240，僅12/25週五當天可用、每週限量100組，須刷台新Richart卡",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
+  "category": "折扣碼",
+  "promoCode": "TS261225",
+  "highlightPrice": "折240",
   "travelWindow": "",
   "periodic": false
  },
@@ -1478,6 +1569,19 @@
   "category": "票券",
   "promoCode": "",
   "highlightPrice": "買1送1",
+  "travelWindow": "",
+  "periodic": true
+ },
+ {
+  "date": "2026-12-25",
+  "time": "00:00",
+  "platform": "Trip.com",
+  "title": "週五全家機票省500",
+  "detail": "每週五全家機票優惠省500，12/25週五適用，詳情見活動頁",
+  "url": "https://tw.trip.com/sale/w/4823/flight-deals.html?locale=zh-TW&transparentBar=1&wkp=1",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "省500",
   "travelWindow": "",
   "periodic": true
  },
@@ -3783,6 +3887,19 @@
   "periodic": false
  },
  {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "雄獅旅遊",
+  "title": "限定團體碼截止：國外團滿額最高折2,400",
+  "detail": "雄獅國外團體旅遊限定折扣碼：滿50,000折1,000（GDLIFECNY1000）、滿80,000折1,600（GDLIFECNY1600）、滿120,000折2,400（GDLIFECNY2400），團體出發2027/01/21-02/10，至2026/12/31",
+  "url": "https://event.liontravel.com/zh-tw/campaign/hotsale/index?fr=cg451T1001C0101M02#thurailway",
+  "category": "折扣碼",
+  "promoCode": "GDLIFECNY2400",
+  "highlightPrice": "最高折2,400",
+  "travelWindow": "2027-01-21至2027-02-10出發",
+  "periodic": false
+ },
+ {
   "date": "2027-01-01",
   "time": "00:00",
   "platform": "Trip.com",
@@ -4030,6 +4147,19 @@
   "periodic": false
  },
  {
+  "date": "2027-01-07",
+  "time": "23:59",
+  "platform": "Booking.com",
+  "title": "超值特惠年終特惠截止：住宿至少85折",
+  "detail": "住宿至少85折，2027/1/7前預訂、入住至2027/1/7，無公開折扣碼",
+  "url": "https://www.booking.com/dealspage.zh-tw.html",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "至少85折",
+  "travelWindow": "入住至2027-01-07",
+  "periodic": false
+ },
+ {
   "date": "2027-01-08",
   "time": "00:00",
   "platform": "Trip.com",
@@ -4117,6 +4247,19 @@
   "category": "行程",
   "promoCode": "TWWIN65",
   "highlightPrice": "65折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-12",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "APP不同點進出機票碼截止：短程線折700",
+  "detail": "易遊網APP限定：不同點進出短程線機票折700，折扣碼ojsh700，至2027/01/12",
+  "url": "https://flight.eztravel.com.tw/activity/flightpromotion/?p=flightpromotion3#subTag1",
+  "category": "機票",
+  "promoCode": "ojsh700",
+  "highlightPrice": "折700",
   "travelWindow": "",
   "periodic": false
  },
@@ -4325,6 +4468,19 @@
   "category": "票券",
   "promoCode": "HFP5OFF",
   "highlightPrice": "買1送1",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-02-28",
+  "time": "23:59",
+  "platform": "Agoda",
+  "title": "福岡縣住宿優惠截止",
+  "detail": "Agoda福岡縣指定住宿優惠：線上付款、每人每晚總額滿JPY6,000，最多5晚（1-2人）／4晚（3-4人），預訂至2027/02/28，自動套用優惠碼",
+  "url": "https://www.agoda.com/Fukuoka_TC",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "",
   "travelWindow": "",
   "periodic": false
  },
