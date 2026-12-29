@@ -2562,6 +2562,45 @@
  },
  {
   "date": "2026-12-29",
+  "time": "",
+  "platform": "航空公司",
+  "title": "大韓航空 Korea Grand Sale 2027：台灣出發往韓國促銷",
+  "detail": "大韓航空官網活動，台灣出發往韓國航線促銷，官網未公開折扣碼",
+  "url": "https://www.koreanair.com/contents/promotion/list/2026/kgs2027chnzhhk?pageNum=1",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-29",
+  "time": "",
+  "platform": "航空公司",
+  "title": "真航空 2027 KOREA GRAND SALE：託運5kg加購5折券",
+  "detail": "台灣出發往韓國，託運行李5kg加購5折優惠券，官網未公開折扣碼",
+  "url": "https://www.jinair.com/promotion/eventView?evntSeq=15792",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "行李5折券",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-29",
+  "time": "",
+  "platform": "航空公司",
+  "title": "釜山航空 Korea Grand Sale 2027：台北-釜山單程未稅670起",
+  "detail": "釜山航空官網活動，台北－釜山單程未稅670元起",
+  "url": "https://mtw.airbusan.com/mc/common/flynjoy/eventRender?linkUrl=&eventCode=m20261203_tw&eventStatus=P&page=1&eventTitle=",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "單程未稅670起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-29",
   "time": "00:00",
   "platform": "KKday",
   "title": "JR/HaveFun買1送1第三波開跑：12/29-12/31",
@@ -3169,6 +3208,19 @@
   "promoCode": "1231FD1K",
   "highlightPrice": "折1,000",
   "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:00",
+  "platform": "航空公司",
+  "title": "易斯達航空釜山限時特惠截止：桃園-釜山單程未稅500起含託運15kg",
+  "detail": "販售2026/12/29 09:00-12/31 23:00，搭乘至2027/4/30，含15公斤託運行李，適用特價票",
+  "url": "https://main.eastarjet.com/event?eventNo=2725",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "單程未稅500起",
+  "travelWindow": "2026-12-29至2027-04-30搭乘",
   "periodic": false
  },
  {
@@ -4742,6 +4794,19 @@
   "promoCode": "GDLIFECNY2400",
   "highlightPrice": "最高折2,400",
   "travelWindow": "2027-01-21至2027-02-10出發",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "航空公司",
+  "title": "大韓航空關島航線9折截止：台北出發",
+  "detail": "台灣出發往關島商務艙/經濟艙9折，購票至2026/12/31、搭乘至2027/3/31，部分艙等不適用",
+  "url": "https://www.koreanair.com/contents/promotion/list/2026/2610GUM_TW?pageNum=1",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "9折",
+  "travelWindow": "搭乘至2027-03-31",
   "periodic": false
  },
  {
