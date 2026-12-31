@@ -2769,6 +2769,45 @@
   "periodic": false
  },
  {
+  "date": "2026-12-29",
+  "time": "21:00",
+  "platform": "KKday",
+  "title": "月底閃購日：圓山跨年派對買1送1開搶",
+  "detail": "限量5折券，碼1229GRAND50，以活動頁為準",
+  "url": "https://www.kkday.com/zh-tw/promo/flashday",
+  "category": "票券",
+  "promoCode": "1229GRAND50",
+  "highlightPrice": "買1送1",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-30",
+  "time": "",
+  "platform": "KKday",
+  "title": "月底閃購日：包車現折3,000",
+  "detail": "KKday月底閃購日包車現折3,000，碼KKCHARTER，限量與截止以活動頁為準",
+  "url": "https://www.kkday.com/zh-tw/promo/flashday",
+  "category": "交通",
+  "promoCode": "KKCHARTER",
+  "highlightPrice": "折3,000",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-30",
+  "time": "",
+  "platform": "KKday",
+  "title": "月底閃購日：台灣美食5折券開搶",
+  "detail": "限量5折券，碼1230TWFOOD50，以活動頁為準",
+  "url": "https://www.kkday.com/zh-tw/promo/flashday",
+  "category": "票券",
+  "promoCode": "1230TWFOOD50",
+  "highlightPrice": "5折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
   "date": "2026-12-30",
   "time": "00:00",
   "platform": "Agoda",
@@ -2939,6 +2978,19 @@
  },
  {
   "date": "2026-12-30",
+  "time": "12:00",
+  "platform": "Trip.com",
+  "title": "月底救星：限量一口價飯店開搶",
+  "detail": "12/30中午12:00開搶限量一口價飯店，每筆最多一晚，App限定以活動頁為準",
+  "url": "https://tw.trip.com/sale/w/4491/tw-payday.html?locale=zh-TW&curr=TWD",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "一口價",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-30",
   "time": "18:00",
   "platform": "KKday",
   "title": "月底閃購日：熱門景點5折券開搶",
@@ -3051,6 +3103,19 @@
   "category": "折扣碼",
   "promoCode": "",
   "highlightPrice": "999起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "",
+  "platform": "KKday",
+  "title": "月底閃購日：台灣美食5折券開搶",
+  "detail": "限量5折券，碼1231TWFOOD50，以活動頁為準",
+  "url": "https://www.kkday.com/zh-tw/promo/flashday",
+  "category": "票券",
+  "promoCode": "1231TWFOOD50",
+  "highlightPrice": "5折",
   "travelWindow": "",
   "periodic": false
  },
@@ -4345,6 +4410,19 @@
   "date": "2026-12-31",
   "time": "23:59",
   "platform": "Trip.com",
+  "title": "月底救星：日本環球影城門票天天買1送1截止",
+  "detail": "活動期間12/21-12/31，天天買一送一，以活動頁為準",
+  "url": "https://tw.trip.com/sale/w/4491/tw-payday.html?locale=zh-TW&curr=TWD",
+  "category": "票券",
+  "promoCode": "",
+  "highlightPrice": "買1送1",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "Trip.com",
   "title": "沖繩專場截止：機+酒折1,000",
   "detail": "每週一開搶限量優惠碼，活動至12/31",
   "url": "https://tw.trip.com/blog/tw-promo-code",
@@ -4670,6 +4748,32 @@
   "date": "2026-12-31",
   "time": "23:59",
   "platform": "航空公司",
+  "title": "大韓航空×樂天百貨明洞優惠截止",
+  "detail": "非韓國籍國際線旅客，樂天明洞7%購物券等，效期至2026/12/31，官網未公開折扣碼",
+  "url": "https://www.koreanair.com/contents/promotion/list/2026/2608lottetmc?hc=my&hl=en",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "7%購物券",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "航空公司",
+  "title": "大韓航空關島航線9折截止：台北出發",
+  "detail": "台灣出發往關島商務艙/經濟艙9折，購票至2026/12/31、搭乘至2027/3/31，部分艙等不適用",
+  "url": "https://www.koreanair.com/contents/promotion/list/2026/2610GUM_TW?pageNum=1",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "9折",
+  "travelWindow": "搭乘至2027-03-31",
+  "periodic": false
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "platform": "航空公司",
   "title": "星宇玉山聯名卡雪梨/奧克蘭最高折3,000截止",
   "detail": "碼Z26WSDAK3000，台北來回雪梨/奧克蘭單點來回，限量1,000份，限單人成人、不可與聯名卡9/95折併用；航線2027/3/23開航",
   "url": "https://latestnews.starlux-airlines.com/zh-TW/about-us/travel-advisories/advisories/latest-news/2026_promotion",
@@ -4797,16 +4901,16 @@
   "periodic": false
  },
  {
-  "date": "2026-12-31",
-  "time": "23:59",
-  "platform": "航空公司",
-  "title": "大韓航空關島航線9折截止：台北出發",
-  "detail": "台灣出發往關島商務艙/經濟艙9折，購票至2026/12/31、搭乘至2027/3/31，部分艙等不適用",
-  "url": "https://www.koreanair.com/contents/promotion/list/2026/2610GUM_TW?pageNum=1",
-  "category": "機票",
+  "date": "2027-01-01",
+  "time": "",
+  "platform": "Klook",
+  "title": "日本環球影城Studio Pass限時優惠：2張¥11,900",
+  "detail": "Klook日本環球影城Studio Pass 2張¥11,900（每人¥5,950），入園2027/1/1-2/28，購票截止以商品頁為準",
+  "url": "https://www.klook.com/zh-TW/activity/46604-universal-studios-japan-e-ticket-osaka-qr-code-direct-entry/?aid=417&translation=1",
+  "category": "票券",
   "promoCode": "",
-  "highlightPrice": "9折",
-  "travelWindow": "搭乘至2027-03-31",
+  "highlightPrice": "2張¥11,900",
+  "travelWindow": "入園2027/1/1-2/28",
   "periodic": false
  },
  {
@@ -5150,6 +5254,19 @@
  {
   "date": "2027-01-08",
   "time": "23:59",
+  "platform": "Trip.com",
+  "title": "日本航空年末促銷截止：85折起",
+  "detail": "Trip.com機票優惠頁日本航空年末促銷85折起，至2027/1/8，最晚2027/6/25出發、依航線而異，官網未公開折扣碼",
+  "url": "https://tw.trip.com/sale/w/4823/flight-deals.html?locale=zh-TW&transparentBar=1&wkp=1",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "85折起",
+  "travelWindow": "2027/6/25前出發",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-08",
+  "time": "23:59",
   "platform": "易遊網",
   "title": "酷航豪經艙折扣碼截止：未稅滿3,000折666",
   "detail": "購買酷航台灣出發東京/札幌/首爾/新加坡/雪梨/墨爾本/伯斯航點豪華經濟艙，未稅票價滿3,000折666（聯營航班、海外供應商不適用）；折扣碼限2026/12/23-2027/1/8領取，限2027/06/30前出發，數量有限用完為止",
@@ -5189,6 +5306,19 @@
  {
   "date": "2027-01-10",
   "time": "23:59",
+  "platform": "KKday",
+  "title": "冬季商品滿US$100享65折截止",
+  "detail": "碼TWWIN65，最高折US$35，限溫泉/雪/極光/避冬指定商品",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
+  "category": "行程",
+  "promoCode": "TWWIN65",
+  "highlightPrice": "65折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-10",
+  "time": "23:59",
   "platform": "Trip.com",
   "title": "Go泰國指定飯店最高減55%截止",
   "detail": "指定泰國飯店最高減55%，即日起至2027/1/10",
@@ -5200,17 +5330,17 @@
   "periodic": false
  },
  {
-  "date": "2027-01-11",
+  "category": "折扣碼",
+  "date": "2027-01-10",
+  "detail": "2027/1/5-1/10易遊網APP下單滿3,000折300（未稅計，國際機票不含行李加購；餐券、電影票、廉航機票、KOL團購不適用），限鑽石/白金會員、限量250份、每會員限用一次，限2028/3/31前出發",
+  "highlightPrice": "折300",
+  "periodic": false,
+  "platform": "易遊網",
+  "promoCode": "27ddpt300",
   "time": "23:59",
-  "platform": "KKday",
-  "title": "冬季商品滿US$100享65折截止",
-  "detail": "碼TWWIN65，最高折US$35，限溫泉/雪/極光/避冬指定商品",
-  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
-  "category": "行程",
-  "promoCode": "TWWIN65",
-  "highlightPrice": "65折",
-  "travelWindow": "",
-  "periodic": false
+  "title": "會員日鑽石/白金限定截止：滿3,000折300",
+  "travelWindow": "2028/3/31前出發",
+  "url": "https://www.eztravel.com.tw/activity/monthlysales/?p=monthlysales4"
  },
  {
   "date": "2027-01-12",
@@ -5317,6 +5447,19 @@
   "periodic": false
  },
  {
+  "category": "票券",
+  "date": "2027-01-24",
+  "detail": "2026/12/30-2027/1/24購買LG U+ 5G 3天以上方案，可至仁川、金浦、金海機場LG U+櫃台領限定鍵帽，數量有限、4G方案不適用",
+  "highlightPrice": "送鍵帽",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "",
+  "time": "23:59",
+  "title": "LG U+ 5G送K-POP限定鍵帽截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
   "date": "2027-01-25",
   "time": "00:00",
   "platform": "Klook",
@@ -5408,6 +5551,71 @@
   "periodic": false
  },
  {
+  "category": "折扣碼",
+  "date": "2027-01-31",
+  "detail": "2027/1/1-1/31：ESUNHS2701玉山國旅卡高鐵假期滿8,000折1,600、TR570TWJAN27滿3,500折570、TR360TWJAN27台灣滿2,000折360、ESUNBS92JAN釜山通行證92折、ESUN2701660日韓門票交通滿6,400折660、ESUN11002701全球行程滿7,000折1,100、CUBE27JAN600國泰CUBE全球滿6,000折600、CUBEVA600JAN長榮聯名滿6,000折600、27JCB01 JCB滿2,500折250、FUBONTOKYO富邦悍勇東京滿1,500折450、JKOJP2701街口日本滿2,500折150、CTBCLP152701中信LINE Pay最高15% LINE POINTS回饋，須以對應卡/支付付款",
+  "highlightPrice": "最高折1,600",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "ESUNHS2701",
+  "time": "23:59",
+  "title": "1月銀行碼截止：玉山/國泰CUBE/JCB/富邦/街口等",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "category": "折扣碼",
+  "date": "2027-01-31",
+  "detail": "JP27SAKURA日本商品滿5,000折600，適用2027/1/10-5/31出發、每人限用2次，東京迪士尼、環球影城、JR PASS、機票不適用",
+  "highlightPrice": "折600",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "JP27SAKURA",
+  "time": "23:59",
+  "title": "日本春櫻早鳥截止：滿5,000折600",
+  "travelWindow": "2027/1/10-5/31出發",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "category": "交通",
+  "date": "2027-01-31",
+  "detail": "JPTRAIN日本鐵路95折（上限150）、JPNEWTRAIN新戶93折（上限100）、JPAIRPORT日本機場接送滿1,500享95折（上限150）、富士山靜岡周遊券91折，皆至2027/1/31",
+  "highlightPrice": "95折起",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "JPTRAIN",
+  "time": "23:59",
+  "title": "日本鐵路/機場接送/靜岡周遊券碼截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "platform": "Klook",
+  "title": "1月JCB卡碼截止：台日韓泰越港澳滿2,500折250",
+  "date": "2027-01-31",
+  "time": "23:59",
+  "detail": "2027 JCB極緻/晶緻卡權益1/1起：Klook台日韓泰越港澳指定商品滿2,500折250（1月碼KJCB2701，每月限量1,000組），使用後再贈全球機場接送最高95折（最高折100）；須直接以JCB卡付款，日本環球影城、JR PASS等不適用",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "折扣碼",
+  "promoCode": "KJCB2701",
+  "highlightPrice": "折250",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "platform": "Klook",
+  "title": "1月玉山卡碼截止：樂園88折、一日遊/滑雪9折、國旅卡全站94折/台日韓飯店85折",
+  "date": "2027-01-31",
+  "time": "23:59",
+  "detail": "2027/1/1 00:00開放領取、至1/31：ESUNAT27901全球指定樂園88折（最高折1,000、限量250組）、ESUNTU27901海外一日遊與日韓滑雪9折（最高折1,000、限量200組）、ESUNDC2701玉山國旅卡全站滿3,000享94折（最高折400）、ESUNDCHOT2701玉山國旅卡台日韓飯店85折（最高折600）；須玉山專屬頁訂購並以玉山卡全額付款",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "折扣碼",
+  "promoCode": "ESUNAT27901",
+  "highlightPrice": "88折起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
   "date": "2027-01-31",
   "time": "23:59",
   "platform": "雄獅旅遊",
@@ -5444,6 +5652,32 @@
   "promoCode": "",
   "highlightPrice": "早鳥最高省2,888/人",
   "travelWindow": "2027/2/4-2/10春節連假",
+  "periodic": false
+ },
+ {
+  "category": "票券",
+  "date": "2027-02-14",
+  "detail": "KKday日本環球影城門票買1送1，即日起至2027/2/14（依商品頁公告為準）",
+  "highlightPrice": "買1送1",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "",
+  "time": "23:59",
+  "title": "日本環球影城門票買1送1截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "date": "2027-02-24",
+  "time": "23:59",
+  "platform": "航空公司",
+  "title": "華航小花GO台北-釜山截止：來回未稅5,760起",
+  "detail": "華航官網小花GO精選航班：台北-釜山去程限搭CI186，單程未稅3,744起、來回未稅5,760起，銷售至2027/2/24，限量售完為止；出發即日起至2027/1/19、1/31-2/1、2/10-2/24，官網未公開折扣碼",
+  "url": "https://flights.china-airlines.com/zh-tw/limited-time_seats_sale",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "來回未稅5,760起",
+  "travelWindow": "2027/2/24前出發",
   "periodic": false
  },
  {
@@ -5497,6 +5731,45 @@
   "highlightPrice": "88折",
   "travelWindow": "出發至2027-08-28",
   "periodic": false
+ },
+ {
+  "category": "行程",
+  "date": "2027-02-28",
+  "detail": "26AWJPTOUR日本行程、體驗、包車、租車不限金額93折（最高折1,000）；JPDEC261日本冬季行程體驗滿10,000折1,200，皆至2027/2/28",
+  "highlightPrice": "93折",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "26AWJPTOUR",
+  "time": "23:59",
+  "title": "日本行程93折/冬季行程折1,200截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "category": "交通",
+  "date": "2027-02-28",
+  "detail": "TWRAIL100新朋友單程車票滿1,000折100、TWRAIL30滿600折30，訂購至2027/2/28、乘車日2026/12/1-2027/3/31",
+  "highlightPrice": "折100",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "TWRAIL100",
+  "time": "23:59",
+  "title": "臺鐵假期折扣碼截止：滿1,000折100",
+  "travelWindow": "乘車2026/12/1-2027/3/31",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "category": "行程",
+  "date": "2027-02-28",
+  "detail": "KRSKI5000韓國滑雪一日遊每筆折₩5,000（低消₩10,000、限台灣市場、共200組）；26GWINTERTE88冬季指定商品滿US$500享88折（最高折US$60），訂購至2027/2/28",
+  "highlightPrice": "88折起",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "KRSKI5000",
+  "time": "23:59",
+  "title": "韓國滑雪/冬季商品88折截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
  },
  {
   "date": "2027-02-28",
@@ -5590,6 +5863,19 @@
   "periodic": false
  },
  {
+  "category": "交通",
+  "date": "2027-03-20",
+  "detail": "預訂仁川機場至首爾站直達列車，航班延誤超過15分鐘且列車發車比表定抵達晚至少90分鐘，搭車當天持車票加機票至T1/T2客服中心可領1張免費乘車券（領取後7天內可用），至2027/3/20",
+  "highlightPrice": "送免費乘車券",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "",
+  "time": "23:59",
+  "title": "AREX機場快線安心乘車截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
   "date": "2027-03-31",
   "time": "23:59",
   "platform": "Agoda",
@@ -5681,6 +5967,32 @@
   "periodic": false
  },
  {
+  "category": "交通",
+  "date": "2027-03-31",
+  "detail": "26TRANS點對點機場接送滿500享94折（最高折100）；北美商品滿6,000折600、歐洲商品滿15,000享89折/滿6,000折600，皆至2027/3/31",
+  "highlightPrice": "94折起",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "26TRANS",
+  "time": "23:59",
+  "title": "機場接送94折/北美歐洲商品碼截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "date": "2027-03-31",
+  "time": "23:59",
+  "platform": "Klook",
+  "title": "Mastercard訂房碼截止：世界卡滿US$250享78折",
+  "detail": "Klook Mastercard訂房：世界卡以上等級滿US$250享78折、最高折US$70，碼MC22OFFHOTEL；白金卡以下滿US$150享9折、最高折US$20，碼MC10OFFHOTEL，至2027/3/31",
+  "url": "https://www.klook.com/en-US/blog/klook-promo-codes/",
+  "category": "住宿",
+  "promoCode": "MC22OFFHOTEL",
+  "highlightPrice": "78折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
   "date": "2027-03-31",
   "time": "23:59",
   "platform": "Klook",
@@ -5748,6 +6060,19 @@
  {
   "date": "2027-03-31",
   "time": "23:59",
+  "platform": "航空公司",
+  "title": "大韓航空×新羅飯店住宿最高85折截止",
+  "detail": "海外出發購買大韓國際線旅客，預訂/入住2026/11/1-2027/3/31最高15% off，需SKYPASS會員，官網未公開折扣碼",
+  "url": "https://www.koreanair.com/contents/promotion/list/2026/2611shilla?hc=fr&hl=en&pageNum=1",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "最高85折",
+  "travelWindow": "2026-11-01至2027-03-31入住",
+  "periodic": false
+ },
+ {
+  "date": "2027-03-31",
+  "time": "23:59",
   "platform": "雄獅旅遊",
   "title": "台新卡國內外訂房滿3,000折300截止",
   "detail": "TSBLION300刷台新卡預訂國內外訂房全產品單筆滿3,000折300",
@@ -5783,6 +6108,19 @@
   "highlightPrice": "85折起",
   "travelWindow": "入住2027/1/1-4/1",
   "periodic": false
+ },
+ {
+  "category": "票券",
+  "date": "2027-04-30",
+  "detail": "F1日本大獎賽2027鈴鹿賽道門票西區加名古屋來回巴士不限金額95折，最高折650，至2027/4/30",
+  "highlightPrice": "95折",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "",
+  "time": "23:59",
+  "title": "F1鈴鹿門票加巴士95折截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
  },
  {
   "date": "2027-04-30",
@@ -5822,6 +6160,32 @@
   "highlightPrice": "8折",
   "travelWindow": "入住至2027-10-14",
   "periodic": false
+ },
+ {
+  "category": "機票",
+  "date": "2027-06-10",
+  "detail": "2027年1-6月每月5-10號APP下單國際機票刷玉山卡，未稅滿30,000折1,250，每月5號10:00開放領取、限量120份，限2028/3/31前出發",
+  "highlightPrice": "折1,250",
+  "periodic": true,
+  "platform": "易遊網",
+  "promoCode": "27esun1250",
+  "time": "23:59",
+  "title": "會員日玉山卡國際機票截止：滿30,000折1,250",
+  "travelWindow": "2028/3/31前出發",
+  "url": "https://www.eztravel.com.tw/activity/monthlysales/?p=monthlysales4"
+ },
+ {
+  "category": "折扣碼",
+  "date": "2027-06-30",
+  "detail": "UO2788全球行程體驗滿2,000享88折（最高折420），每月限量650組、活動期間每人限用6次，2027/1/1-6/30",
+  "highlightPrice": "88折",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "UO2788",
+  "time": "23:59",
+  "title": "中信uniopen卡全球行程88折截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
  },
  {
   "date": "2027-06-30",
@@ -5915,6 +6279,45 @@
   "periodic": false
  },
  {
+  "category": "折扣碼",
+  "date": "2027-12-10",
+  "detail": "2027年1-12月每月5-10號下單機加酒全額刷中信LINE Pay卡滿25,000折1,200，每月5號10:00開放領取、限量50份、每會員限用一次，限2028/3/31前出發",
+  "highlightPrice": "折1,200",
+  "periodic": true,
+  "platform": "易遊網",
+  "promoCode": "27fwhmb",
+  "time": "23:59",
+  "title": "會員日中信LINE Pay卡機加酒截止：滿25,000折1,200",
+  "travelWindow": "2028/3/31前出發",
+  "url": "https://www.eztravel.com.tw/activity/monthlysales/?p=monthlysales4"
+ },
+ {
+  "date": "2027-12-31",
+  "time": "23:59",
+  "platform": "Agoda",
+  "title": "暢遊柔佛住宿截止：指定住宿額外9折",
+  "detail": "Agoda暢遊柔佛促銷：指定住宿享額外9折，訂房期間2027/1/1-12/31、入住須在訂房日起90天內，折扣以活動頁條款為準",
+  "url": "https://www.agoda.com/zh-tw/VisitJohorMY",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "額外9折",
+  "travelWindow": "2027-01-01至2027-12-31訂房",
+  "periodic": false
+ },
+ {
+  "category": "住宿",
+  "date": "2027-12-31",
+  "detail": "Agoda暢遊檳城促銷：2027/1/1-12/31預訂、入住須在訂房日起90天內，參與住宿享額外9折促銷房價",
+  "highlightPrice": "額外9折",
+  "periodic": false,
+  "platform": "Agoda",
+  "promoCode": "",
+  "time": "23:59",
+  "title": "暢遊檳城截止：熱門住宿額外9折",
+  "travelWindow": "訂房後90天內入住",
+  "url": "https://www.agoda.com/zh-tw/VisitPenangMY"
+ },
+ {
   "date": "2027-12-31",
   "time": "23:59",
   "platform": "KKday",
@@ -5926,6 +6329,32 @@
   "highlightPrice": "96折",
   "travelWindow": "",
   "periodic": false
+ },
+ {
+  "category": "折扣碼",
+  "date": "2027-12-31",
+  "detail": "DBS0827全站最高8折、每筆最高折150、每月限用4次（eSIM、WiFi、禮券等不適用），2027/1/1-12/31",
+  "highlightPrice": "最高8折",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "DBS0827",
+  "time": "23:59",
+  "title": "星展饗樂生活卡全站最高8折截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
+ },
+ {
+  "category": "交通",
+  "date": "2027-12-31",
+  "detail": "THSRHL8000高鐵假期滿8,000折600（每人限用3次）、THSR26OF5高鐵國旅聯票滿2,200享95折（最高折150），皆至2027/12/31",
+  "highlightPrice": "折600",
+  "periodic": false,
+  "platform": "KKday",
+  "promoCode": "THSRHL8000",
+  "time": "23:59",
+  "title": "高鐵假期/國旅聯票碼截止",
+  "travelWindow": "",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon"
  },
  {
   "date": "2027-12-31",
@@ -5964,6 +6393,32 @@
   "promoCode": "CXSTUDENT",
   "highlightPrice": "最優9折",
   "travelWindow": "2026-12-01至2028-12-25出發",
+  "periodic": false
+ },
+ {
+  "category": "住宿",
+  "date": "2028-12-31",
+  "detail": "須經Agoda中信卡友專屬網站並以中國信託信用卡全額付款，全球飯店立享6%（僅稅前房費、限已套用CTBC YRO標籤房型），訂房至2028/12/31、入住至2029/12/31",
+  "highlightPrice": "立享6%",
+  "periodic": false,
+  "platform": "Agoda",
+  "promoCode": "",
+  "time": "23:59",
+  "title": "中信卡友訂房截止：全球飯店立享6%",
+  "travelWindow": "入住至2029/12/31",
+  "url": "https://www.agoda.com/c/ctbcyro"
+ },
+ {
+  "platform": "Agoda",
+  "title": "Visa卡友訂房截止：全球飯店立享7%",
+  "date": "2029-03-31",
+  "time": "23:59",
+  "detail": "須透過Agoda X Visa專屬網頁預訂並以Visa卡付款，限指定預繳模式飯店即時支付房費、標示「已套用Visa YRO」標籤之房型；折扣僅計稅前房費，不含稅項及服務費，不可與其他優惠併用",
+  "url": "https://www.agoda.com/c/visatw",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "7%",
+  "travelWindow": "入住至2029/12/31",
   "periodic": false
  }
 ]
