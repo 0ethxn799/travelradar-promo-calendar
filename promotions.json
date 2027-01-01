@@ -4928,6 +4928,18 @@
  },
  {
   "date": "2027-01-01",
+  "time": "00:00",
+  "platform": "易遊網",
+  "title": "2027週五訂房狂歡碼：全球訂房最高折400",
+  "detail": "APP限定每週五下單全球訂房：滿2,200折180（friday180）、滿5,200折400（friday400）；官網未顯示活動截止日",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "住宿",
+  "promoCode": "friday400",
+  "highlightPrice": "最高折400",
+  "travelWindow": ""
+ },
+ {
+  "date": "2027-01-01",
   "time": "21:00",
   "platform": "Trip.com",
   "title": "每週五家庭旅遊優惠",
@@ -4969,19 +4981,6 @@
   "date": "2027-01-01",
   "time": "23:59",
   "platform": "KKday",
-  "title": "日本機場接送95折截止",
-  "detail": "日本機場接送滿1,500享95折上限150，至2027/1/1",
-  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
-  "category": "票券",
-  "promoCode": "JPAIRPORT",
-  "highlightPrice": "95折",
-  "travelWindow": "",
-  "periodic": false
- },
- {
-  "date": "2027-01-01",
-  "time": "23:59",
-  "platform": "KKday",
   "title": "機場接送優惠截止",
   "detail": "碼26TRANS至12/31、JPAIRPORT日本滿1,500享95折上限150至2027/1/01",
   "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
@@ -5016,6 +5015,18 @@
   "highlightPrice": "75折",
   "travelWindow": "",
   "periodic": false
+ },
+ {
+  "date": "2027-01-03",
+  "time": "00:00",
+  "platform": "易遊網",
+  "title": "2027週日跟團狂歡碼：國外團旅滿30,000最高折4,000",
+  "detail": "APP限定週日下單國外旅遊商品（不含郵輪）滿30,000：2人以上折700（700sungp2027）、4人以上折1,800（gp1800sun2027）、8人以上折4,000（2027sungroup4000）；官網未顯示活動截止日",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "行程",
+  "promoCode": "700sungp2027",
+  "highlightPrice": "最高折4,000",
+  "travelWindow": "2027/12/31前出發"
  },
  {
   "date": "2027-01-03",
@@ -5072,6 +5083,32 @@
  {
   "date": "2027-01-03",
   "time": "23:59",
+  "platform": "Klook",
+  "title": "Klook新年閃購截止：全站商品$1起",
+  "detail": "Klook新年閃購2027/1/1-1/3，全站商品$1起，官網未顯示折扣碼，限量與條件以活動頁為準",
+  "url": "https://www.klook.com/zh-TW/tetris/promo/tw_doubleday/",
+  "category": "票券",
+  "promoCode": "",
+  "highlightPrice": "$1起",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-03",
+  "time": "23:59",
+  "platform": "Trip.com",
+  "title": "跨年驚喜截止：每日12:00搶飯店最高折2,027/機票最高折600",
+  "detail": "Trip.com跨年驚喜2026/12/31-2027/1/3每日12:00發放優惠碼，飯店最高折NT$2,027、機票最高折NT$600，領碼制官網未公開折扣碼，須於1/3前訂房、入住至2027/3/31",
+  "url": "https://tw.trip.com/sale/w/dn7cvbdpvnebesls/twevergreen.html",
+  "category": "住宿",
+  "promoCode": "",
+  "highlightPrice": "最高折2,027",
+  "travelWindow": "入住至2027-03-31",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-03",
+  "time": "23:59",
   "platform": "雄獅旅遊",
   "title": "聖誕跨年國外團新年團體碼截止：最高折1,000",
   "detail": "HNY300/HNY500/HNY1000，國外團體滿10,000折300起，12/21-2027/1/3可用",
@@ -5081,6 +5118,31 @@
   "highlightPrice": "最高折1,000",
   "travelWindow": "出發2026/12/21-2027/6/30",
   "periodic": false
+ },
+ {
+  "date": "2027-01-04",
+  "time": "00:00",
+  "platform": "航空公司",
+  "title": "易斯達新年紀念即期特價開搶：台北-濟州單程未稅450起含託運15kg",
+  "detail": "易斯達航空新年紀念1-2月即期特價，銷售2027/1/4-1/10、搭乘2027/1/4-2/28，台北-濟州單程未稅450起、台北-釜山750起、台北-清州1,250起，均含託運15kg，官網未顯示折扣碼",
+  "url": "https://main.eastarjet.com/event?eventNo=2730",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "未稅450起",
+  "travelWindow": "2027-01-04至2027-02-28搭乘",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-04",
+  "time": "10:00",
+  "platform": "易遊網",
+  "title": "2027國際機票折300碼開放領取：flight300",
+  "detail": "APP限定，週三下單國際機票未稅滿6,000（不含行李加購）折300；2027/1/4–3/31每週一10:00開放領取、每人限領九次，限量用完為止",
+  "url": "https://flight.eztravel.com.tw/activity/flightpromotion/?p=flightpromotion3#subTag1",
+  "category": "機票",
+  "promoCode": "flight300",
+  "highlightPrice": "折300",
+  "travelWindow": "2028/06/30前出發"
  },
  {
   "date": "2027-01-04",
@@ -5149,6 +5211,18 @@
  },
  {
   "date": "2027-01-06",
+  "time": "00:00",
+  "platform": "易遊網",
+  "title": "2027週三狂歡日機加酒碼：國外滿32,000折800／國內折300",
+  "detail": "APP限定每週三下單：國外機加酒兩人以上滿32,000折800（27fwh800q1）、國內機加酒兩人以上折300（27fwh300q1），不含加購品項，限量用完為止；官網未顯示活動截止日",
+  "url": "https://flight.eztravel.com.tw/activity/flightpromotion/?p=flightpromotion3#subTag1",
+  "category": "折扣碼",
+  "promoCode": "27fwh800q1",
+  "highlightPrice": "最高折800",
+  "travelWindow": "2027/12/31前出發"
+ },
+ {
+  "date": "2027-01-06",
   "time": "23:59",
   "platform": "Trip.com",
   "title": "聯邦Visa亞洲精選航線機票折800截止",
@@ -5170,6 +5244,19 @@
   "category": "機票",
   "promoCode": "VGJZAWXIKV",
   "highlightPrice": "折2,000",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-06",
+  "time": "23:59",
+  "platform": "Trip.com",
+  "title": "聯邦銀行每週四聯邦日截止：聯邦卡機票優惠",
+  "detail": "Trip.com x聯邦銀行每週四聯邦日，聯邦卡機票優惠每週四釋出，活動至2027/1/6，官網未顯示折扣碼，優惠內容以活動頁為準",
+  "url": "https://tw.trip.com/sale/w/nozcxxleoyyoitrh/twubotbank.html?locale=zh-TW&curr=TWD",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "",
   "travelWindow": "",
   "periodic": false
  },
@@ -5551,6 +5638,19 @@
   "periodic": false
  },
  {
+  "date": "2027-01-31",
+  "time": "23:59",
+  "platform": "KKday",
+  "title": "日本機場接送95折截止（延至1/31）",
+  "detail": "日本機場接送滿1,500享95折上限150，碼JPAIRPORT，官網現示至2027/1/31（原收錄至1/1，2027/1/1中午複查官網延長）",
+  "url": "https://www.kkday.com/zh-tw/blog/25229/kkday-bank-coupon",
+  "category": "票券",
+  "promoCode": "JPAIRPORT",
+  "highlightPrice": "95折",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
   "category": "折扣碼",
   "date": "2027-01-31",
   "detail": "2027/1/1-1/31：ESUNHS2701玉山國旅卡高鐵假期滿8,000折1,600、TR570TWJAN27滿3,500折570、TR360TWJAN27台灣滿2,000折360、ESUNBS92JAN釜山通行證92折、ESUN2701660日韓門票交通滿6,400折660、ESUN11002701全球行程滿7,000折1,100、CUBE27JAN600國泰CUBE全球滿6,000折600、CUBEVA600JAN長榮聯名滿6,000折600、27JCB01 JCB滿2,500折250、FUBONTOKYO富邦悍勇東京滿1,500折450、JKOJP2701街口日本滿2,500折150、CTBCLP152701中信LINE Pay最高15% LINE POINTS回饋，須以對應卡/支付付款",
@@ -5618,6 +5718,45 @@
  {
   "date": "2027-01-31",
   "time": "23:59",
+  "platform": "易遊網",
+  "title": "2027機加酒折扣碼截止：PKG2027",
+  "detail": "易遊網會員福利&折扣碼專區2027機加酒折扣碼PKG2027，使用至2027/1/31，折扣金額與條件以活動頁為準",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "機加酒",
+  "promoCode": "PKG2027",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-31",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "2027高鐵飯店折扣碼截止：THSRHOTEL2027",
+  "detail": "易遊網會員福利&折扣碼專區2027高鐵飯店折扣碼THSRHOTEL2027，使用至2027/1/31，折扣金額與條件以活動頁為準",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "住宿",
+  "promoCode": "THSRHOTEL2027",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-31",
+  "time": "23:59",
+  "platform": "航空公司",
+  "title": "大韓航空2027 KOREA GRAND SALE截止：台北出發經濟/商務艙9折",
+  "detail": "大韓航空2027 KOREA GRAND SALE銷售2027/1/1-1/31、搭乘至2027/6/30，台北出發適用，經濟/商務艙9折，結帳發券需會員登入領取，官網未公開折扣碼",
+  "url": "https://www.koreanair.com/contents/promotion/list/2026/kgs2027chneng?pageNum=1",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "9折",
+  "travelWindow": "搭乘至2027-06-30",
+  "periodic": false
+ },
+ {
+  "date": "2027-01-31",
+  "time": "23:59",
   "platform": "雄獅旅遊",
   "title": "雄划算年終特賣截止：日韓東南亞團最高折8,000",
   "detail": "雄獅雄划算年終特賣團體碼：日本S8000JP滿250,000折8,000/S1500JP滿60,000折1,500、韓國KR8000S滿150,000折8,000/KR1500S滿30,000折1,500、東南亞SS8000EA滿150,000折8,000/SS1500EA滿30,000折1,500，使用至2027/1/31、出發2027/2/15-6/30",
@@ -5640,6 +5779,18 @@
   "highlightPrice": "折800",
   "travelWindow": "",
   "periodic": false
+ },
+ {
+  "date": "2027-02-04",
+  "time": "",
+  "platform": "東南旅遊",
+  "title": "2027春節旅遊預購：日本團前16名付訂第二人最高省8,000",
+  "detail": "2027春節連假2/4–2/10海外跟團預購：星宇函館戲雪五日前16名付訂第二人省8,000（76,900起）；北國粉雪五日前16名付訂指定日期每人省5,000（65,900起）；東京迪士尼、雙迪士尼、河津櫻等前16名付訂第二人省5,000；關西五日前16名付訂每人省2,000、第二人省5,000等。官網未顯示折扣碼與報名截止日，條件以各團頁為準",
+  "url": "https://www.settour.com.tw/act/mkt/cny/index.html",
+  "category": "行程",
+  "promoCode": "",
+  "highlightPrice": "第二人最高省8,000",
+  "travelWindow": "2027-02-04至2027-02-10春節連假出發（各團指定日期）"
  },
  {
   "date": "2027-02-04",
@@ -5834,6 +5985,19 @@
   "promoCode": "SWCOAST188",
   "highlightPrice": "折188",
   "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-02-28",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "日本環球影城買一送一入園截止：2,078起",
+  "detail": "易遊網日本環球影城買一送一，TWD2,078起，適用2027/1/1-2/28入園，售賣期詳情頁驗證擋住未核實、條件以活動頁為準",
+  "url": "https://activity.eztravel.com.tw/detail/TKAI000001521",
+  "category": "票券",
+  "promoCode": "",
+  "highlightPrice": "2,078起買一送一",
+  "travelWindow": "2027-01-01至2027-02-28入園",
   "periodic": false
  },
  {
@@ -6060,6 +6224,55 @@
  {
   "date": "2027-03-31",
   "time": "23:59",
+  "platform": "易遊網",
+  "title": "2027訂房折扣碼截止：FLY2027",
+  "detail": "易遊網會員福利&折扣碼專區2027訂房折扣碼FLY2027，使用至2027/3/31，折扣金額與條件以活動頁為準",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "住宿",
+  "promoCode": "FLY2027",
+  "highlightPrice": "",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-03-31",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "週五訂房銀角零卡截止：滿5,000折500",
+  "detail": "活動期間2027/1/1–3/31，每週五APP下單全球訂房選銀角零卡支付滿5,000折500；每週五00:00開放領取、每週20份、每會員限用一次",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "住宿",
+  "promoCode": "27zglhtq1",
+  "highlightPrice": "折500",
+  "travelWindow": "2027/12/31前出發"
+ },
+ {
+  "date": "2027-03-31",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "週日跟團一銀卡截止：國外團旅滿50,000折1,200",
+  "detail": "活動期間2027/1/1–3/31，每週日APP下單國外團旅刷一銀卡滿50,000折1,200；每週日00:00開放領取、每週12份、每會員限用一次",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "行程",
+  "promoCode": "27ftbgp1200",
+  "highlightPrice": "折1,200",
+  "travelWindow": "2027/12/31前出發"
+ },
+ {
+  "date": "2027-03-31",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "週日跟團銀角零卡截止：國外團旅滿50,000折1,500",
+  "detail": "活動期間2027/1/1–3/31，每週日APP下單國外團旅選銀角零卡支付滿50,000折1,500；每週日00:00開放領取、每週20份、每會員限用一次",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "行程",
+  "promoCode": "27zglvcq1",
+  "highlightPrice": "折1,500",
+  "travelWindow": "2027/12/31前出發"
+ },
+ {
+  "date": "2027-03-31",
+  "time": "23:59",
   "platform": "航空公司",
   "title": "大韓航空×新羅飯店住宿最高85折截止",
   "detail": "海外出發購買大韓國際線旅客，預訂/入住2026/11/1-2027/3/31最高15% off，需SKYPASS會員，官網未公開折扣碼",
@@ -6216,6 +6429,54 @@
  {
   "date": "2027-06-30",
   "time": "23:59",
+  "platform": "易遊網",
+  "title": "週三狂歡日兆豐萬事達卡機票截止：未稅滿萬折600",
+  "detail": "活動期間2027/1/1–6/30，每週三APP下單國際機票未稅滿10,000（不含行李加購），全額刷兆豐萬事達卡折600；每週三10:00開放領取、每週50份、每會員限用一次",
+  "url": "https://flight.eztravel.com.tw/activity/flightpromotion/?p=flightpromotion3#subTag1",
+  "category": "機票",
+  "promoCode": "27megafly600",
+  "highlightPrice": "折600",
+  "travelWindow": "2028/03/31前出發"
+ },
+ {
+  "date": "2027-06-30",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "週三狂歡日一銀卡機票截止：未稅滿萬折500",
+  "detail": "活動期間2027/1/1–6/30，每週三APP下單國際機票未稅滿10,000（不含行李加購），全額刷一銀卡折500；每週三10:00開放領取、每週30份、每會員限用一次",
+  "url": "https://flight.eztravel.com.tw/activity/flightpromotion/?p=flightpromotion3#subTag1",
+  "category": "機票",
+  "promoCode": "27ftbfly500",
+  "highlightPrice": "折500",
+  "travelWindow": "2028/03/31前出發"
+ },
+ {
+  "date": "2027-06-30",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "週三狂歡日聯邦卡機票截止：未稅滿萬折600",
+  "detail": "活動期間2027/1/1–6/30，每週三APP下單國際機票未稅滿10,000（不含行李加購），全額刷聯邦卡折600；每週三10:00開放領取、每週35份、每會員限用一次",
+  "url": "https://flight.eztravel.com.tw/activity/flightpromotion/?p=flightpromotion3#subTag1",
+  "category": "機票",
+  "promoCode": "27ubotfly600",
+  "highlightPrice": "折600",
+  "travelWindow": "2028/03/31前出發"
+ },
+ {
+  "date": "2027-06-30",
+  "time": "23:59",
+  "platform": "易遊網",
+  "title": "週五訂房銀行碼截止：兆豐／一銀滿6,000折600",
+  "detail": "活動期間2027/1/1–6/30，每週五APP下單全球訂房滿6,000：刷兆豐萬事達卡折600（27megaht600，每週50份）、刷一銀卡折600（27ftbht600，每週20份）；每週五00:00開放領取、每會員限用一次",
+  "url": "https://www.eztravel.com.tw/activity/events/member/",
+  "category": "住宿",
+  "promoCode": "27megaht600",
+  "highlightPrice": "折600",
+  "travelWindow": "2028/03/31前出發"
+ },
+ {
+  "date": "2027-06-30",
+  "time": "23:59",
   "platform": "東南旅遊",
   "title": "台新Richart卡全球票券滿3,000折100截止",
   "detail": "東南旅遊台新Richart卡專屬優惠，全球票券滿3,000元現折100元，活動頁未以文字顯示折扣碼",
@@ -6359,6 +6620,19 @@
  {
   "date": "2027-12-31",
   "time": "23:59",
+  "platform": "Klook",
+  "title": "2027中信LINE PAY卡專屬優惠截止：指定商品12% off",
+  "detail": "Klook x中國信託LINE PAY卡2027/1/1-12/31指定商品12% off（折抵上限NT$200）加LINE POINTS最高20%回饋，官網未直接寫出優惠碼，1/1-1/27完成任務再得300點",
+  "url": "https://www.klook.com/zh-TW/tetris/promo/ctbclp_2022/",
+  "category": "票券",
+  "promoCode": "",
+  "highlightPrice": "12% off",
+  "travelWindow": "",
+  "periodic": false
+ },
+ {
+  "date": "2027-12-31",
+  "time": "23:59",
   "platform": "Trip.com",
   "title": "Visa卡友截止：全球預付飯店8%／機票3%",
   "detail": "VISAAPACHTL全球預付飯店8%、VISAAPACFLT機票3%，折扣無上限，每位會員最多用5次；須經Visa專屬活動頁、持台灣發行Visa卡台幣付款，到店付款房型不適用",
@@ -6393,6 +6667,19 @@
   "promoCode": "CXSTUDENT",
   "highlightPrice": "最優9折",
   "travelWindow": "2026-12-01至2028-12-25出發",
+  "periodic": false
+ },
+ {
+  "date": "2027-12-31",
+  "time": "23:59",
+  "platform": "航空公司",
+  "title": "星宇玉山聯名卡專屬活動截止：官網機票9折起",
+  "detail": "星宇航空玉山星宇聯名卡專屬活動2027/1/1-12/31，官網機票9折起（依卡別），官網未顯示折扣碼，條件以活動頁為準",
+  "url": "https://www.starlux-airlines.com/flights/zh-tw/co-brand-card-promotions",
+  "category": "機票",
+  "promoCode": "",
+  "highlightPrice": "9折起",
+  "travelWindow": "",
   "periodic": false
  },
  {
